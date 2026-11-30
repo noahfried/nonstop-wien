@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:18+01:00",
+ "updated": "2026-11-30T15:07+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -164,25 +164,6 @@
     "Drama"
    ],
    "score": 6
-  },
-  {
-   "slug": "a-song-without-home",
-   "title": "A Song Without Home",
-   "url": "https://nonstopkino.at/movies/a-song-without-home/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/ebf0b07b-8907-4d87-98b2-d5a94edd20df.jpeg?fit=max&w=120",
-   "director": "Rati Tsiteladze",
-   "cast": "",
-   "year": 2026,
-   "runtime": 75,
-   "spoken": "Georgisch, Deutsch, Englisch",
-   "synopsis": "\"Mein Leben ist ein Gefängnis“, sagt Adelina. Elf Jahre verbringt die junge Transfrau im Hausarrest bei ihren Eltern in einem georgischen Dorf, wo ihre Identität nicht anerkannt wird. Schließlich wagt sie den Aufbruch nach Wien, in der Hoffnung, ein freies Leben führen zu können. Doch neben neuen Möglichkeiten erwarten sie finanzielle und gesundheitliche Probleme, sprachliche Hürden und Einsamkeit. Auch die Vergangenheit und die schwierige Beziehung zu ihrer Mutter lassen sie nicht los. A Song Without Home ist ein intimes, impressionistisch erzähltes Langzeit-Porträt einer Person, die sich selbst entwerfen möchte und an einer unerschütterlichen Überzeugung festhält: „Kein Gesetz kann auslöschen, wer wir sind.\"",
-   "imdb": "tt35625318",
-   "rating": null,
-   "votes": 0,
-   "genres": [
-    "Documentary"
-   ],
-   "score": 0
   },
   {
    "slug": "abschied-von-gestern",
@@ -650,26 +631,6 @@
    "score": 9
   },
   {
-   "slug": "bloede-muetze",
-   "title": "Blöde Mütze!",
-   "url": "https://nonstopkino.at/movies/bloede-muetze/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a57a91cc-13c5-497a-818d-18c49966dc93.jpeg?fit=max&w=120",
-   "director": "Johannes Schmidn",
-   "cast": "Johann Hillmann, Konrad Baumann, Lea Eisleb, Inka Friedrich, Stephan Kampwirth",
-   "year": 2007,
-   "runtime": 95,
-   "spoken": "Deutsch",
-   "synopsis": "Umzug, nervige Eltern, die erste Liebe, eine neue Schule und ein eher uncooler Spitzname: »Blöde Mütze«. Der 12-jährige Martin hat an seinem neuen Wohnort jede Menge Problemchen, die nicht immer sofort lösbar sind. Im Mittelpunkt dieses sympathischen Kinderfilms steht die Gefühlswelt Pubertierender und die damit verbundenen Auseinandersetzungen mit den Eltern und untereinander. Ausgezeichnet mit dem Prädikat »besonders wertvoll«. (Raimund Fritz)",
-   "imdb": "tt0825745",
-   "rating": 6.8,
-   "votes": 248,
-   "genres": [
-    "Adventure",
-    "Family"
-   ],
-   "score": 0
-  },
-  {
    "slug": "blonde-venus",
    "title": "Blonde Venus",
    "url": "https://nonstopkino.at/movies/blonde-venus/",
@@ -1095,25 +1056,6 @@
    "score": null
   },
   {
-   "slug": "corpus-delicti",
-   "title": "Corpus Delicti",
-   "url": "https://nonstopkino.at/movies/corpus-delicti/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/228a4df8-74a7-444e-b99c-3d1fe4a427b9.jpeg?fit=max&w=120",
-   "director": "Lena Stahl",
-   "cast": "Hannah Herzsprung, Damian Hardung, Alexander Fehling",
-   "year": 2026,
-   "runtime": 108,
-   "spoken": "Deutsch",
-   "synopsis": "In einer nahen Zukunft repräsentiert die „Methode“ eine Gesellschaft, die Gesundheit und maximale Sicherheit für alle verspricht. Das Leben der Wissenschaftlerin Mia Holl (Hannah Herzsprung) ändert sich schlagartig, als ihr Bruder Moritz (Damian Hardung) des Mordes beschuldigt wird. Die Beweise sind erdrückend – und doch ist Mia von seiner Unschuld überzeugt. Ein Widerspruch, der sie zum Handeln zwingt – gegen ein System, das keinen Zweifel zulässt. Doch wem kann sie noch trauen? Ihrer Kollegin Christiane (Haley Louise Jones), dem Anwalt ihres Bruders (Christian Friedel) oder dem charismatischen Journalisten Kramer (Alexander Fehling)? Ihr Kampf um Wahrheit und Gerechtigkeit macht sie selbst zur Gejagten.",
-   "imdb": "tt37804242",
-   "rating": 5.8,
-   "votes": 281,
-   "genres": [
-    "Thriller"
-   ],
-   "score": 4
-  },
-  {
    "slug": "das-cabinet-des-dr-caligari-dt-fassung-stummfilm-mit-live-musik",
    "title": "Das Cabinet des Dr. Caligari (dt. Fassung; Stummfilm mit Live Musik)",
    "url": "https://nonstopkino.at/movies/das-cabinet-des-dr-caligari-dt-fassung-stummfilm-mit-live-musik/",
@@ -1267,27 +1209,6 @@
    "votes": 1032,
    "genres": [
     "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "der-frechste-troll-der-welt-krolle-bolle",
-   "title": "Der frechste Troll der Welt (Krølle Bølle)",
-   "url": "https://nonstopkino.at/movies/der-frechste-troll-der-welt-krolle-bolle/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/1d212d15-33f2-4e57-9865-70729222387c.jpg?fit=max&w=120",
-   "director": "Jan Rahbeck",
-   "cast": "Rasmus Botoft, Ava Knox Martin, Joakim Lind Tranberg",
-   "year": 2026,
-   "runtime": 78,
-   "spoken": "Dänisch",
-   "synopsis": "Der Troll Billy lebt zusammen mit seiner Familie sicher unter der Erde und hat für Regeln nicht viel übrig. Daher ignoriert er ganz locker die oberste Trollregel: Gehe nie an die Oberfläche, denn die Menschen sind gefährlich. Zusammen mit seiner Schwester Bonny erkundet er die Menschenwelt und macht eine erschütternde Entdeckung: Die Menschen planen den Bau eines Freizeitparks, welcher das trollige Höhlenhaus zum Einsturz bringen würde. Doch so leicht lassen sich Trolle nicht besiegen, also beschützen sie ihr Zuhause mit allen Mitteln.",
-   "imdb": "tt33334564",
-   "rating": 6.4,
-   "votes": 86,
-   "genres": [
-    "Animation",
     "Family",
     "Fantasy"
    ],
@@ -1471,69 +1392,6 @@
    "rating": null,
    "votes": 0,
    "genres": [
-    "Documentary"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "detroit",
-   "title": "Detroit",
-   "url": "https://nonstopkino.at/movies/detroit/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/08dced66-9da0-483b-a3c3-948378972e39.jpeg?fit=max&w=120",
-   "director": "Kathryn Bigelow",
-   "cast": "Hannah Murray, Will Poulter, John Boyega, Anthony Mackie, Jacob Latimore, Kaitlyn Dever",
-   "year": 2017,
-   "runtime": 144,
-   "spoken": "Englisch",
-   "synopsis": "1967 eskalieren in Detroit die Spannungen zwischen Polizei und afroamerikanischer Bevölkerung. Bei einer Razzia in einem Motel werden mehrere junge Männer festgehalten, verhört und eingeschüchtert, während draußen die Stadt brennt und niemand weiß, ob Hilfe kommt oder ob die Lage weiter entgleitet. Die Räume sind eng, die Hitze drückend, die Geräuschkulisse von draußen mischt sich zur Befehlskakofonie der Beamten. Für die Eingesperrten wird jede Minute zu einem Versuch, die eigene Würde zu bewahren, während die Polizisten sich in einer Dynamik verfangen, die sie selbst nicht mehr stoppen können. DETROIT ist eine schonungslose Abrechnung mit amerikanischer Polizeigewalt und strukturellem Rassismus, der nicht zufällig mit dem Beginn der Ära Trump erscheint. (Otto Römisch)",
-   "imdb": "tt5390504",
-   "rating": 7.3,
-   "votes": 59676,
-   "genres": [
-    "Crime",
-    "Drama",
-    "History"
-   ],
-   "score": 56
-  },
-  {
-   "slug": "die-1000-augen-des-dr-mabuse",
-   "title": "Die 1000 Augen des Dr. Mabuse",
-   "url": "https://nonstopkino.at/movies/die-1000-augen-des-dr-mabuse/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/9e42f3cd-3d4b-4885-831b-f3a8ac9318ce.jpeg?fit=max&w=120",
-   "director": "Fritz Langn",
-   "cast": "Dawn Addams, Peter van Eyck, Wolfgang Preiss, Gert Fröbe, Werner Peters, Andrea Checchi",
-   "year": 1960,
-   "runtime": 103,
-   "spoken": "Deutsch",
-   "synopsis": "Ein Sensationsreporter fällt einem Attentat mit einer tödlichen Stahlnadel zum Opfer. Die Spur führt ins noch von den Nazis erbaute Berliner Hotel Luxor. Hinter dessen harmlos wirkender Fassade verbirgt sich ein weit verzweigtes Netz aus Erpressung, Spionage – und Mord … Der neue Mabuse ist kein bloßer Rückgriff auf Vergangenes, sondern eine smarte Aktualisierung: Aus dem genialen Superverbrecher der Weimarer Zeit wird ein Prinzip moderner Überwachungstechnik, dem nichts verborgen bleibt. Enno Patalas: »Auch die TAUSEND AUGEN zeigen Glanz und Katastrophe einer Konstruktion. Sie sind die Inszenierung einer Inszenierung und davon, wie diese von einem bestimmten Punkt an, der blinden Stelle des Systems, in sich zurückläuft und sich aufhebt.« (Florian Widegger)",
-   "imdb": "tt0054371",
-   "rating": 6.9,
-   "votes": 4380,
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "score": 34
-  },
-  {
-   "slug": "die-al-cook-gala",
-   "title": "Die Al Cook Gala",
-   "url": "https://nonstopkino.at/movies/die-al-cook-gala/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/247f883d-00fa-4408-bf6b-f4999b5b21ac.jpeg?fit=max&w=120",
-   "director": "Tizza Covi, Rainer Frimmel",
-   "cast": "Alois Koch, Brigitte Meduna, Alfred Blechinger, Flurina Schneider, Sarah Morrissette",
-   "year": 2026,
-   "runtime": 100,
-   "spoken": "Deutsch",
-   "synopsis": "Aufpreis: 5,50€ Ein einmaliger Kinoabend voller Blues-Geschichte mit dem österreichischen Blues-Urgestein Al Cook zu Gast in den Breitenseer Lichtspielen. Nach seinem Auftritt und aktuellen Film WIENER BLUES: THE LONLIEST MAN IN TOWN gibt es die seltene Gelegenheit signierte Alben direkt vor Ort zu ergattern, während im Foyer Platten aufgelegt werden. Ein Muss für jeden echten Blues-Fan...mit einigen Überraschungen! Wiener BLues: The Lonliest Man in Town Tizza Covi/Rainer Frimmel, AT 2026, 100 Min. Die Welt des Bluesmusikers Al Cook bricht langsam zusammen, doch inmitten der Trümmer taucht plötzlich ein längst vergessener Traum wieder auf. Der Musiker Al Cook lebt alleine in seiner Altbauwohnung und einem kleinen Kellerstudio, umgeben von Erinnerungen: Bücher, Videokassetten und Schallplatten zeugen von einem einst erfüllten Leben. Hier scheint die Zeit still zu stehen, während sich draußen die Welt weiter dreht. Der Blues, die Musik, die ihm alles bedeutet, gerät langsam in Vergessenheit. Seine Heimatstadt fühlt sich nicht mehr wie ein Zuhause an und der Verlust seiner geliebten Frau Silvia lastet schwer auf ihm. Als eine skrupellose Immobilienfirma sein Haus abreißen will, stellt sich die Frage: Wie lebt man weiter, wenn der Raum für die Erinnerungen verloren geht? Gezwungen, alles Vertraute hinter sich zu lassen, wagt er einen radikalen Neuanfang.",
-   "imdb": "tt39382808",
-   "rating": 7.3,
-   "votes": 244,
-   "genres": [
-    "Biography",
-    "Comedy",
     "Documentary"
    ],
    "score": 0
@@ -1977,25 +1835,6 @@
    "votes": 71,
    "genres": [
     "Drama"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "ein-tag-ohne-frauen",
-   "title": "Ein Tag ohne Frauen",
-   "url": "https://nonstopkino.at/movies/ein-tag-ohne-frauen/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/12e7f4e3-bf9a-4bc8-b3ac-b69a35e21b42.jpg?fit=max&w=120",
-   "director": "Pamela Hogan",
-   "cast": "",
-   "year": 2024,
-   "runtime": 71,
-   "spoken": "Isländisch, Englisch",
-   "synopsis": "Als 90 Prozent der isländischen Frauen an einem Herbstmorgen im Jahr 1975 ihre Arbeit niederlegten und ihre Häuser verließen, weil sie sich weigerten, zu arbeiten, zu kochen und sich um die Kinder zu kümmern, brachten sie ihr Land zum Stillstand und katapultierten Island zum „besten Ort der Welt, um eine Frau zu sein“. In EIN TAG OHNE FRAUEN erzählen die Protagonistinnen dieses radikalen Aktes selbst ihre Geschichte sowie die davon, wie das Land vorher war. Archivmaterial und Animationen sowie die Stimmen der durchaus heute noch belustigten Akteurinnen machen Lust auf subversiven Widerstand: Ein Film über die kollektive Kraft der Frauen, ihre Gesellschaft zu verändern.",
-   "imdb": "tt31937069",
-   "rating": 7.9,
-   "votes": 284,
-   "genres": [
-    "Documentary"
    ],
    "score": 0
   },
@@ -2537,26 +2376,6 @@
    "score": 13
   },
   {
-   "slug": "gyakufunusha-kazuko",
-   "title": "Gyakufunsha kazoku (The Crazy Family)",
-   "url": "https://nonstopkino.at/movies/gyakufunusha-kazuko/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a7e68669-2f27-4dec-b930-986dd4034cc1.png?fit=max&w=120",
-   "director": "Sogo Ishiin",
-   "cast": "Katsuya Kobayashi, Mitsuko Baisho, Yoshiki Arizono, Youki Kudoh, Hitoshi Ueki",
-   "year": 1984,
-   "runtime": 106,
-   "spoken": "Japanisch",
-   "synopsis": "Das erste Haus soll für die Familie Kobayashi der Aufbruch in eine Zukunft voller Ordnung sein. Doch mit dem unangekündigten Einzug des Großvaters bricht sich eine Obskurität Bahn, die die bürgerliche Vorstadtidylle radikal demontiert … Sogo Ishiis hysterisches und zugleich humorvolles Familiendrama ist eine furiose Satire auf den gesellschaftlichen Aufstieg: Der Traum vom Erfolg mutiert zum psychophysischen Verfall, die neu gewonnene Freiheit schlägt in kollektiven Wahnsinn um. Während sich das Eigenheim in ein surreales Schlachtfeld verwandelt, werden die Obsessionen der Familienmitglieder zu ihren Waffen im Kampf ums Überleben … Skurrile Groteske und reiner Punk reagieren hier auf den gesellschaftlichen Druck im Japan der 1980er-Jahre! (Lien May Lucas)",
-   "imdb": "tt0087377",
-   "rating": 7.0,
-   "votes": 1353,
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "score": 3
-  },
-  {
    "slug": "halbe-welt",
    "title": "Halbe Welt",
    "url": "https://nonstopkino.at/movies/halbe-welt/",
@@ -3017,19 +2836,6 @@
    "score": 0
   },
   {
-   "slug": "kick-off",
-   "title": "Kick Off",
-   "url": "https://nonstopkino.at/movies/kick-off/",
-   "poster": "",
-   "director": "",
-   "cast": "",
-   "year": null,
-   "runtime": null,
-   "spoken": "",
-   "synopsis": "",
-   "score": null
-  },
-  {
    "slug": "kikis-kleiner-lieferservice",
    "title": "Kikis kleiner Lieferservice",
    "url": "https://nonstopkino.at/movies/kikis-kleiner-lieferservice/",
@@ -3442,26 +3248,6 @@
    "score": 84
   },
   {
-   "slug": "little-women",
-   "title": "Little Women",
-   "url": "https://nonstopkino.at/movies/little-women/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/9b72d0f7-8563-48cd-9226-15b778c5d549.jpg?fit=max&w=120",
-   "director": "Greta Gerwig",
-   "cast": "Saoirse Ronan, Emma Watson, Florence Pugh, Eliza Scanlen, Meryl Streep, Laura Dern, Timothée Chalamet",
-   "year": 2019,
-   "runtime": 134,
-   "spoken": "Englisch",
-   "synopsis": "Vier junge Frauen im Amerika Mitte des 19. Jahrhunderts, die ihr Leben selbstbestimmt nach eigenen Vorstellungen gestalten wollen und dabei teils große gesellschaftliche Hindernisse überwinden: LITTLE WOMEN folgt den unterschiedlichen Lebenswegen der March-Schwestern Jo (Saoirse Ronan), Meg (Emma Watson), Amy (Florence Pugh) und Beth (Eliza Scanlen) zu einer Zeit, in der die Möglichkeiten für Frauen begrenzt waren. Erzählt aus der Perspektive von Jo March, dem Alter Ego von Autorin Louisa May Alcott, und sowohl basierend auf dem Roman wie auch auf den persönlichen Schriften Alcotts. LITTLE WOMEN erzählt von den Wünschen, Träumen und Gefühlen von vier jungen Frauen zur Mitte des 19. Jahrhunderts, die heute so modern wirken wie je zuvor. Regisseurin und Drehbuchautorin Greta Gerwig gelingt mit ihrer Adaption ein wahrhaft außergewöhnlicher Film voller Leidenschaft und Energie.",
-   "imdb": "tt3281548",
-   "rating": 7.7,
-   "votes": 291425,
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "score": 72
-  },
-  {
    "slug": "london",
    "title": "London",
    "url": "https://nonstopkino.at/movies/london/",
@@ -3740,26 +3526,6 @@
     "Romance"
    ],
    "score": 20
-  },
-  {
-   "slug": "moscas",
-   "title": "Moscas",
-   "url": "https://nonstopkino.at/movies/moscas/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/0138cbde-9ab4-463a-b6a1-5c363f53f08f.jpg?fit=max&w=120",
-   "director": "Fernando Eimbcke",
-   "cast": "Teresita Sánchez, Bastián Escobar, Hugo Ramírez, Enrique Arreola",
-   "year": 2026,
-   "runtime": 99,
-   "spoken": "Spanisch",
-   "synopsis": "Ein Wohnblock in Mexiko-Stadt. Olga führt ein streng geregeltes, ereignisloses Leben zwischen Sudoku-Spielen, gelegentlichen Einkäufen und dem ewigen Kampf gegen die Stubenfliegen in der Wohnung. Als sie in einer finanziellen Notlage ein Zimmer untervermieten muss, zieht Tulio ein, der aus Oaxaca in die Hauptstadt gekommen ist, um seine Frau im nahe gelegenen Krankenhaus zu versorgen. Auch bei Tulio ist das Geld knapp, weshalb er seinen kleinen Sohn Cristian als heimlichen Untermieter mit in die Wohnung schmuggelt. Als Cristian vor einem Laden einen „Cosmic Defenders Pro“-Spielautomaten entdeckt, beginnt sich Olgas Leben auf überraschende Weise mit dem ihrer ungebetenen Gäste zu verflechten.",
-   "imdb": "tt35854741",
-   "rating": 7.3,
-   "votes": 940,
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "score": 1
   },
   {
    "slug": "nachts-in-der-provinz",
@@ -4246,26 +4012,6 @@
    "score": 118
   },
   {
-   "slug": "rocky",
-   "title": "Rocky",
-   "url": "https://nonstopkino.at/movies/rocky/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/11b32fcf-9213-4003-907e-41b3f7754323.jpg?fit=max&w=120",
-   "director": "John G. Avildsen",
-   "cast": "Sylvester Stallone, Talia Shire, Burt Young, Carl Weathers, u.a.",
-   "year": 1976,
-   "runtime": 120,
-   "spoken": "",
-   "synopsis": "Rocky Balboa, Club-Boxer aus ärmsten Verhältnissen und im Brotberuf Geldeintreiber, erhält das Angebot seines Lebens: Zur 200-Jahr-Feier der amerikanischen Unabhängigkeit soll er – der Underdog – gegen den Schwergewichtsweltmeister Apollo Creed antreten. Nach dem Motto »Du hast keine Chance, aber nutze sie!« bereitet sich »The Italian Stallion« auf seinen wichtigsten Kampf vor … Die Geschichte des Films wurde Hollywood-Realität, ging für den damals unbekannten Sylvester Stallone doch selbst ein Traum in Erfüllung. Bis 1976 noch ein kleiner Darsteller in B-Movies, traf er mit der Milieustudie nach seinem Drehbuch ins Schwarze und stieg zum Superstar auf. »Tough Guy« Eric Pleskow (O-Ton Stallone), der dem Projekt grünes Licht gab, obwohl ihm viele davon abrieten, nahm für die United Artists den Oscar für den besten Film entgegen. (Raimund Fritz/red)",
-   "imdb": "tt0075148",
-   "rating": 8.1,
-   "votes": 709956,
-   "genres": [
-    "Drama",
-    "Sport"
-   ],
-   "score": 80
-  },
-  {
    "slug": "romcom-bingo",
    "title": "RomCom Bingo",
    "url": "https://nonstopkino.at/movies/romcom-bingo/",
@@ -4338,27 +4084,6 @@
     "Drama"
    ],
    "score": 0
-  },
-  {
-   "slug": "scrooged",
-   "title": "Scrooged",
-   "url": "https://nonstopkino.at/movies/scrooged/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/7bdacab0-0ff7-4f48-bc2a-6c7dfa7aabc6.jpg?fit=max&w=120",
-   "director": "Richard Donner",
-   "cast": "Danny Elfman Mit Bill Murray, Karen Allen, John Forsythe, John Glover, Bobcat Goldthwait, Carol Kane, Robert Mitchum",
-   "year": 1988,
-   "runtime": 101,
-   "spoken": "Englisch",
-   "synopsis": "Quote und Karriere – mehr scheint für Fernsehmacher Frank (Bill Murray in Höchstform) nicht zu zählen. Zu Weihnachten erhält er daher Besuch von drei Geistern, die ihn mit Vergangenheit, Gegenwart und Zukunft konfrontieren. Wird er die Chance nutzen, um zu einem besseren Menschen zu werden? Das klassische Charles-Dickens-Märchen erfährt eine Modernisierung in die 1980er-Jahre – inklusive bissigem Kommentar zur amerikanischen Medienbesessenheit. (Florian Widegger)",
-   "imdb": "tt0096061",
-   "rating": 6.9,
-   "votes": 130560,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "score": 49
   },
   {
    "slug": "senora-de-nadie-ich-gehoere-niemand",
@@ -4487,27 +4212,6 @@
    "score": 4
   },
   {
-   "slug": "sodom-and-gomorrah",
-   "title": "Sodom and Gomorrah",
-   "url": "https://nonstopkino.at/movies/sodom-and-gomorrah/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/d3ed796b-29f8-4307-ac25-b606b3fbc2a6.jpeg?fit=max&w=120",
-   "director": "Robert Aldrich",
-   "cast": "Stewart Granger, Anouk Aimée, Pier Angeli, Stanley Baker, Rossana Podestà",
-   "year": 1962,
-   "runtime": 154,
-   "spoken": "Englisch",
-   "synopsis": "\"Jeder sollte einen Bibelfilm machen – einmal\", so Aldrich über seine bis dahin größte Produktion, ein internationales Monumentalkinospektakel, das beim Erscheinen von der Kritik vernichtet wurde und in Hollywood als empfindlicher Flop galt. Dabei zeigt sich Sodom and Gomorrah rückblickend als einer der besten Sandalenfilme, weil Aldrich wieder einmal das Genre subversiv auf den Kopf stellt: Statt der eindeutigen Moral und spirituellen Verklärung anderer Bibel-Epen erzählt Aldrich eine marxistische Parabel über die Korruption des \"auserwählten Volkes\" und seines Führers Lot (Stewart Granger) durch die dekadenten Sklavenhalter Sodoms (genüsslich verkörpert von Anouk Aimée und Stanley Baker als herrschende Geschwister). Der Zorn Gottes kulminiert in bester Aldrich-Manier in einem Atompilz. Der Film kursierte lange in unterschiedlich gekürzten Fassungen; wir zeigen die vollständige Restaurierung. (C.H.)",
-   "imdb": "tt0056504",
-   "rating": 5.7,
-   "votes": 2512,
-   "genres": [
-    "Adventure",
-    "Drama",
-    "History"
-   ],
-   "score": 21
-  },
-  {
    "slug": "sons-of-the-desert",
    "title": "Sons of the Desert",
    "url": "https://nonstopkino.at/movies/sons-of-the-desert/",
@@ -4552,25 +4256,6 @@
    "spoken": "Englisch",
    "synopsis": "Ob als Fischhändler, Schornsteinfeger oder Polizisten: Laurel und Hardy übernehmen Berufe, die eigentlich ein Mindestmaß an Geschick und Übersicht verlangen. Beides ist bei ihnen nicht unbedingt ausreichend vorhanden. In TOWED IN A HOLE wollen die beiden ihr Fischgeschäft ankurbeln und bringen stattdessen ihr Boot in Schwierigkeiten. In DIRTY WORK bringen sie weniger Glück als Chaos ins Haus eines verrückten Wissenschaftlers, dessen Kamin sie sauber machen sollen. MIDNIGHT PATROL macht aus den beiden Polizisten eine Gefahr für die öffentliche Ordnung, während sie in GOING BYE-BYE! vor einem Schwerverbrecher fliehen – und dabei geradewegs in dessen Hände geraten. Was sie auszeichnet, ist also weniger die Fähigkeit, Probleme zu lösen, als die Beharrlichkeit, mit der sie neue schaffen. (Florian Widegger) Programm: Towed in a Hole Regie: George Marshall Land: US Jahr: 1932 Deutscher Titel: FRISCHER FISCH Buch: George Marshall Kamera: Art Lloyd Mit: Stan Laurel, Oliver Hardy, Benny Gilbert Format: 35 mm, s/w Fassung: Englische Originalfassung mit deutschen Untertiteln Länge: 23 min Dirty Work Regie: Lloyd French Land: US Jahr: 1933 Deutscher Titel: MÄNNER IM SCHORNSTEIN Buch: H. M. Walker Kamera: Kenneth Peach Musik: Marvin Hatley, Leroy Shield Mit: Stan Laurel, Oliver Hardy, Lucien Littlefield Format: 35 mm, s/w Fassung: Englische Originalfassung mit deutschen Untertiteln Länge: 21 min Midnight Patrol Regie: Lloyd French Land: US Jahr: 1933 Deutscher Titel: DIE MITTERNACHTSPATROUILLE Buch: Stan Laurel, Sidney Rauh Kamera: Art Lloyd Musik: James Greene Mit: Stan Laurel, Oliver Hardy, Harry Bernard, Billy Bletcher Format: 35 mm, s/w Fassung: Englische Originalfassung mit deutschen Untertiteln Länge: 21 min Going Bye Bye Regie: Charley Rogers Land: US Jahr: 1934 Deutscher Titel: WIR VERDRÜCKEN UNS Buch: Stan Laurel, Charley Rogers, Frank Terry Kamera: Francis Corby Musik: Marvin Hatley Mit: Stan Laurel, Oliver Hardy, Walter Long, Mae Busch, Sam Lufkin Format: 35 mm, s/w Fassung: Englische Originalfassung mit deutschen Untertiteln Länge: 23 min",
    "score": null
-  },
-  {
-   "slug": "spanien",
-   "title": "Spanien",
-   "url": "https://nonstopkino.at/movies/spanien/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/1cb58338-ee0b-48a5-a07d-4a1eed2b62bc.jpg?fit=max&w=120",
-   "director": "Anja Salomonowitz",
-   "cast": "Tatjana Alexander, Grégoire Colin, Lukas Miko, Cornelius Obonya",
-   "year": 2012,
-   "runtime": 102,
-   "spoken": "Deutsch",
-   "synopsis": "Mitten in der Nacht findet sich Sava nach einem Unfall mit einem Kleinbus auf einer einsam gelegenen Landstraße in Österreich wieder. Dabei hatte er viel Geld bezahlt, um von Moldawien nach Spanien geschmuggelt zu werden. Er kommt in einer nahegelegenen Kirche unter, wo er auf Magdalena trifft, die dort tagsüber als Restauratorin arbeitet und nachts Ikonen malt. Ihr Ex-Mann ist Fremdenpolizist, spezialisiert auf Scheinehen, und hat die Trennung noch nicht überwunden. Und über diesem fragilen Dreigespann schwebt Gabriel, ein spielsüchtiger Kranfahrer, der, um seine Schulden zu bezahlen, Schicksal spielt. Atmosphärische, goldgetauchte Bilder erzählen von inneren und äußeren Reisen, vom Ankommen und Weggehen und von der ungebrochenen Sehnsucht nach einem gerechten Ort in der Welt. (Florian Widegger)",
-   "imdb": "tt1972761",
-   "rating": 5.9,
-   "votes": 92,
-   "genres": [
-    "Drama"
-   ],
-   "score": 0
   },
   {
    "slug": "stage-fright",
@@ -4749,27 +4434,6 @@
     "Drama"
    ],
    "score": 1
-  },
-  {
-   "slug": "ten-seconds-to-hell",
-   "title": "Ten Seconds to Hell",
-   "url": "https://nonstopkino.at/movies/ten-seconds-to-hell/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/fafafeff-5bb7-49ac-8237-986dbe4c4495.jpeg?fit=max&w=120",
-   "director": "Robert Aldrich",
-   "cast": "Jack Palance, Jeff Chandler, Martine Carol, Robert Cornthwaite, Wesley Addy",
-   "year": 1959,
-   "runtime": 94,
-   "spoken": "Englisch",
-   "synopsis": "Dieser packende Bombenentschärfungs-Thriller nimmt Elemente von Kathryn Bigelows The Hurt Locker vorweg, aber Aldrich war mit dem Ergebnis unglücklich, weil der fertige Film von den Produzenten gekürzt wurde. Bald nach dem Zweiten Weltkrieg werden sechs ehemalige deutsche Soldaten von den britischen Besatzern angeheuert, um nicht detonierte Sprengsätze in Berlin zu entfernen. Sie lassen sich auf eine Wette ein: Nach drei Monaten soll die Hälfte ihres Gehalts unter den Überlebenden aufgeteilt werden. Zwischen dem desillusionierten Idealisten Fritz Koertner (Jack Palance) und dem Zyniker Karl Wirtz (Jeff Chandler) beginnt ein Ringen um die Vormachtstellung – eine Konfrontation zweier Weltanschauungen. Ten Seconds to Hell ist auch eine düstere Trümmerfilm-Variation auf Henri-Georges Clouzots Klassiker Le salaire de la peur: existenzieller Suspense im Wechselspiel von Hochspannungsszenen und Seelendrama. (C.H.)",
-   "imdb": "tt0053341",
-   "rating": 6.5,
-   "votes": 1450,
-   "genres": [
-    "Action",
-    "Drama",
-    "Romance"
-   ],
-   "score": 17
   },
   {
    "slug": "ternitz-tennessee",
@@ -5036,24 +4700,25 @@
    "score": 55
   },
   {
-   "slug": "the-invite",
-   "title": "The Invite",
-   "url": "https://nonstopkino.at/movies/the-invite/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/abfccc1e-d200-4554-ae69-4b83500d8d05.jpg?fit=max&w=120",
-   "director": "Olivia Wilde",
-   "cast": "Seth Rogen, Olivia Wilde, Penelope Cruz, Edward Norton",
+   "slug": "the-loneliest-man-in-town",
+   "title": "Wiener Blues: The Loneliest Man in Town",
+   "url": "https://nonstopkino.at/movies/the-loneliest-man-in-town/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/90268840-6c94-4342-864e-22bd9c628424.jpg?fit=max&w=120",
+   "director": "Tizza Covi, Rainer Frimmel",
+   "cast": "Alois Koch, Brigitte Meduna, Alfred Blechinger, Flurina Schneider, Sarah Morrissette, Natascha Hiermann, Ingrid Schaffernack",
    "year": 2026,
-   "runtime": 108,
-   "spoken": "Englisch",
-   "synopsis": "Ein unglückliches Ehepaar, das kurz vor einer Krise steht, lädt seine exzentrischen, sexuell freizügigen Nachbarn aus dem Obergeschoss zu einer spontanen Dinnerparty ein. Was als angespannter, unangenehmer Abend mit höflicher Konversation beginnt, gerät schnell ins Chaos, als die Gäste einen unerwarteten, provokanten Vorschlag machen und die zerrütteten Gastgeber dazu zwingen, sich mit ihren tief verdrängten Gefühlen und ihrer festgefahrenen Beziehung auseinanderzusetzen.",
-   "imdb": "tt14173636",
-   "rating": 7.4,
-   "votes": 110158,
+   "runtime": 86,
+   "spoken": "",
+   "synopsis": "Die Welt des Bluesmusikers Al Cook bricht langsam zusammen, doch inmitten der Trümmer taucht plötzlich ein längst vergessener Traum wieder auf. Der Musiker Al Cook lebt alleine in seiner Altbauwohnung und einem kleinen Kellerstudio, umgeben von Erinnerungen: Bücher, Videokassetten und Schallplatten zeugen von einem einst erfüllten Leben. Hier scheint die Zeit still zu stehen, während sich draußen die Welt weiter dreht. Der Blues, die Musik, die ihm alles bedeutet, gerät langsam in Vergessenheit. Seine Heimatstadt fühlt sich nicht mehr wie ein Zuhause an und der Verlust seiner geliebten Frau Silvia lastet schwer auf ihm. Als eine skrupellose Immobilienfirma sein Haus abreißen will, stellt sich die Frage: Wie lebt man weiter, wenn der Raum für die Erinnerungen verloren geht? Gezwungen, alles Vertraute hinter sich zu lassen, wagt er einen radikalen Neuanfang.",
+   "imdb": "tt39382808",
+   "rating": 7.3,
+   "votes": 244,
    "genres": [
+    "Biography",
     "Comedy",
-    "Drama"
+    "Documentary"
    ],
-   "score": 49
+   "score": 0
   },
   {
    "slug": "the-piano",
@@ -5326,25 +4991,6 @@
     "Fantasy"
    ],
    "score": 70
-  },
-  {
-   "slug": "this-human-world-expanded-shorts-edge",
-   "title": "this human world: Expanded Shorts: Edge",
-   "url": "https://nonstopkino.at/movies/this-human-world-expanded-shorts-edge/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/8f6c7c21-f134-4a77-b3ab-5270674486f1.jpeg?fit=max&w=120",
-   "director": "div.",
-   "cast": "",
-   "year": 2026,
-   "runtime": 68,
-   "spoken": "",
-   "synopsis": "BYE SOPHIE Agata Larionova - UA 2026, 11 min., OmeU DISPERSAL Astrid Rothaug - AT 2026, 3 min., OV NOTHING HAPPENS AFTER YOUR ABSENCE Ibrahim Omar - SD 2026, 15 min., OmEU NOWHERE SQUARE Tarlan Lotfizadeh - UK 2026, 8 min., OmEU REEF (Arrecife) Ángel Morales Ballesta - ES 2026, 13 min., OmEU GREY ZONE Astrid Ardagh - LT/NO 2026, 18 min., OmeU",
-   "imdb": "tt40231740",
-   "rating": null,
-   "votes": 0,
-   "genres": [
-    "Short"
-   ],
-   "score": 0
   },
   {
    "slug": "touch-of-evil",
@@ -5825,25 +5471,6 @@
    "score": 53
   },
   {
-   "slug": "where-to",
-   "title": "Where to?",
-   "url": "https://nonstopkino.at/movies/where-to/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/01e61235-5fc4-4e1a-ab04-f1d336db8c1a.jpeg?fit=max&w=120",
-   "director": "Assaf Machnes",
-   "cast": "Ehab Salami, Ido Tako, Milan Peschel, Rama Nasrallah",
-   "year": 2026,
-   "runtime": 95,
-   "spoken": "Englisch, Arabisch, Deutsch, Hebräisch",
-   "synopsis": "In den endlosen Berliner Nächten chauffiert der 55-jährige palästinensische Taxi-Fahrer Hassan Partygänger:innen durch die Stadt. Eines Nachts steigt der 25-jährige Israeli Amir in sein Auto, der fern seiner Heimat seine sexuelle Identität erkundet. Über zwei Jahre hinweg begegnen die Beiden einander in Hassans Taxi und die nächtlichen Fahrten werden zu einem Ort des Vertrauens. Amir erzählt von seinem Liebeskummer und Hassan erkennt zunehmend eigene, tief verdrängte Verletzungen und beginnt sich mit seiner Vergangenheit und mit den Gründen, die ihn vor 30 Jahren dazu brachten, seine Heimat zu verlassen. Ein einfühlsames Porträt über Verlust, Entwurzelung und die heilende Kraft menschlicher Begegnungen.",
-   "imdb": "tt35253781",
-   "rating": 7.3,
-   "votes": 85,
-   "genres": [
-    "Drama"
-   ],
-   "score": 6
-  },
-  {
    "slug": "while-the-city-sleeps",
    "title": "While the City Sleeps",
    "url": "https://nonstopkino.at/movies/while-the-city-sleeps/",
@@ -6080,863 +5707,9 @@
     "Crime"
    ],
    "score": 47
-  },
-  {
-   "slug": "zero-dark-thirty",
-   "title": "Zero Dark Thirty",
-   "url": "https://nonstopkino.at/movies/zero-dark-thirty/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/056785cf-72e0-4fe0-947f-2f46898b7366.jpg?fit=max&w=120",
-   "director": "Kathryn Bigelow",
-   "cast": "Jessica Chastain, Jason Clarke, Kyle Chandler, Joel Edgerton, James Gandolfini, Chris Pratt",
-   "year": 2012,
-   "runtime": 157,
-   "spoken": "Englisch",
-   "synopsis": "3.520 Tage liegen zwischen den Anschlägen des 11. Septembers und der Operation Neptune’s Spear, dem von der CIA geleiteten Militäreinsatz, der in der Ermordung des al-Qaida-Anführers Osama bin Laden kulminiert. CIA-Analytikerin Maya arbeitet sich währenddessen beharrlich durch Verhörprotokolle, widersprüchliche Aussagen und politische Widerstände – bis sie auf eine Spur stößt, die viele für zu schlicht halten … Zeitgeschichte – selbst von Hollywood adaptierte – kennt keine Rücksichtnahme auf Spoilerempfindlichkeiten, und doch gelingt es Bigelow meisterhaft, die Spannung dieses Thrillers, der wie schon THE HURT LOCKER auf Recherchen des Kriegsberichterstatters Mark Boal basiert und in dem Entscheidungen einer Logik aus Druck und Dringlichkeit folgen, zu halten. (Otto Römisch)",
-   "imdb": "tt1790885",
-   "rating": 7.4,
-   "votes": 346877,
-   "genres": [
-    "Drama",
-    "History",
-    "Thriller"
-   ],
-   "score": 69
   }
  ],
  "screenings": [
-  {
-   "film": "i-play-rocky",
-   "start": "2026-11-29T13:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-11-29T13:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "noestlinger-sowieso-und-ueberhaupt",
-   "start": "2026-11-29T14:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-11-29T14:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-11-29T14:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T14:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "ein-talent-fuers-morden",
-   "start": "2026-11-29T14:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-11-29T14:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-11-29T14:45:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-11-29T14:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "der-frechste-troll-der-welt-krolle-bolle",
-   "start": "2026-11-29T15:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T15:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-lieben-eltern",
-   "start": "2026-11-29T15:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "scrooged",
-   "start": "2026-11-29T15:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2026-11-29T15:10:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-11-29T15:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-11-29T15:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-11-29T15:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-11-29T15:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "this-human-world-expanded-shorts-edge",
-   "start": "2026-11-29T15:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmeU",
-   "tags": [
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "sense-and-sensibility-2026",
-   "start": "2026-11-29T15:35:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-11-29T15:40:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "noestlinger-sowieso-und-ueberhaupt",
-   "start": "2026-11-29T15:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "ein-tag-ohne-frauen",
-   "start": "2026-11-29T15:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "corpus-delicti",
-   "start": "2026-11-29T16:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-11-29T16:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-11-29T16:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bloede-muetze",
-   "start": "2026-11-29T16:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-al-cook-gala",
-   "start": "2026-11-29T16:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kick-off",
-   "start": "2026-11-29T16:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-11-29T16:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-lieben-eltern",
-   "start": "2026-11-29T16:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-11-29T16:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "das-kino",
-   "start": "2026-11-29T16:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-11-29T16:40:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-11-29T16:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T16:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-11-29T17:10:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T17:15:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-11-29T17:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "london",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sodom-and-gomorrah",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "die-al-cook-gala",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "zero-dark-thirty",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nobodys-violence",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmeU",
-   "tags": [
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "little-women",
-   "start": "2026-11-29T17:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-al-cook-gala",
-   "start": "2026-11-29T17:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-11-29T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "die-1000-augen-des-dr-mabuse",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "chopin-eine-sonate-in-paris",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-11-29T18:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-11-29T18:15:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-11-29T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-al-cook-gala",
-   "start": "2026-11-29T18:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "where-to",
-   "start": "2026-11-29T18:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "die-al-cook-gala",
-   "start": "2026-11-29T19:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T19:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-11-29T19:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-11-29T19:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T19:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-11-29T19:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-11-29T19:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-11-29T19:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-11-29T19:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-11-29T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-11-29T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-11-29T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-11-29T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "spanien",
-   "start": "2026-11-29T20:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-11-29T20:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-11-29T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "schoene-seelen",
-   "start": "2026-11-29T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "a-song-without-home",
-   "start": "2026-11-29T20:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmeU",
-   "tags": [
-    "Q&A",
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-11-29T20:20:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-perfekte-urlaub",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-invite",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "rocky",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "ten-seconds-to-hell",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "detroit",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "iron-winter",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "schoene-seelen",
-   "start": "2026-11-29T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-11-29T20:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-11-29T20:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gyakufunusha-kazuko",
-   "start": "2026-11-29T21:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "moscas",
-   "start": "2026-11-29T21:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-piano-tuner",
-   "start": "2026-11-29T21:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2026-11-30T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
   {
    "film": "wild-horse-nine",
    "start": "2026-11-30T15:15:00+01:00",
@@ -7187,7 +5960,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-11-30T18:00:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
    "lang": "OV",
@@ -7263,7 +6036,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-11-30T18:15:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OV",
@@ -7343,7 +6116,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-11-30T19:30:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmeU",
@@ -7584,7 +6357,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-01T10:00:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OV",
@@ -7706,7 +6479,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-01T16:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OV",
@@ -7722,7 +6495,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-01T16:30:00+01:00",
    "cinema": "CineCenter",
    "lang": "OV",
@@ -7856,7 +6629,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-01T17:30:00+01:00",
    "cinema": "Gartenbaukino",
    "lang": "OV",
@@ -7914,7 +6687,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-01T18:00:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
    "lang": "OV",
@@ -8339,7 +7112,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-02T14:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OV",
@@ -8559,7 +7332,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-02T17:30:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmeU",
@@ -9650,7 +8423,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-04T18:15:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
@@ -9694,7 +8467,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-04T20:15:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OV",
@@ -9738,7 +8511,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-05T13:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
@@ -9932,7 +8705,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-06T11:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
@@ -10078,7 +8851,7 @@
    "booking": ""
   },
   {
-   "film": "die-al-cook-gala",
+   "film": "the-loneliest-man-in-town",
    "start": "2026-12-06T18:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
