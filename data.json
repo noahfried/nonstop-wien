@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:21+01:00",
+ "updated": "2026-12-06T13:18+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -134,6 +134,19 @@
    "score": 10
   },
   {
+   "slug": "abschied-in-der-nacht",
+   "title": "Abschied in der Nacht",
+   "url": "https://nonstopkino.at/movies/abschied-in-der-nacht/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/c80c3a09-cd8a-4372-a015-0f59b19fde10.jpg?fit=max&w=120",
+   "director": "Robert Enricon",
+   "cast": "Philippe Noiret, Romy Schneider, Jean Bouise, Joachim Hansen, Robert Hoffmann",
+   "year": 1975,
+   "runtime": 103,
+   "spoken": "Französisch",
+   "synopsis": "Frankreich 1944: Bei den deutschen Besetzern herrscht nervöse Spannung: Die Division \"Das Reich\" soll in die Normandie rücken. Das Verhalten der Miliz wird immer bedrohlicher. Julien entschließt sich deshalb seine Frau und Tochter sicherheitshalber in einem Schloß unterzubringen, damit diese dort das zweifellos nahe Ende des Krieges sicher abwarten können. Als er nach einiger Zeit dorthin zurückkehrt, findet er die verstümmelten Leichen seiner Frau und Tochter vor. Besinnungslos vor Schmerz stürzt er ins Schloß und holt aus einem Versteck ein altes Jagdgewehr, um die Mörder seiner Familie zur Strecke zu bringen. Kriegsdrama mit Romy Schneider über den Mord an einer Frau und ihrer Tochter 1944 in der Normandie.",
+   "score": null
+  },
+  {
    "slug": "after-hours",
    "title": "After Hours",
    "url": "https://nonstopkino.at/movies/after-hours/",
@@ -216,6 +229,27 @@
     "Romance"
    ],
    "score": 14
+  },
+  {
+   "slug": "als-der-weihnachtsmann-vom-himmel-fiel",
+   "title": "Als der Weihnachtsmann vom Himmel fiel",
+   "url": "https://nonstopkino.at/movies/als-der-weihnachtsmann-vom-himmel-fiel/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/d2d63afe-985d-4cdf-9835-630933a39eb1.jpg?fit=max&w=120",
+   "director": "Oliver Dieckmann",
+   "cast": "Alexander Scheer, Noah Kraus, Jessica Schwarz, Fritz Karl, Volker Lechtenbrink",
+   "year": 2011,
+   "runtime": 107,
+   "spoken": "Deutsch",
+   "synopsis": "Ben (Noah Kraus) fühlt sich in dem neuen Örtchen überhaupt nicht wohl. Seine Mutter (Jessica Schwarz) hat alle Hände voll zu tun, denn sie eröffnet einen Schokoladenladen. Und Charlotte (Mercedes Jadea Diaz), seine Nachbarin, scheint eine kleine Zicke zu sein. Aber dann fällt plötzlich Niklas Julebukk (Alexander Scheer), der letzte echte Weihnachtsmann, vom Himmel. Er, der wahre Kinderwünsche erfüllen kann, ist auf der Flucht vor Waldemar Wichteltod (Volker Lechtenbrink) und dessen Armee von Nussknackern. Diese wollen das Fest der Freude in eine reine Konsumorgie verwandeln. Sie haben alle Weihnachtshelfer eingesperrt und wollen Niklas vereisen. Ben hilft dem Weihnachtsmann selbstverständlich und Charlotte schliesst sich an, Wichteltod aufzuhalten und Weihnachten zu retten.",
+   "imdb": "tt1794725",
+   "rating": 5.6,
+   "votes": 320,
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "score": 0
   },
   {
    "slug": "alte-liebe",
@@ -1142,26 +1176,6 @@
    "score": 0
   },
   {
-   "slug": "der-illusionist",
-   "title": "Der Illusionist",
-   "url": "https://nonstopkino.at/movies/der-illusionist/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/cff8a06f-9aeb-4009-9158-eb819371bffa.jpeg?fit=max&w=120",
-   "director": "Sylvain Chomet",
-   "cast": "Jean-Claude Donda, Eilidh Rankin",
-   "year": 2010,
-   "runtime": 79,
-   "spoken": "",
-   "synopsis": "in alternder Bühnenmagier reist von Stadt zu Stadt, um sein Publikum zu finden. Als er in einem schottischen Dorf auf ein junges Mädchen trifft, das an seine Kunst glaubt, entsteht eine stille, zarte Verbindung zwischen den beiden. Sie begleitet ihn nach Edinburgh, wo sie gemeinsam eine neue, ungewohnte Art von Alltag aufbauen. Während die Welt um sie herum moderner und lauter wird, kämpft der Illusionist darum, seine Kunst lebendig zu halten. Das Mädchen wiederum entdeckt die Stadt, wächst über sich hinaus und beginnt, ihren eigenen Weg zu gehen. Ihre Beziehung bleibt voller Wärme, auch wenn sie sich langsam verändert.",
-   "imdb": "tt0775489",
-   "rating": 7.4,
-   "votes": 37962,
-   "genres": [
-    "Animation",
-    "Drama"
-   ],
-   "score": 29
-  },
-  {
    "slug": "der-lange-arm-der-kaiserin",
    "title": "Der lange Arm der Kaiserin.",
    "url": "https://nonstopkino.at/movies/der-lange-arm-der-kaiserin/",
@@ -1577,19 +1591,6 @@
     "War"
    ],
    "score": 0
-  },
-  {
-   "slug": "drei-filme-von-ueber-und-mit-franz-west",
-   "title": "Drei Filme von, über und mit Franz West",
-   "url": "https://nonstopkino.at/movies/drei-filme-von-ueber-und-mit-franz-west/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/9c51c367-12af-4da4-aef9-bcac449e4914.jpeg?fit=max&w=120",
-   "director": "Franz West, Bernhard Riff, Andreas Reiter Raabe, Heimo Zobernig",
-   "cast": "",
-   "year": 2026,
-   "runtime": 68,
-   "spoken": "",
-   "synopsis": "Zum zweiten Mal machen die Karlsplatz-Nachbar*innen Stadtkino und Wien Museum gemeinsame Sache und verbinden Museum und Kino mit einem spannenden Programm! Im Rahmen der Ausstellung „Franz West und Wien“ im Wien Museum zeigen wir drei Filme von, über und mit Franz West mit anschließendem Gespräch: Fareed Armaly - you still live in Karl Marx Hof, R: Franz West, Bernhard Riff, AT 1996, 12 min, Originalsprache: dt/engl Die Dekonstruktion und Transformation eines Gesprächsfragments zwischen Fareed Armaly und Franz West: Ausgehend von einer Bildstörung beim Abschalten des Videomonitors wird das Dialoggefüge YOU STILL LIVE IN KARL MARX HOF - NOT A(T ALL) zum Ausgangspunkt einer Diskussion zwischen Franz West, Bernhard Riff und Jürgen Walter, wie lange es dauert, den berühmten Wiener Gemeindebau abzuschreiten und die Gehgeschwindigkeit auf das Störsignal des Videobildes zu übertragen. a film about Franz West, R: Andreas Reiter Raabe, AT 2018, 43’17 min, Deutsch mit engl. Uts Andreas Reiter Raabe begleitete Franz West zwischen 2007 und 2012 mit der Kamera in seinem Atelier am Wiener Esteplatz. Der daraus entstandene Dokumentarfilm \"a film about Franz West“ gibt intime Einblicke in die intuitive Arbeitsweise Wests und die Zusammenarbeit mit Assistent*innen im Atelier. PREMIERE: Bernhard Riff / Franz West / Heimo Zobernig, R: Bernhard Riff, Franz West, Heimo Zobernig, AT 1999/2026, 12’26 min, Deutsch Video in drei Teilen: A - VORBESPRECHUNG. Gemeinsame Gedanken. Mit Franz West (Co-Initiator), Christian Meyer (Produzent), Doris Krumpl (Tänzerin), Janc Szeniczei (Grundwasser und U-Bahn), Getraut Gürtler (Tänzerin) und Bernhard Riff (Kameramann). B - Ankunft Heimo Zobernig (Initiator und Tänzer). TANZ-COLLAGE. C - AUSKLANG. Voller Hoffnung, tanzend (2. Kamera: Franz West).",
-   "score": null
   },
   {
    "slug": "duck-soup",
@@ -2136,19 +2137,6 @@
     "Thriller"
    ],
    "score": 7
-  },
-  {
-   "slug": "gerhard-gruber-am-klavier-lustiges-von-laurel-hardy-und-keaton",
-   "title": "Gerhard Gruber am Klavier: Lustiges von Laurel, Hardy und Keaton",
-   "url": "https://nonstopkino.at/movies/gerhard-gruber-am-klavier-lustiges-von-laurel-hardy-und-keaton/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/45338acd-1ec9-47aa-8624-648ffbf98d4b.jpeg?fit=max&w=120",
-   "director": "div.",
-   "cast": "Stan Laurel, Oliver Hardy, Buster Keaton",
-   "year": 1922,
-   "runtime": 82,
-   "spoken": "",
-   "synopsis": "Damals wie heute ist hier Lachen garantiert! Die kurzen Komödien der 1920- und 30er Jahre sind auch 100 Jahre nach ihrem Entstehen pures Vergnügen und sowohl für Kinder, als auch für Erwachsene ein großer Spaß. Zudem wirkt der ganz besondere Zauber, wenn man so weit in der Zeit zurückschauen kann: Als würde man durch ein Fenster in die Vergangenheit blicken! Dabei begleitet der großartige Stummfilmpianist Gerhard Gruber die Stummfilm-Komödien live am Klavier. Ein wirklich einzigartiges Kinoerlebnis für Groß und Klein! Laurel & Hardy, hierzulande auch als Dick und Doof bekannt, stolpern von einem Abenteuer ins nächste. Mal schlagen sie sich als Straßenmusikanten durch, mal wollen sie mitten im Sommer Christbäume verkaufen… Und Buster Keaton erhält in The Electric House unabsichtlich das falsche Diplom und wird prompt zum Ingenieur, obwohl er doch Botaniker ist! Mit den Filmen: Below Zero (Dick und Doof in tausend Nöten), US 1930, 20 min., mit Stan Laurel, Oliver Hardy The Finishing Touch (Das unfertige Fertighaus), US 1928, 19 min., mit Stan Laurel, Oliver Hardy The Electric House (Das vollelektrische Haus), US 1922, 23 min., mit Buster Keaton Big Business (Große Geschäfte), US 1929, 20 min, mit Stan Laurel, Oliver Hardy",
-   "score": null
   },
   {
    "slug": "gianni-e-le-donne",
@@ -2722,19 +2710,6 @@
    "score": 6
   },
   {
-   "slug": "kino-fuer-die-kleinsten-bunte-bande-stark-zusammen",
-   "title": "Kino für die Kleinsten: Bunte Bande: Stark zusammen!",
-   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-bunte-bande-stark-zusammen/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/e53a3027-b976-40e2-ad76-733641ce9dfa.jpeg?fit=max&w=120",
-   "director": "Diverse",
-   "cast": "",
-   "year": 2025,
-   "runtime": 60,
-   "spoken": "Deutsch",
-   "synopsis": "Veränderung ist bunt – manchmal aufregend, manchmal anstrengend. Aber gemeinsam geht alles leichter! Zwei freche Kinder zeigen: Großwerden muss nicht eilig sein und macht jede Menge Spaß. Auch Farben und Formen treiben ihr eigenes Spiel: Aus einem Klecks wird plötzlich ein Ball oder eine Krone. Mit bunter Wolle und flinken Nadeln findet ein alter Mann neue Freunde – und ein Hobby, das sein Herz wärmt. Ein Cowboy und sein Pferd erzählen von Nähe, Vertrauen und dem Glück, die passende Herde zu finden. Eine kleine Maus besiegt Hunger und Angst – und gewinnt dabei einen Freund. Und wer ist deine Bande? (Thomas Renoldner)",
-   "score": null
-  },
-  {
    "slug": "kino-fuer-die-kleinsten-oh-was-hast-du-denn-entdeckt",
    "title": "Kino für die Kleinsten: Oh, Was hast du denn entdeckt?",
    "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-oh-was-hast-du-denn-entdeckt/",
@@ -2913,6 +2888,27 @@
     "Mystery"
    ],
    "score": 37
+  },
+  {
+   "slug": "last-holiday",
+   "title": "Last Holiday",
+   "url": "https://nonstopkino.at/movies/last-holiday/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/71445335-acb8-4143-b89b-2955418ea8f8.jpg?fit=max&w=120",
+   "director": "Wayne Wang",
+   "cast": "Queen Latifah, LL Cool J, Timothy Hutton",
+   "year": 2006,
+   "runtime": 112,
+   "spoken": "Englisch",
+   "synopsis": "Kochwarenfachverkäuferin Georgia träumt vom Dasein als Gourmetköchin und einer Beziehung mit ihrem Schwarm und Kollegen Sean als die Diagnose Hirntumor ihr Leben völlig aus der Bahn wirft. Um die letzten Tage zu genießen und einfach noch einmal so richtig auf den Putz zu hauen, jettet sie nach Europa, steigt unter falschem Namen im besten Grand Hotel am Platze ab und leistet sich feurige Affären mit Politikern, Sterne-Köchen und schließlich gar dem Besitzer ihrer Kaufhauskette.",
+   "imdb": "tt0408985",
+   "rating": 6.7,
+   "votes": 43852,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "score": 35
   },
   {
    "slug": "learning-by-doing",
@@ -3487,26 +3483,6 @@
     "Horror"
    ],
    "score": 46
-  },
-  {
-   "slug": "nikolo-austrian-filmfestival-kinderfilme",
-   "title": "Nikolo – Austrian Filmfestival Kinderfilme",
-   "url": "https://nonstopkino.at/movies/nikolo-austrian-filmfestival-kinderfilme/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/0edeb19b-44fd-4d7e-a1e6-257c6f4cd59b.jpeg?fit=max&w=120",
-   "director": "div.",
-   "cast": "",
-   "year": 2026,
-   "runtime": 60,
-   "spoken": "Deutsch",
-   "synopsis": "Am Vorabend zum Nikolotag feiert das Austrian Filmfestival das Nikolofest mit Kinderfilmen. Das Programm ist geeignet für Kinder ab 8 Jahren. Animak - Animals on the toilet (Jaromir Plachý, Tschechien, 2 Min.) Packed up! (Naftali B. Francisco, Clara Delpin und Clarissa Macku, AT, 2 Min.) Kindersicher (Loric Demander, AT, 6 Min., witzige Kurzdoku) Das Herzstück des Programms ist die Weltpremiere des entzückenden Kinderfilms: NIKOLO (Peter Moraldo, AT 2026, 18 Min.) Die kleine Hannah hat sich das ganze Jahr auf den Nikolo gefreut – doch dieses Mal ist alles anders. Etwas stimmt nicht mit ihm. Während die Familienfeier ihren Lauf nimmt, muss Hannah eine Entscheidung treffen…",
-   "imdb": "tt47893894",
-   "rating": null,
-   "votes": 0,
-   "genres": [
-    "Comedy",
-    "Short"
-   ],
-   "score": 0
   },
   {
    "slug": "no-good-men",
@@ -4115,27 +4091,6 @@
    "score": 30
   },
   {
-   "slug": "the-big-country-weites-land",
-   "title": "The Big Country (Weites Land)",
-   "url": "https://nonstopkino.at/movies/the-big-country-weites-land/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/de34434c-6a68-4165-8c61-df03976e4f75.jpeg?fit=max&w=120",
-   "director": "William Wyler",
-   "cast": "Gregory Peck, Jean Simmons, Charlton Heston, Carroll Baker u.a.",
-   "year": 1958,
-   "runtime": 166,
-   "spoken": "Englisch",
-   "synopsis": "Ein aus dem Osten stammender Gentleman gerät in eine erbitterte Fehde zwischen Rancherfamilien um Wasserrechte. Gregory Peck spielt den ruhigen Außenseiter, dessen Haltung die eskalierenden Eitelkeiten der Patriarchen herausfordert. Ein Western, der weniger auf Schießereien setzt - Konflikte lösen sich nicht allein durch Gewalt, sondern durch Charakter und Standhaftigkeit. Wyler nutzt lange Einstellungen, und Jerome Moross’ Musik und um die Prärie als aktiven Gegenpart zu den Figuren zu positionieren. THE BIG COUNTRY war eine aufwändige Produktion mit mehreren Drehbuchfassungen. Vom hervorragend besetzten Cast ist Burl Ives besonders zu erwähnen. Er erhielt einen Oscar als Nebendarsteller. Der Film wird oft als nachdenklicher, bildstarker Western gewertet, der klassische Genre‑Konventionen dehnt und die Landschaft als zusätzliche Protagonistin einsetzt. Ein Werk, das Wyler unmittelbar vor seinem Monumentalfilm BEN‑HUR drehte.",
-   "imdb": "tt0051411",
-   "rating": 7.9,
-   "votes": 24982,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Western"
-   ],
-   "score": 52
-  },
-  {
    "slug": "the-color-purple",
    "title": "The Color Purple",
    "url": "https://nonstopkino.at/movies/the-color-purple/",
@@ -4483,27 +4438,6 @@
     "Thriller"
    ],
    "score": 103
-  },
-  {
-   "slug": "the-social-reckoning",
-   "title": "The Social Reckoning",
-   "url": "https://nonstopkino.at/movies/the-social-reckoning/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/201c83eb-a523-4821-9d3e-af90d79856a2.jpg?fit=max&w=120",
-   "director": "Aaron Sorkin",
-   "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Bill Burr",
-   "year": 2026,
-   "runtime": 112,
-   "spoken": "Englisch",
-   "synopsis": "Frances Haugen, eine junge Facebook-Ingenieurin, bittet Jeff Horwitz, einen Reporter des Wall Street Journal, um Hilfe, um sich auf eine gefährliche Reise zu begeben, die schließlich dazu führt, dass die bestgehüteten Geheimnisse des sozialen Netzwerks aufgedeckt werden.",
-   "imdb": "tt37510326",
-   "rating": 6.5,
-   "votes": 16279,
-   "genres": [
-    "Biography",
-    "Drama",
-    "Thriller"
-   ],
-   "score": 37
   },
   {
    "slug": "the-song-of-songs",
@@ -5180,26 +5114,6 @@
    "score": 97
   },
   {
-   "slug": "wolfen-35mm",
-   "title": "Wolfen (35mm)",
-   "url": "https://nonstopkino.at/movies/wolfen-35mm/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/b1e8ef59-d812-4fa4-8182-0096ba3852b4.jpeg?fit=max&w=120",
-   "director": "Michael Wadleigh",
-   "cast": "Albert Finney, Diane Venora, Edward James Olmos, Gregory Hines, Tom Noonan",
-   "year": 1981,
-   "runtime": 114,
-   "spoken": "Englisch",
-   "synopsis": "Im New Yorker Battery Park werden mehrere Leichen gefunden, offenbar von einem Tier zerfetzt. Unter den Opfern befindet sich ein prominenter Immobilienentwickler. Detective Dewey Wilson (Albert Finney) übernimmt den Fall und stößt gemeinsam mit der Psychologin Rebecca Neff (Diane Venora) bald auf Spuren, die sich jeder rationalen Erklärung entziehen. Ein mysteriöses Haar lässt sich keiner bekannten Spezies zuordnen, während immer mehr Hinweise auf die legendären „Wolfen“ hindeuten…",
-   "imdb": "tt0083336",
-   "rating": 6.3,
-   "votes": 13149,
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "score": 24
-  },
-  {
    "slug": "yo-la-peor-de-todas-ich-die-unwuerdigste-von-allen",
    "title": "Yo, la peor de todas (Ich, die Unwürdigste von allen)",
    "url": "https://nonstopkino.at/movies/yo-la-peor-de-todas-ich-die-unwuerdigste-von-allen/",
@@ -5261,1005 +5175,9 @@
     "Fantasy"
    ],
    "score": 73
-  },
-  {
-   "slug": "zirkuskind",
-   "title": "Zirkuskind",
-   "url": "https://nonstopkino.at/movies/zirkuskind/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/901343bc-1bab-4c84-854f-edc12744a267.jpg?fit=max&w=120",
-   "director": "Anna Koch, Julia Lemke",
-   "cast": "Santino Frank, Giordano Frank, Ehe Frank, Angie Frank, u.a.",
-   "year": 2025,
-   "runtime": 86,
-   "spoken": "Deutsch",
-   "synopsis": "Santino ist elf Jahre alt und der Zirkus ist sein Zuhause. Das ganze Jahr über ist der aufgeweckte Junge unterwegs und packt, wie alle Mitglieder seiner großen Zirkusfamilie, bei Vorstellungen und beim Auf- und Abbau der Zelte mit an. Besonders gerne verbringt Santino Zeit mit seinem Opa Ehe, der aus seinem bewegten Leben als Zirkusdirektor erzählt. Die liebevolle Beziehung zwischen den beiden, ebenso wie die fantasievollen Animationen zu Opa Ehes Geschichten, verleihen ZIRKUSKIND eine berührende Tiefe.",
-   "imdb": "tt35449402",
-   "rating": 7.9,
-   "votes": 66,
-   "genres": [
-    "Documentary",
-    "Family"
-   ],
-   "score": 0
   }
  ],
  "screenings": [
-  {
-   "film": "i-play-rocky",
-   "start": "2026-12-05T13:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-illusionist",
-   "start": "2026-12-05T13:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-05T13:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-05T13:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-frechste-troll-der-welt-krolle-bolle",
-   "start": "2026-12-05T14:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-05T14:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gerhard-gruber-am-klavier-lustiges-von-laurel-hardy-und-keaton",
-   "start": "2026-12-05T14:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "auf-der-suche-nach-der-weihnachtswerkstatt",
-   "start": "2026-12-05T14:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-05T14:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-05T14:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-12-05T14:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-12-05T14:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-05T14:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "noestlinger-sowieso-und-ueberhaupt",
-   "start": "2026-12-05T15:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-05T15:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-05T15:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ein-talent-fuers-morden",
-   "start": "2026-12-05T15:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T15:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "madagascar",
-   "start": "2026-12-05T15:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-12-05T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-12-05T15:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-05T15:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-05T15:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "london",
-   "start": "2026-12-05T15:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "noestlinger-sowieso-und-ueberhaupt",
-   "start": "2026-12-05T15:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "nikolo-austrian-filmfestival-kinderfilme",
-   "start": "2026-12-05T16:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-05T16:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "aufputzt-is",
-   "start": "2026-12-05T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-12-05T16:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T16:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "aufregung-um-weihnachten",
-   "start": "2026-12-05T16:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-12-05T16:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ein-tag-ohne-frauen",
-   "start": "2026-12-05T16:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T16:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T16:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-05T17:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nikolo-austrian-filmfestival-kinderfilme",
-   "start": "2026-12-05T17:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-05T17:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-05T17:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "baba-whats-your-plan",
-   "start": "2026-12-05T17:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-05T17:15:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-05T17:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-05T17:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-05T17:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-05T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-05T17:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-05T17:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "identitti",
-   "start": "2026-12-05T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-05T17:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "alte-liebe",
-   "start": "2026-12-05T17:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-05T17:45:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-05T17:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "pardon-us",
-   "start": "2026-12-05T17:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "liebhaberinnen",
-   "start": "2026-12-05T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-05T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-piano",
-   "start": "2026-12-05T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "zirkuskind",
-   "start": "2026-12-05T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-05T18:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-05T18:05:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-12-05T18:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-05T18:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-05T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-05T18:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-sugarland-express",
-   "start": "2026-12-05T18:15:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-shop-around-the-corner",
-   "start": "2026-12-05T19:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-05T19:15:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T19:15:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T19:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-05T19:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-05T19:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-05T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-05T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-05T19:45:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "la-pirate",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-05T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-05T20:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-05T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-05T20:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-05T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-social-reckoning",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "der-perfekte-urlaub",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "holy-smoke",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "jaws",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-05T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-05T20:35:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-05T20:50:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-05T21:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-sixth-sense",
-   "start": "2026-12-05T21:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-05T21:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-piano-tuner",
-   "start": "2026-12-05T21:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wolfen-35mm",
-   "start": "2026-12-05T22:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "kino-fuer-die-kleinsten-bunte-bande-stark-zusammen",
-   "start": "2026-12-06T11:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-06T11:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-third-man",
-   "start": "2026-12-06T12:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-big-country-weites-land",
-   "start": "2026-12-06T12:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-12-06T12:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-06T12:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "noestlinger-sowieso-und-ueberhaupt",
-   "start": "2026-12-06T12:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-06T12:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2026-12-06T12:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-06T12:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-06T12:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-12-06T12:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-12-06T12:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-06T13:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nausicaae-aus-dem-tal-der-winde",
-   "start": "2026-12-06T13:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-06T13:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "drei-filme-von-ueber-und-mit-franz-west",
-   "start": "2026-12-06T13:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-06T13:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
   {
    "film": "the-hunger-games-sunrise-on-the-reaping",
    "start": "2026-12-06T13:45:00+01:00",
@@ -9752,6 +8670,14 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2026-12-11T17:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "learning-by-doing",
    "start": "2026-12-11T17:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -9802,6 +8728,14 @@
    "start": "2026-12-11T20:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2026-12-11T20:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -9867,6 +8801,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2026-12-12T17:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   },
   {
@@ -9948,6 +8890,14 @@
    "start": "2026-12-12T20:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2026-12-12T20:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -10077,6 +9027,14 @@
    "film": "das-wandelnde-schloss",
    "start": "2026-12-13T17:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "last-holiday",
+   "start": "2026-12-13T17:00:00+01:00",
+   "cinema": "Votiv Kino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -11086,6 +10044,14 @@
    "booking": ""
   },
   {
+   "film": "love-actually",
+   "start": "2026-12-23T20:00:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "dishonored",
    "start": "2026-12-23T20:15:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11130,6 +10096,22 @@
    "booking": ""
   },
   {
+   "film": "weihnachten-der-tiere",
+   "start": "2026-12-24T12:00:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "als-der-weihnachtsmann-vom-himmel-fiel",
+   "start": "2026-12-24T12:30:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "die-unendliche-geschichte",
    "start": "2026-12-24T13:00:00+01:00",
    "cinema": "Filmcasino",
@@ -11143,6 +10125,16 @@
    "cinema": "Filmcasino",
    "lang": "OmeU",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "morgen-findus-wirds-was-geben",
+   "start": "2026-12-24T13:00:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "DF",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12596,6 +11588,16 @@
   {
    "film": "sobibor-14-octobre-1943-16-heures",
    "start": "2027-01-28T19:30:00+01:00",
+   "cinema": "Bellaria Kino",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "abschied-in-der-nacht",
+   "start": "2027-02-04T19:30:00+01:00",
    "cinema": "Bellaria Kino",
    "lang": "OmdU",
    "tags": [
