@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:07+01:00",
+ "updated": "2026-12-10T19:40+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -182,27 +182,6 @@
    "score": 88
   },
   {
-   "slug": "alice-im-wunderland",
-   "title": "Alice im Wunderland",
-   "url": "https://nonstopkino.at/movies/alice-im-wunderland/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/1a6afc1a-b87e-42c2-82d2-9c6d1c88bc2a.png?fit=max&w=120",
-   "director": "W.W. Young",
-   "cast": "Viola Savoy, Herbert Rice, Harry Marks, Louis Merkle, William Tilden",
-   "year": 1915,
-   "runtime": 52,
-   "spoken": "Englisch",
-   "synopsis": "Stummfilmklassiker live vertont: Mit elektrischer Geige und Gitarre lässt SquarEars die Stummfilme mit modernen Klängen in neuem Glanz strahlen. Das Duo SquarEars besteht aus den Musikern Paul Zlattinger und Sebastian Elias Weiss. Alice geht mit ihrer Schwester zu einem Picknick, schläft dann ein und träumt von einem Wunderland voller sprechender Tiere und herumlaufender Spielkarten.",
-   "imdb": "tt0004873",
-   "rating": 6.1,
-   "votes": 1057,
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "score": 0
-  },
-  {
    "slug": "alien",
    "title": "Alien",
    "url": "https://nonstopkino.at/movies/alien/",
@@ -261,25 +240,6 @@
     "Comedy",
     "Family",
     "Fantasy"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "alte-liebe",
-   "title": "Alte Liebe",
-   "url": "https://nonstopkino.at/movies/alte-liebe/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/bb04f78f-54b8-49f9-a54a-a738b33826ff.jpg?fit=max&w=120",
-   "director": "Andreas Dresen",
-   "cast": "Dagmar Manzel, Joachim Król",
-   "year": 2026,
-   "runtime": 110,
-   "spoken": "Deutsch",
-   "synopsis": "Lore (Dagmar Manzel) und Harry (Joachim Król) sind seit fast 40 Jahren verheiratet, und zwischen ihnen herrscht selten Ruhe. Alte Geschichten, verpasste Chancen und die Unsicherheiten des Ruhestands sorgen regelmäßig für hitzige Diskussionen. Lore fürchtet, neben dem frisch pensionierten Harry im Garten zu versauern, während er sich nach Beständigkeit und innerer Ruhe sehnt. Einzig bei einem Thema sind sie sich einig: Ihre Tochter Gloria hat in Liebesdingen wenig Glück. Nun will sie zum dritten Mal heiraten – diesmal einen wohlhabenden Mann, der fast wie ein Vater für Harry wirkt. Basiert auf dem gleichnamigen Roman von Elke Heidenreich.",
-   "imdb": "tt44112686",
-   "rating": 7.5,
-   "votes": 82,
-   "genres": [
-    "Drama"
    ],
    "score": 0
   },
@@ -365,25 +325,6 @@
     "Musical"
    ],
    "score": 14
-  },
-  {
-   "slug": "animals-in-war",
-   "title": "Animals in War",
-   "url": "https://nonstopkino.at/movies/animals-in-war/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/26a7174b-647d-4cb0-9503-ef2616d04693.jpeg?fit=max&w=120",
-   "director": "Sviatoslav Kostiuk, Andriy Lidahovskyi, Alexei Mamedov",
-   "cast": "Andrey Isaenko, Denis Kapustin, Olga Korotyayeva, Maryna Koshkina, Sean Penn",
-   "year": 2026,
-   "runtime": 98,
-   "spoken": "Ukrainisch, Englisch",
-   "synopsis": "Was geschieht mit Tieren, wenn der Krieg ihre Welt erreicht? ANIMALS IN WAR vereint sieben fiktionale Kurzgeschichten, die von tatsächlichen Erlebnissen während der russischen Invasion der Ukraine inspiriert sind. Ein Kaninchen, eine Kuh, eine Katze und andere Tiere werden zu unerwarteten Begleitern von Menschen, die mit Gefahr, Flucht und Verlust konfrontiert sind. Durch sie werden Angst, Zuneigung und Widerstandskraft auf besondere Weise sichtbar. Die Geschichten führen durch Dörfer, Städte und Naturlandschaften und zeigen unterschiedliche Seiten des Kriegs. Mal geht es um Bindungen, die Menschen Halt geben, mal um die seltsamen, bisweilen absurden Momente eines Alltags unter ständiger Bedrohung. Gemeinsam machen sie deutlich, dass Krieg nicht am Schlachtfeld endet, sondern auch Tiere und ihre Lebensräume trifft. Sieben Regisseure und Regisseurinnen, darunter Myroslav Slaboshpytskyi und Andrii Lidahovskyi, haben an diesem Episodenfilm mitgewirkt; in einer Geschichte spielt Sean Penn. Zwischen Drama, leisem Humor und Mitgefühl erzählt ANIMALS IN WAR davon, wie die Fürsorge für ein anderes Lebewesen selbst in schweren Zeiten Hoffnung schenken kann.",
-   "imdb": "tt32203874",
-   "rating": 7.3,
-   "votes": 123,
-   "genres": [
-    "Drama"
-   ],
-   "score": 8
   },
   {
    "slug": "ash-and-crayons-%d0%b4%d1%96%d1%82%d0%b8-%d1%83-%d0%b2%d0%be%d0%b3%d0%bd%d1%96",
@@ -761,25 +702,6 @@
    "score": 1
   },
   {
-   "slug": "cafe-elektric",
-   "title": "Café Elektric",
-   "url": "https://nonstopkino.at/movies/cafe-elektric/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/cfa21b38-f194-4104-871b-ad156cf498af.png?fit=max&w=120",
-   "director": "GUSTAV UCICKY",
-   "cast": "MARLENE DIETRICH, WILLI FORST, IGO SYM, FRITZ ALBERTI, NINA VANNA, ALBERT KERSTEN,",
-   "year": 1927,
-   "runtime": 87,
-   "spoken": "",
-   "synopsis": "Gelacht wird im Café Elektric viel, für Hansi ist das Erzeugen guter Stimmung gar an ihren finanziellen Erfolg als Sexarbeiterin gebunden. Auch Erni, Tochter aus reichem Hause, amüsiert sich mit strahlender Fassade, während sie das Tanzbein schwingt und dem kleinkriminellen Schürzenjäger Fredl verfällt. Neben Willi Forst ist Marlene Dietrich in diesem bis heute bestechenden Wiener »Sittenfilm« in ihrer ersten Hauptrolle zu sehen.",
-   "imdb": "tt0017726",
-   "rating": 6.2,
-   "votes": 205,
-   "genres": [
-    "Drama"
-   ],
-   "score": 0
-  },
-  {
    "slug": "cage-wolves",
    "title": "Cage Wolves",
    "url": "https://nonstopkino.at/movies/cage-wolves/",
@@ -920,25 +842,6 @@
     "Biography",
     "Drama",
     "Music"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "chronicle",
-   "title": "Chronicle",
-   "url": "https://nonstopkino.at/movies/chronicle/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/488d204d-89d9-417c-97e8-2cb090cff80b.jpeg?fit=max&w=120",
-   "director": "Martin Kollár",
-   "cast": "",
-   "year": 2025,
-   "runtime": 70,
-   "spoken": "Slowenisch",
-   "synopsis": "In seiner hinreißend fotografierten Chronik der laufenden Ereignisse erzählt der vielfach ausgezeichnete slowakische Fotokünstler, Kameramann und Dokumentarfilmer Martin Kollár keine zusammenhängende Geschichte mit festen Personen- er sammelt Augenblicke von großer Eindringlichkeit und Einzigartigkeit. Nahezu wortlos, allein durch die Kraft der Bilder erkundet sein Film das Leben in einem Land, das aus dem Winterschlaf erwacht und in dem alles zugleich vertraut und doch ganz fremd ist. Bild für Bild, Einstellung für Einstellung, Tableau für Tableau formt sich unter Martin Kollárs messerscharfen Blick ein Kaleidoskop der menschlichen Existenz, das verbunden mit seinem besonderen Gespür für das Absurde im Alltäglichen ganz nah und doch unendlich weit entfernt scheint.",
-   "imdb": "tt36904199",
-   "rating": null,
-   "votes": 0,
-   "genres": [
-    "Documentary"
    ],
    "score": 0
   },
@@ -1317,19 +1220,6 @@
     "Drama"
    ],
    "score": 29
-  },
-  {
-   "slug": "der-lange-arm-der-kaiserin",
-   "title": "Der lange Arm der Kaiserin.",
-   "url": "https://nonstopkino.at/movies/der-lange-arm-der-kaiserin/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/259e3f6e-621e-4fb8-aa57-73f96c8651d5.jpeg?fit=max&w=120",
-   "director": "Susanne Riegler",
-   "cast": "",
-   "year": 2012,
-   "runtime": 64,
-   "spoken": "Deutsch",
-   "synopsis": "Frauen waren schon immer mit der Situation konfrontiert, dass zumindest eine ihrer Schwangerschaften ungewollt war und sie diese beenden wollten. Die Entscheidung für einen Abbruch fiel und fällt meist aus Sorge, dass sie, bzw. das Paar sich nicht ausreichend um dieses oder bereits vorhandene Kinder kümmern konnten. Auf dieses fundamentale Bedürfnis von Frauen, selbst zu bestimmen wieviele Kinder sie wann gebären möchte, haben Staaten sehr unterschiedlich reagiert. Aus dem Bemühen heraus, möglichst viele Untertanen zu haben, wurden Frauen meist mit den unterschiedlichsten Massnahmen gezwungen, alle Schwangerschaften auszutragen. Und zwar unabhängig davon, ob sie sich zum Austragen der Schwangerschaft und dem Erziehen des Kindes in der Lage sahen. Aus diesem Gegensatz zwischen den Bedürfnissen von Frauen und der autoritären Machtdemonstration von Staaten ergaben sich unvorstellbar tragische Szenarien und oft genug auch tödliche Folgen für die betroffenen Frauen. Diese Situationen werden in dem Film, ‘Der lange Arm der Kaiserin’ aus der Sicht von verschiedenen ZeitzeugenInnen authentisch geschildert.",
-   "score": null
   },
   {
    "slug": "der-perfekte-urlaub",
@@ -1741,27 +1631,6 @@
     "Musical"
    ],
    "score": 38
-  },
-  {
-   "slug": "duel",
-   "title": "Duel",
-   "url": "https://nonstopkino.at/movies/duel/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/fb9e2ca5-0397-43db-b7b8-1e00b2547fc2.jpg?fit=max&w=120",
-   "director": "Steven Spielberg",
-   "cast": "Dennis Weaver, Jacqueline Scott, Carey Loftin",
-   "year": 1971,
-   "runtime": 90,
-   "spoken": "Englisch",
-   "synopsis": "»Wir fahr’n, fahr’n, fahr’n auf der Autobahn« heißt es bei Kraftwerk – aber was, wenn statt Freude am Fahren plötzlich Angstschweiß ausbricht? Handelsvertreter David entkommt dem Streit mit seiner Frau, indem er sich in seinen roten Plymouth setzt und einfach losfährt. Hinter ihm die Sorgen, vor ihm die endlose Weite des Highways. Aus einer harmlosen Überholsituation mit einem Tanklaster entwickelt sich jedoch eine mörderische Verfolgungsjagd, und Motorenlärm, Straßenstaub sowie zunehmende Verzweiflung verdichten sich zu einem schlichten wie wirkungsvollen Thriller. Mit gerade einmal 24 Jahren entwirft Spielberg in seinem zunächst fürs Fernsehen gedrehten DUEL eine Versuchsanordnung, auf die er später immer wieder zurückgreifen wird: ein Allerweltstyp im Kampf gegen eine übermächtige Bedrohung. (Florian Widegger)",
-   "imdb": "tt0067023",
-   "rating": 7.6,
-   "votes": 87786,
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "favorite": true,
-   "score": 87
   },
   {
    "slug": "dune-part-three",
@@ -2910,25 +2779,6 @@
    "score": 2
   },
   {
-   "slug": "la-mia-famiglia-italiana",
-   "title": "La mia famiglia italiana",
-   "url": "https://nonstopkino.at/movies/la-mia-famiglia-italiana/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a0884fdf-cc49-473a-8e6e-76cfca0f33f2.jpg?fit=max&w=120",
-   "director": "Gianni Di Gregorio",
-   "cast": "Gianni Di Gregorio, Greta Scarano, Alessandro Bedetti, Andrea De Satti, Hildegard De Stefano, Iaia Forte",
-   "year": 2025,
-   "runtime": 98,
-   "spoken": "Italienisch",
-   "synopsis": "Ein pensionierter Professor in seinen Siebzigern geniesst ein ruhiges Leben, bis seine Tochter, die mitten in einer Ehekrise steckt, mit ihren beiden ungestümen Kindern bei ihm auftaucht. Als seine sorgenfreie Routine aus den Fugen gerät, wird er in das familiäre Chaos hineingezogen. Durch diesen emotionalen Umbruch entdeckt er, dass die Liebe trotz aller Schwierigkeiten, Opfer und Herausforderungen immer lebenswert ist.",
-   "imdb": "tt34730492",
-   "rating": 6.2,
-   "votes": 205,
-   "genres": [
-    "Comedy"
-   ],
-   "score": 1
-  },
-  {
    "slug": "la-perra",
    "title": "La Perra – Die Hündin",
    "url": "https://nonstopkino.at/movies/la-perra/",
@@ -3074,19 +2924,6 @@
     "Fantasy"
    ],
    "score": 6
-  },
-  {
-   "slug": "lesung-gerhard-gruber",
-   "title": "Lesung Gerhard Gruber",
-   "url": "https://nonstopkino.at/movies/lesung-gerhard-gruber/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/16e30851-04e4-419a-bf61-315c8b4518d8.png?fit=max&w=120",
-   "director": "",
-   "cast": "",
-   "year": null,
-   "runtime": 60,
-   "spoken": "Deutsch",
-   "synopsis": "Gerhard Gruber hat sein Leben dem Stummfilm verschrieben und ist der wohl bekannteste Stummfilmpianist Österreichs. Begonnen hat er jedoch als Jazzpianist und Theaterkomponist. Als 1988 in Linz ein alter Gaumont-Wanderprojektor der Öffentlichkeit vorgestellt werden sollte, begleitete er zum ersten Mal Stummfilme live. Es war ein Erweckungserlebnis, und seither »glüht« er für den Stummfilm, wie er selbst sagt. Weit über 700 Stummfilme hat er in seinem Repertoire – weltbekannte genauso wie Raritäten. Vor der Vorstellung zu CAFÉ ELEKTRIC liest er aus seinem 2026 im Verlag Filmarchiv Austria erschienenen Buch STUMMFILMLEBEN.",
-   "score": null
   },
   {
    "slug": "liebhaberinnen",
@@ -3364,19 +3201,6 @@
     "Drama"
    ],
    "score": 30
-  },
-  {
-   "slug": "merd-saplo-and-hybrid-archives",
-   "title": "Merd Saplo and hybrid archives",
-   "url": "https://nonstopkino.at/movies/merd-saplo-and-hybrid-archives/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/accc5303-b273-42b2-a6af-804b93d4cfc3.jpeg?fit=max&w=120",
-   "director": "div.",
-   "cast": "",
-   "year": 2026,
-   "runtime": 60,
-   "spoken": "",
-   "synopsis": "Aufpreis: 5€ Kurzfilmprogramm mit live Neuvertonung Kick-off der online Plattform Medienwerkstatt ON Im Dezember 2026 erblickt die neue Plattform Medienwerkstatt ON das virtuelle Licht der Welt. Zu diesem Anlass holt die Medienwerkstatt Wien ein paar (G)Oldies aus ihrem Archiv hervor: Herzliche Einladung zu einem hybriden Programm in den Breitenseer Lichtspielen! Mit experimentellen Videos der 80er und 90er Jahre, live vertont von Merd Saplo. Ein bisschen Zeitreise, ein bisschen Zukunftsmusik. Kuratiert von Natalie Hamrlik & Magdalena Scheicher mit Videos von Eva Brunner-Szabo, Ilse Gassinger, Gerda Lampalzer, Ursula Pürrer & Ashley Hans Scheirl, Anna Steininger Intro Gerda Lampalzer & Magdalena Scheicher Infos: medienwerkstatt-wien.at",
-   "score": null
   },
   {
    "slug": "mila-marija",
@@ -5124,26 +4948,6 @@
    "score": 5
   },
   {
-   "slug": "traces-%d1%81%d0%bb%d1%96%d0%b4%d0%b8",
-   "title": "Traces (Сліди)",
-   "url": "https://nonstopkino.at/movies/traces-%d1%81%d0%bb%d1%96%d0%b4%d0%b8/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/0a1b1959-44d7-425d-ac9c-9ed74f1ec3ab.jpeg?fit=max&w=120",
-   "director": "Alisa Kovalenko, Marysia Nikitiuk",
-   "cast": "Olha Cherniak, Iryna Dovhan, Liudmyla Mefodiivna",
-   "year": 2026,
-   "runtime": 85,
-   "spoken": "Ukrainisch",
-   "synopsis": "Seit Beginn der russischen Aggression gegen die Ukraine im Jahr 2014 haben sexualisierte Gewalt und Folter Spuren hinterlassen, die oft im Verborgenen bleiben. TRACES erzählt von sechs Ukrainerinnen, die diese Verbrechen überlebt haben und nicht länger schweigen wollen. Im Mittelpunkt steht Iryna Dovhan, die selbst in russischer Gefangenschaft war und heute als Menschenrechtsaktivistin arbeitet. Sie reist in Regionen, die von Besatzung und Krieg geprägt sind, sammelt Zeugenaussagen und bringt betroffene Frauen zusammen. In der Gemeinschaft von SEMA Ukraine finden die Überlebenden gegenseitige Unterstützung. Ihre Lebensgeschichten unterscheiden sich, doch sie verbindet der Wunsch, gehört zu werden und Gerechtigkeit zu erfahren. Die Regisseurinnen Alisa Kovalenko und Marysia Nikitiuk richten den Blick nicht allein auf die erlittene Gewalt, sondern vor allem auf die Frauen, ihre Beziehungen und ihren gemeinsamen Einsatz. Der Film TRACES, der seine Weltpremiere auf der Berlinale 2026 feierte, dokumentiert Kriegsverbrechen und fragt zugleich, was es bedeutet, nach traumatischen Erfahrungen die eigene Stimme wiederzufinden. Ein Film über die langen Schatten des Krieges, über Solidarität und den Mut, sich nicht zum Schweigen bringen zu lassen.",
-   "imdb": "tt39368581",
-   "rating": 7.8,
-   "votes": 101,
-   "genres": [
-    "Documentary",
-    "Drama"
-   ],
-   "score": 0
-  },
-  {
    "slug": "trainspotting-4k-restauration",
    "title": "Trainspotting",
    "url": "https://nonstopkino.at/movies/trainspotting-4k-restauration/",
@@ -5654,753 +5458,6 @@
  ],
  "screenings": [
   {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-09T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-09T18:25:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "baba-whats-your-plan",
-   "start": "2026-12-09T19:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-09T19:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-09T19:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-09T19:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-piano-tuner",
-   "start": "2026-12-09T19:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-09T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-09T19:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-09T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "london",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "chronicle",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "alice-im-wunderland",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "merd-saplo-and-hybrid-archives",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-holiday",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "empire-of-the-sun",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-09T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-09T20:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-09T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-09T20:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-09T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-09T20:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-09T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-09T20:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "alien",
-   "start": "2026-12-09T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-terminator",
-   "start": "2026-12-09T20:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "traces-%d1%81%d0%bb%d1%96%d0%b4%d0%b8",
-   "start": "2026-12-09T20:30:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-09T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-09T20:40:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "stage-fright",
-   "start": "2026-12-09T21:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "identitti",
-   "start": "2026-12-09T21:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-09T22:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "alte-liebe",
-   "start": "2026-12-10T14:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-10T15:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "aufputzt-is",
-   "start": "2026-12-10T15:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-lieben-eltern",
-   "start": "2026-12-10T15:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-10T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-10T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-12-10T15:25:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-lieben-eltern",
-   "start": "2026-12-10T15:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-10T15:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-10T15:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-10T15:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "chopin-eine-sonate-in-paris",
-   "start": "2026-12-10T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-12-10T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-10T16:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "identitti",
-   "start": "2026-12-10T16:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-10T16:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "atmosphere",
-   "start": "2026-12-10T17:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-10T17:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-10T17:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-10T17:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-10T17:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-10T17:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-10T17:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-10T17:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-10T17:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "jim-queen",
-   "start": "2026-12-10T17:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-10T17:20:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-10T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-10T17:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-10T17:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "lesung-gerhard-gruber",
-   "start": "2026-12-10T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-10T17:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-piano-tuner",
-   "start": "2026-12-10T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "atmosphere",
-   "start": "2026-12-10T17:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2026-12-10T17:45:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-12-10T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-10T17:45:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-10T18:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-10T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-10T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "de-eso-no-se-habla-i-dont-want-to-talk-about-it",
-   "start": "2026-12-10T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmeU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "duel",
-   "start": "2026-12-10T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "animals-in-war",
-   "start": "2026-12-10T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-10T18:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-10T18:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "cafe-elektric",
-   "start": "2026-12-10T18:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "baba-whats-your-plan",
-   "start": "2026-12-10T19:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-10T19:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "der-lange-arm-der-kaiserin",
-   "start": "2026-12-10T19:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [
-    "Q&A",
-    "Festival"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-10T19:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-10T19:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "la-mia-famiglia-italiana",
-   "start": "2026-12-10T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
    "film": "minotaurus",
    "start": "2026-12-10T19:45:00+01:00",
    "cinema": "Actors Studio",
@@ -6439,14 +5496,6 @@
    "lang": "OV",
    "tags": [],
    "booking": ""
-  },
-  {
-   "film": "fleabag-national-theatre-live",
-   "start": "2026-12-10T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
    "film": "the-hunger-games-sunrise-on-the-reaping",
@@ -6523,6 +5572,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "fleabag-national-theatre-live",
+   "start": "2026-12-10T20:15:00+01:00",
+   "cinema": "Haydn Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
    "film": "no-good-men",
@@ -6937,14 +5994,6 @@
    "start": "2026-12-11T18:00:00+01:00",
    "cinema": "CineCenter",
    "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11903,6 +10952,14 @@
    "start": "2026-12-18T20:30:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2026-12-18T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
