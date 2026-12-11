@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:40+01:00",
+ "updated": "2026-12-11T20:55+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -327,47 +327,6 @@
    "score": 14
   },
   {
-   "slug": "ash-and-crayons-%d0%b4%d1%96%d1%82%d0%b8-%d1%83-%d0%b2%d0%be%d0%b3%d0%bd%d1%96",
-   "title": "Ash and Crayons (Діти у вогні)",
-   "url": "https://nonstopkino.at/movies/ash-and-crayons-%d0%b4%d1%96%d1%82%d0%b8-%d1%83-%d0%b2%d0%be%d0%b3%d0%bd%d1%96/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/2eb1268d-23f6-47b0-b8be-29e5000cffa3.jpeg?fit=max&w=120",
-   "director": "Evgeny Afineevsky",
-   "cast": "Vladyslav Buriak, Pope Francis, Roman Oleksiv, Olena Zelenska",
-   "year": 2026,
-   "runtime": 108,
-   "spoken": "Ukrainisch",
-   "synopsis": "Was bedeutet es, aufzuwachsen, wenn der Krieg einem die Sicherheit in der Kindheit nimmt? ASH AND CRAYONS erzählt von acht ukrainischen Kindern, deren Leben sich durch Russlands Invasion verändert hat. Einige haben Raketenangriffe überlebt und schwere Verletzungen erlitten. Andere wurden nach Russland verschleppt, gefangen gehalten oder von ihrem Zuhause getrennt. Jedes von ihnen hat Dinge erlebt, die kein Kind erleben sollte. Regisseur Evgeny Afineevsky lässt die Kinder ihre Geschichten selbst erzählen. Dokumentarische Aufnahmen werden mit Animationen verbunden, die ihre Erinnerungen und Erlebnisse zeigen. Dabei stehen immer die Stimmen der Kinder im Mittelpunkt. Neben Berichten über Gewalt und Verlust erfahren wir auch, wie sie weiter lernen, ihren Interessen nachgehen und Pläne für die Zukunft machen. Der Regisseur des Oscar-nominierten Dokumentarfilms WINTER ON FIRE: UKRAINE’S FIGHT FOR FREEDOM zeigt, was der Krieg der jüngsten Generation der Ukraine angetan hat, aber auch, wie die Kinder versuchen, ihr Leben weiterzuleben.",
-   "imdb": "tt43586637",
-   "rating": null,
-   "votes": 0,
-   "genres": [
-    "Animation",
-    "Documentary",
-    "War"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "astolfo",
-   "title": "Astolfo",
-   "url": "https://nonstopkino.at/movies/astolfo/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/5dbc41a6-53fc-461c-aa2d-8e9ab96672fc.jpg?fit=max&w=120",
-   "director": "Gianni Di Gregorio",
-   "cast": "Gianni Di Gregorio, Stefania Sandrelli, Gigio Morra, Alfonso Santagata",
-   "year": 2022,
-   "runtime": 88,
-   "spoken": "",
-   "synopsis": "Von den verschiedenen Kräften, die die Welt regieren, ist die Liebe die stärkste. Astolfo, ein Rentner, der nichts mehr vom Leben erwartet, wird aus seiner Wohnung in Rom vertrieben und findet Unterschlupf im alten Familienhaus, einer Ruine in einer mittelitalienischen Kleinstadt, die einst ein Adelspalast war. Er gewöhnt sich an das Leben in der Provinz, schlägt sich durch, streitet sich mit dem Bürgermeister, findet einen alten Freund, nimmt ein paar Halunken wie ihn auf. Dann lernt er Stefania kennen, eine Frau in seinem Alter, und verliebt sich in sie. Es ist der Beginn eines neuen Lebens, schwieriger, aber auch schöner, echter, das einzig lebenswerte.",
-   "imdb": "tt15199942",
-   "rating": 6.3,
-   "votes": 425,
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "score": 1
-  },
-  {
    "slug": "atmosphere",
    "title": "Atmosphere",
    "url": "https://nonstopkino.at/movies/atmosphere/",
@@ -620,6 +579,19 @@
     "Thriller"
    ],
    "score": 52
+  },
+  {
+   "slug": "bravoe-hits-tour-2027",
+   "title": "BravÖ Hits Tour 2027",
+   "url": "https://nonstopkino.at/movies/bravoe-hits-tour-2027/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/31d34dcb-df5a-4a46-aef4-b7dcc850cba9.jpeg?fit=max&w=120",
+   "director": "div.",
+   "cast": "",
+   "year": 2026,
+   "runtime": 100,
+   "spoken": "",
+   "synopsis": "Die BRAVÖ HITS feiern 2027 ihr Comeback – DIE Musikvideo-Jahresschau im Kino! Die beliebte MuVi-Show beweist, wie gut Musik und junger Film aus Österreich sein können und dass Musikvideos unbedingt auch ins Kino gehören. Freut euch auf spannende Q&A-Sessions mit den Filmemacher:innen und exklusive Beiträge von lokalen Künstler:innen. Projektor einschalten, Tonanlage aufdrehen und die Show kann beginnen!\"",
+   "score": null
   },
   {
    "slug": "bright-star",
@@ -1741,26 +1713,6 @@
    "score": 77
   },
   {
-   "slug": "egon-schiele-exzesse",
-   "title": "Egon Schiele – Exzesse",
-   "url": "https://nonstopkino.at/movies/egon-schiele-exzesse/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/c26c6815-281a-41d5-b744-b07dc228fee9.png?fit=max&w=120",
-   "director": "Herbert Veselyn",
-   "cast": "Mathieu Carrière, Jane Birkin, Christine Kaufmann, Kristina van Eyck, Nina Fallenstein, Marcel Ophüls",
-   "year": 1981,
-   "runtime": 90,
-   "spoken": "Deutsch",
-   "synopsis": "Geschichten aus dem Leben des Malers Egon Schiele, angeordnet als assoziatives Mosaik und untermalt von atmosphärischen Klängen – von Brian Eno bis Anton von Webern. Die im Titel angekündigten Exzesse bleibt der einstige Oberhausener Vesely schuldig, problematisch sind manche seiner spekulativen Körperinszenierungen dennoch. Zumindest der internationale Cast, allen voran Jane Birkin als Wally Neuzil, weiß markante Akzente zu setzen. (Florian Widegger)",
-   "imdb": "tt0082311",
-   "rating": 5.8,
-   "votes": 524,
-   "genres": [
-    "Biography",
-    "Drama"
-   ],
-   "score": 0
-  },
-  {
    "slug": "eighty-plus-restitucija-ili-san-i-java-stare-garde",
    "title": "Eighty Plus (Restitucija, ili, San i java stare garde)",
    "url": "https://nonstopkino.at/movies/eighty-plus-restitucija-ili-san-i-java-stare-garde/",
@@ -2024,7 +1976,7 @@
    "year": 1996,
    "runtime": 98,
    "spoken": "Englisch",
-   "synopsis": "Mein absoluter Lieblingsfilm.",
+   "synopsis": "Jerry Lundegaard hat sich verrannt. Ein Autohändler mit zu wenig Geld und zu viel Selbstüberschätzung, der dem Unausweichlichen in verzweifelter Versteinerung entgegen grinst. Sein Plan, eine Entführung zu inszenieren, wirkt von Beginn an wie ein Kartenhaus im Schneesturm. Die Männer, die er dafür anheuert, sind weit davon entfernt, Profis zu sein. Bald liegt Blut auf dem Eis. Polizistin Marge Gunderson folgt den Spuren mit klarem Blick und ruhiger Stimme. Sie urteilt nicht, sie versteht. Frances McDormand stapft hochschwanger durch diese Elegie über Gier, Dummheit und das fragile Gleichgewicht zwischen Ordnung und Wahnsinn. Die Gewalt kommt plötzlich, die Dialoge sind lakonisch, die Bilder eiskalt. Minnesota Nice schützt nicht vor dem Abgrund. Aber es macht ihn erträglicher und vielleicht amüsanter. (Otto Römisch)",
    "imdb": "tt0116282",
    "rating": 8.1,
    "votes": 804505,
@@ -2394,6 +2346,27 @@
    "score": 8
   },
   {
+   "slug": "hundreds-of-beavers",
+   "title": "Hundreds of Beavers",
+   "url": "https://nonstopkino.at/movies/hundreds-of-beavers/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/d18cce3f-3b42-442b-9212-1264eeda03f7.jpg?fit=max&w=120",
+   "director": "Mike Cheslik",
+   "cast": "Ryland Brickson Cole Tews, Olivia Graves, Wes Tank",
+   "year": 2023,
+   "runtime": 108,
+   "spoken": "Englisch",
+   "synopsis": "Tackert euch die Augenlider an die Stirn, denn blinzeln verboten angesichts des visuellen Irrsinns, der 108 aberwitzige Minuten auf euch einprasselt. Als hätten sich Buster Keaton, Monty Python-Trickfilmgenie Terry Gilliam, die Chaostruppe der Looney Tunes und Wes Anderson, der Großmeister des verschrobenen Witzes, zusammengetan, um sich in einen wahren Rausch an brillant-absurden Gags hineinzusteigern. Der mit Preisen überschüttete Realfilm-Cartoon verblüfft, verzückt, irritiert, lässt in schallendes Gelächter ausbrechen und begeistert restlos. Sherlock Holmes und Dr. Watson mischen auch noch mit. Hätte er mal besser auf seine Apfelbrandanlage aufgepasst! Dann müsste er sich jetzt nicht völlig (lebens-)mittellos durch den Tiefschnee kämpfen. Aber Jean Kayak weiß sich zu helfen: Er wird Pelzjäger! Und legt sich mithilfe ausgetüftelter Fallen mit sarkastischen Waschbären, schwulen Hasen und Hunderten von Bibern an. Wären ihm die mannsgroßen Tiere nur nicht baumstammhoch überlegen… Stummfilm (mit englischen Tableaus).",
+   "imdb": "tt12818328",
+   "rating": 7.5,
+   "votes": 18500,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "score": 29
+  },
+  {
    "slug": "i-play-rocky",
    "title": "I Play Rocky",
    "url": "https://nonstopkino.at/movies/i-play-rocky/",
@@ -2682,6 +2655,19 @@
    "runtime": 60,
    "spoken": "Deutsch",
    "synopsis": "Ein leuchtendes Filmprogramm für kleine und große Träumer*innen! Was passiert, wenn die Sonne aufgeht, der Mond sich rundet und die Sterne flimmern? In diesem Kurzfilmprogramm tanzt das Sonnenlicht durch den Himmel, der Mond dient als Konzert-Kulisse, Viktoria Schmid zeigt, wie aus Schatten Kino wird, und bei Johann Lurf funkeln alle Sterne der Filmgeschichte. Mal verspielt, mal geheimnisvoll, immer voller Wunder. (Stefanie Weberhofer)",
+   "score": null
+  },
+  {
+   "slug": "kino-fuer-die-kleinsten-verkehrte-welt",
+   "title": "Kino für die Kleinsten: Verkehrte Welt",
+   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-verkehrte-welt/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/39bea736-9bd3-49b9-b3d3-8d106f49fd68.jpg?fit=max&w=120",
+   "director": "Diverse",
+   "cast": "",
+   "year": null,
+   "runtime": 60,
+   "spoken": "Deutsch",
+   "synopsis": "In diesem Programm steht alles Kopf: Klebeband macht sich selbständig, Kinder und Erwachsene tauschen Rollen, ein Mädchen wird zum Pferd. Und wer sagt, Schwimmbäder seien nur für Menschen da? „Verkehrte Welt“ zeigt, wie spannend es ist, wenn Schwerkraft und Ordnung einfach mal Urlaub machen – und das Vertraute im Ungewöhnlichen sichtbar wird. Überraschend, verspielt und voller Bewegung! (Kim Lange)",
    "score": null
   },
   {
@@ -3501,6 +3487,25 @@
    "score": 0
   },
   {
+   "slug": "nomade-auf-zeit",
+   "title": "NOMADE AUF ZEIT",
+   "url": "https://nonstopkino.at/movies/nomade-auf-zeit/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/a16e4b5b-bad8-4998-ab43-a1270a96f06b.jpeg?fit=max&w=120",
+   "director": "Valentin Macke",
+   "cast": "",
+   "year": 2026,
+   "runtime": 92,
+   "spoken": "Deutsch",
+   "synopsis": "„Das Nomadenleben ist wie ein freier Tanz, das Leben in der Stadt wie im Gefängnis“, sagt der achtjährige Ilia in Valentin Mackes erstem abendfüllenden Dokumentarfilm NOMADE AUF ZEIT. Zwei Jahre reist der junge Österreicher ohne festen Plan per Anhalter Richtung Osten, schläft auf fremden Sofas und unter freiem Himmel. Das Herzstück des Films ist jedoch seine Zeit mit einer Nomadenfamilie tief in den Bergen des Irans. Es gelingt Valentin, ganz nah in ihren Alltag einzutauchen. Zwischen Faszination und Ernüchterung entsteht ein Bild voller Widersprüche, das seinen eigenen Traum vom freien Leben in ein neues Licht rückt. Eine Einladung, den eigenen Platz in der Welt zu hinterfragen und gleichzeitig ein ungewöhnlicher, überraschender Reisefilm.",
+   "imdb": "tt49237727",
+   "rating": null,
+   "votes": 0,
+   "genres": [
+    "Documentary"
+   ],
+   "score": 0
+  },
+  {
    "slug": "nur-getraeumt-juste-une-illusion",
    "title": "Nur Geträumt (Juste une illusion)",
    "url": "https://nonstopkino.at/movies/nur-getraeumt-juste-une-illusion/",
@@ -3647,26 +3652,6 @@
     "Drama"
    ],
    "score": 10
-  },
-  {
-   "slug": "portraits-the-homeland-within-ukrainian-short-films",
-   "title": "Portraits: The Homeland Within Ukrainian Short Films",
-   "url": "https://nonstopkino.at/movies/portraits-the-homeland-within-ukrainian-short-films/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/0bcfaae5-fed3-4363-a5fe-44accd265bd2.jpeg?fit=max&w=120",
-   "director": "Mila Zhluktenko - CRITICAL CONDITION, Vita Stoikova - THE PRODIGAL SON, Maria Khomutina - PLEYADA OF LESYA UKRAINKA",
-   "cast": "Ihor Shulha (CRITICAL CONDITION), Ivanna Yakovenko (PLEYADA OF LESYA UKRAINKA)",
-   "year": 2025,
-   "runtime": 57,
-   "spoken": "Ukrainisch",
-   "synopsis": "Drei Kurzfilme beleuchten den anhaltenden Kampf um die ukrainische Identität, kulturelle Freiheit und Selbstbestimmung in verschiedenen Epochen der Geschichte. Im Wechsel zwischen Vergangenheit und Gegenwart zeigen sie, wie politische Unterdrückung, Exil und Vertreibung individuelle Schicksale und das kollektive Gedächtnis prägen. CRITICAL CONDITION von Mila Zhluktenko, inspiriert vom Leben und Vermächtnis des ukrainischen Schriftstellers und Herausgebers Lev Rebet, zeichnet die Erfahrungen der ukrainischen Diaspora über Generationen hinweg nach und verbindet historische Verfolgung mit der heutigen Realität. THE PRODIGAL SON von Vita Stoikova begleitet den jungen Serge Lifar, der aus dem von der Sowjetunion besetzten Kyjiv flieht, um in Paris ein gefeierter Tänzer zu werden, nur um festzustellen, dass künstlerische Freiheit die Sehnsucht nach der Heimat nicht so leicht auslöschen kann. PLEYADA OF LESYA UKRAINKA von Maria Khomutina spielt im Jahr 1891 und porträtiert die junge Dichterin und ihren Kreis von Intellektuellen, die unter der Unterdrückung durch das russische Kaiserreich heimlich dafür kämpfen, die ukrainische Sprache zu bewahren und wiederzubeleben. Gemeinsam beleuchten diese Filme die Widerstandsfähigkeit eines Volkes, dessen kulturelle Identität wiederholt durch äußere Kräfte in Frage gestellt wurde. CRITICAL CONDITION Regie und Drehbuch: Mila Zhluktenko Produktion: Michael Kalb Mit: Ihor Shulha Kamera: Tobias Blickle Deutschland 2025 | Länge: 24 Min. Sprachen: Russisch, Ukrainisch mit englischen UT Inspiriert vom Leben und Vermächtnis von Lev Rebet, dem ukrainischen Schriftsteller und Chefredakteur der in München ansässigen Exilzeitung Ukrainian Independist, beleuchtet CRITICAL CONDITION das Schicksal der ukrainischen Diaspora über Generationen hinweg und zeichnet die bleibenden Spuren politischer Verfolgung. THE PRODIGAL SON Regie und Drehbuch: Vita Stoikova Produktion: Oleksandr Krasenkov Ukraine 2025 | Länge: 16 Min. Sprachen: Ukrainisch mit englischen UT Studierendenprojekt: Nationale I.-K.-Karpenko-Kary-Universität für Theater, Film und Fernsehen Kiew Auf der Flucht aus dem von den Sowjets besetzten Kiew erlangt der junge Serge Lifar Ruhm auf den großen Bühnen von Paris. Doch während sein Stern steigt, beginnt ein tieferer Kampf: Kann er wirklich frei tanzen, solange sein Herz in der Heimat bleibt, die er zurücklassen musste? PLEYADA OF LESYA UKRAINKA Regie: Maria Khomutina Drehbuch: Bozhena Tretiakova Produktion: Bozhena Tretiakova & Oleh Hiienko Mit: Ivanna Yakovenko (als Lesya Ukrainka) Ukraine 2026 | Länge: 17 Min. Sprachen: Ukrainisch mit englischen UT Kiew, 1891. Die junge Dichterin Lessja Ukrajinka gründet einen geheimen Literaturkreis, um die ukrainische Sprache unter der Unterdrückung durch das russische Zarenreich wiederzubeleben. Als ihre Aktivitäten die Aufmerksamkeit der Regierung auf sich ziehen, müssen Lessja und ihre Gleichgesinnten sich zwischen persönlicher Sicherheit und kulturellem Widerstand entscheiden.",
-   "imdb": "tt6786948",
-   "rating": 4.8,
-   "votes": 57,
-   "genres": [
-    "Horror",
-    "Mystery"
-   ],
-   "score": 6
   },
   {
    "slug": "praslovan",
@@ -5031,40 +5016,6 @@
    "score": 23
   },
   {
-   "slug": "visions-between-reality-and-dream-ukrainian-short-films",
-   "title": "Visions: Between Reality And Dream Ukrainian Short Films",
-   "url": "https://nonstopkino.at/movies/visions-between-reality-and-dream-ukrainian-short-films/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/1377b384-a6aa-45ad-afee-53652ed8cb05.jpeg?fit=max&w=120",
-   "director": "Dariia Kozlovska - CAT’S NIGHTS, Olga Chernykh - THE LAND OF ALIENS, Anastasiia Pashutina & Elijah Bretbacher – UPSTAGED, Iryna Tanasiichuk - THE LAND KEEPS WATCH, Dmytro Ostapenko - THE LAST SCREENING",
-   "cast": "",
-   "year": 2025,
-   "runtime": 81,
-   "spoken": "Ukrainisch, Russisch",
-   "synopsis": "Sechs Kurzfilme loten die fragilen Grenzen zwischen Realität und Fantasie, Unschuld und Erfahrung, Zugehörigkeit und Entwurzelung aus. In CAT’S NIGHTS von Dariya Kozlovska trifft kindliche Unschuld auf die harte Realität des Krieges, als zwei junge Mädchen während eines Luftangriffs mit ihren Katzen Zuflucht suchen. THE LAND OF ALIENS von Olha Chernych nutzt die Sprache des Märchens, um die Gefahren zu beleuchten, die entstehen, wenn man die Augen vor politischen und gesellschaftlichen Veränderungen verschließt. In UPSTAGED von Anastasiia Pashutina und Elijah Bretbacher stellt eine Marionette die starre Hierarchie einer mechanischen Welt in Frage und entfaltet dabei eine Allegorie auf Klassenstrukturen und den Kapitalismus. THE LAND KEEPS WATCH von Iryna Tanasiichuk verlagert den Blick auf eine lebendige Landschaft und zeigt die Natur sowohl als Zeugin als auch als Opfer menschlicher Konflikte. THE LAST SCREENING von Dmytro Ostapenko führt uns am Vorabend der groß angelegten Invasion in ein Kino in Kyjiw, wo zwei Fremde Zuflucht in der flüchtigen Magie der Leinwand suchen. Schließlich porträtiert KYIV CAKE eine Familie, die gegen die Armut kämpft und deren zerbrechliche Hoffnungen durch eine weitere Gefahr bedroht werden. Zusammen bilden diese Filme ein facettenreiches Porträt, das uns einlädt, über die sichtbaren Ereignisse hinaus in die tieferen emotionalen Landschaften eines Landes im Krieg zu blicken. CAT’S NIGHTS Regie: Dariia Kozlovska Ton: Marharyta Bozhko Ukraine 2025 | Länge: 1 Minute Studierendenprojekt: Dnipro Art College Der Kurzfilm begleitet zwei junge Mädchen und ihre Katzen, die während eines Luftangriffs in der Ukraine im Keller ihrer Schule Schutz suchen. Aus ihrer Perspektive fängt der Film die beunruhigende Realität des Aufwachsens inmitten eines Krieges ein, in dem kindliche Unschuld und die Suche nach Sicherheit mit der ständigen Bedrohung durch Gewalt verflochten sind. THE LAND OF ALIENS Regie: Olga Chernykh Drehbuch: Maryna Brodovska Produzenten: Anzhela Sokol und Iryna Nikonchuk Mit: Yurii Kulinich, Alisa Kliushkina & Ihor Shcherbak Ukraine 2024 | Länge: 19 Min Kolya lebt in einer selbstgebauten Sternwarte und träumt von Sternen und seiner Jugendliebe. Versunken in seiner romantischen Welt bemerkt er nicht, wie sich die Lage um ihn herum verändert, während ein Nachbarland seine Heimat bedroht. Der märchenartige Kurzfilm beleuchtet die schmerzhaften Folgen, wenn man die Realität ignoriert, bis die Gefahr vor der eigenen Haustür steht. UPSTAGED Regie: Anastasiia Pashutina und Elijah Bretbacher Charakterkünstlerin, Animatorin und Erzähldesignerin: Anastasiia Pashutina Technischer Künstler, Rigger und Projektmanager: Elijah Bretbacher Leitender 3D-Modellierer: Michael Radl Leiterin der Story-Entwicklung: Sofia Ada Podgorzak Sounddesignerin: Emily Roth Österreich 2026 | Länge: 2 Min Die Uhr in UPSTAGED ist ein fantastisches Kunstwerk, geschaffen von einem Kunsthandwerker, das den sich wiederholenden Kreislauf des Kapitalismus. Sie ist eine Metapher für die Gesellschaft, unterteilt in drei große Theaterbühnen, die die drei Klassen repräsentieren. Die Geschichte folgt einer Puppe namens Mori, die versucht, das System der Uhr zu durchbrechen, aber wird es ihr gelingen? THE LAND KEEPS WATCH Regisseurin, Autorin, Produzentin: Iryna Tanasiichuk Sounddesign: Jasper Lina Betreuerin: Lucija Mrzljak Estland, Ukraine 2025 | Länge: 8 Min Studierendenprojekt: Die Estnische Akademie der Künste Der lebendige Berg freundet sich mit einem Wanderer an, nachdem dieser ihm gegenüber eine freundliche Geste gezeigt hat, doch schon kurz darauf bricht ein Krieg aus, der die beiden auseinanderreißt. Wir erleben den Krieg durch die Augen einer lebendigen Landschaft, die ebenso leidet wie Menschen und sich zur Verteidigung erhebt. THE LAST SCREENING Regisseur und Autor: Dmytro Ostapenko Kamera: Pavlo Semenov Sounddesigner: Vladyslav Lekhan Produktionsdesigner: Mykhailo Filin Maskenbildnerinnen: Anastasiia Klipakova und Anastasiia Adamian Kostümdesign: Dmytro Ostapenko & Anastasiia Adamian Produktion: Anastasiia Adamian, Oleksandra Dylkova und Dmytro Ostapenko Mit: Oles Artiukh, Julia Khamkhil, Davyd Vasyliev, Polina Kolosha Ukraine 2026 | Länge: 17 Min. Sprache: Ukrainisch mit englischen Untertiteln Studierendenprojekt: I.-K.-Karpenko-Karyi-Nationaluniversität für Theater, Kino und Fernsehen Kiew In der Nacht vor der groß angelegten Invasion wird ein altes Kino in Kyjiw zum Zufluchtsort für zwei Fremde – Luka, einen Filmvorführer, und Varya, ein geheimnisvolles Mädchen. Während von allen Seiten beunruhigende Nachrichten eintreffen, versuchen sie, inmitten der Illusionen und des Lichts der Kinoleinwand der Realität zu entfliehen. Doch hat das Kino die Macht, die Zeit anzuhalten? KYIV CAKE Regie: Mykyta Lyskov Produzent: Kalev Tamm Estland, Ukraine 2025 | Dauer: 20 Min. Sprache: Ukrainisch mit englischen Untertiteln Der Film spielt in der heutigen Ukraine und handelt von einem Kind, das in eine von Armut geplagte Familie hineingeboren wird. Die Eltern bemühen sich unermüdlich, für die Zukunft ihres Kindes zu sorgen und ihre finanziellen Schwierigkeiten zu überwinden. Doch gerade als ihre Notlage ihren Höhepunkt erreicht, taucht eine neue und unerwartete Gefahr auf.",
-   "imdb": "tt37110290",
-   "rating": null,
-   "votes": 0,
-   "genres": [
-    "Adult",
-    "Fantasy",
-    "Romance"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "war-drama-stories-of-today-ukrainian-short-films",
-   "title": "War Drama: Stories of Today Ukrainian Short Films",
-   "url": "https://nonstopkino.at/movies/war-drama-stories-of-today-ukrainian-short-films/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/52bc441a-29aa-477b-ac7b-c847cb701838.jpeg?fit=max&w=120",
-   "director": "Oleksii Taranenko - LIFE BEGINS, Danylo Zavhorodnii - BRICK TO BRICK, Yuilia Orlenko - THE PHANTOM, Polina Biliaieva - FUCK THEM ALL",
-   "cast": "Daria Polunina (FUCK THEM ALL), Volodymyr Kravchuk & Vitaliy Saliy (LIFE BEGINS)",
-   "year": 2025,
-   "runtime": 76,
-   "spoken": "Ukrainisch",
-   "synopsis": "Vier Kurzfilme bieten intime und zutiefst menschliche Einblicke in die Realitäten des Krieges in der heutigen Ukraine und beleuchten die tiefgreifenden und nachhaltigen Auswirkungen des Krieges auf das Leben einzelner Menschen: heimkehrende Veteranen, die in LIFE BEGINS von Oleksii Taranenko darum ringen, ihren Platz in einer veränderten Welt zu finden; zerbrochene Familienbande, die in BRICK TO BRICK von Danylo Zavhorodnii durch die Zerstörung ihres Zuhauses auf die Probe gestellt werden; Soldaten, die in THE PHANTOM von Yuilia Orlenko an der Front ums Überleben kämpfen; und eine Frau, die in FUCK THEM ALL von Polina Biliaieva vor einer unmöglichen Entscheidung steht. Die Filme bewegen sich zwischen dem Schlachtfeld und der ungewissen Realität des Lebens jenseits davon und fangen Erfahrungen von Verlust, Trauma, Vertreibung und moralischen Konflikten ein. Sie zeigen Menschen zwischen Vergangenheit und Gegenwart, persönlichen Überzeugungen und harten Umständen, dem Wunsch zu überleben und dem Bedürfnis, ihre Menschlichkeit zu bewahren. Gemeinsam offenbaren diese Kurzfilme die menschlichen Kosten des Krieges und reflektieren gleichzeitig über Widerstandsfähigkeit sowie die Suche nach Würde und Zugehörigkeit. LIFE BEGINS Regie: Oleksii Taranenko Autor: Pawel Belyanskiy Produzent: Andrii Korniienko Schnitt: Max Grebenyuk Kamera: Tetyana Dudnyk Mit: Volodymyr Kravchuk, Vitaliy Saliy Ukraine 2026 | Länge: 28 Min. Sprache: Ukrainisch mit englischen Untertiteln Ein Kriegsveteran kehrt aus dem Krieg in sein vertrautes Stadtleben zurück, in der Hoffnung, Frieden zu finden und zu dem Alltag zurückzukehren, den er einst kannte. Doch seine Erlebnisse an der Front, die körperlichen und seelischen Schmerzen, die er mit sich trägt, und die quälenden Erinnerungen an die Vergangenheit hindern ihn daran, sich zu Hause zu fühlen. BRICK TO BRICK Regie: Danylo Zavhorodnii Produzentin: Olena Tymoshenko Ukraine 2025 | Länge: 15 Min. Sprache: Ukrainisch mit englischen Untertiteln Bohdan kehrt in seine vom Krieg zerstörte Heimatstadt zurück, um seinen entfremdeten Vater zu evakuieren, mit dem er seit drei Jahren nicht mehr gesprochen hat. Da dieser Ort das ganze Leben seines Vaters ausmacht und dieser sich weigert zu gehen, muss Bohdan sich ihrer bewegten Vergangenheit, bevor es zu spät ist. THE PHANTOM Regie: Yuliia Orlenko Drehbuch: Yuliia Orlenko & Tomasz Kontny Produzenten: Dmytro Kozhema & Roman Deriga Ukraine 2025 | Länge: 17 Min. Sprache: Ukrainisch mit englischen Untertiteln Zwei Soldaten, Fantom und Cat, nehmen in einem zerstörten Dorf Stellung, um eine anrückende Einheit zu decken. Als ein Junge auftaucht, versucht Cat ihn zu retten und verrät damit ihre Position. Unter schwerem Beschuss werden beide verwundet. Zwischen Leben und Tod sieht Fantom die Frau aus seinen Zeichnungen, die ihn dazu drängt, um sein Überleben zu kämpfen. FUCK THEM ALL Regie & Drehbuch: Polina Biliaieva Produzent: Maciej Ślesicki Mit: Daria Polunina (als Kira) Ukraine 2025 | Länge: 15 Min. Sprache: Ukrainisch, Polnisch mit englischen Untertiteln Studierendenprojekt: Warschauer Filmschule (Warsaw Film School) Kira, eine 30-jährige Ukrainerin, flieht nach Polen, nachdem sie ihren Mann bei einer Invasion verloren hat. Traumatisiert und schwanger möchte sie vermeiden, ein Kind zur Welt zu bringen, doch in Polen ist ein Schwangerschaftsabbruch verboten. Für eine Abtreibung beschließt sie, in die vom Krieg zerrüttete Ukraine zurückzukehren.",
-   "score": null
-  },
-  {
    "slug": "war-of-the-worlds",
    "title": "War of the Worlds",
    "url": "https://nonstopkino.at/movies/war-of-the-worlds/",
@@ -5457,908 +5408,6 @@
   }
  ],
  "screenings": [
-  {
-   "film": "minotaurus",
-   "start": "2026-12-10T19:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-10T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-10T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-10T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-10T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-10T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "learning-by-doing",
-   "start": "2026-12-10T20:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-10T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-10T20:10:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-10T20:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-10T20:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-10T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-10T20:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmeU",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-10T20:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "fleabag-national-theatre-live",
-   "start": "2026-12-10T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-10T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-10T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-10T20:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-nacht-singt-ihre-lieder",
-   "start": "2026-12-10T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-happening",
-   "start": "2026-12-10T20:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ash-and-crayons-%d0%b4%d1%96%d1%82%d0%b8-%d1%83-%d0%b2%d0%be%d0%b3%d0%bd%d1%96",
-   "start": "2026-12-10T20:30:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-10T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-10T20:40:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-10T20:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "egon-schiele-exzesse",
-   "start": "2026-12-10T21:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "lesbian-space-princess",
-   "start": "2026-12-10T21:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "liebhaberinnen",
-   "start": "2026-12-10T21:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-lieben-eltern",
-   "start": "2026-12-11T14:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-12-11T14:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-11T14:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-11T14:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-11T15:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-11T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-11T15:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ein-talent-fuers-morden",
-   "start": "2026-12-11T15:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-12-11T15:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-11T15:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-11T15:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "mission-maeusejagd-chaos-unterm-weihnachtsbaum",
-   "start": "2026-12-11T15:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "atmosphere",
-   "start": "2026-12-11T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-12-11T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-11T16:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-12-11T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-11T16:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-11T16:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-11T16:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "ein-tag-ohne-frauen",
-   "start": "2026-12-11T16:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-11T16:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-11T17:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-11T17:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-11T17:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-11T17:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-11T17:15:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-11T17:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-11T17:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lesbian-space-princess",
-   "start": "2026-12-11T17:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-11T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "learning-by-doing",
-   "start": "2026-12-11T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-11T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-11T17:35:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "ein-talent-fuers-morden",
-   "start": "2026-12-11T17:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-11T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-11T17:45:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "identitti",
-   "start": "2026-12-11T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-11T17:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "momentos-moments",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmeU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "blow-up",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "portraits-the-homeland-within-ukrainian-short-films",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-11T18:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-11T18:15:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-11T18:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-11T18:15:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-12-11T18:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "liebhaberinnen",
-   "start": "2026-12-11T19:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "war-drama-stories-of-today-ukrainian-short-films",
-   "start": "2026-12-11T19:15:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-11T19:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-11T19:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "morocco",
-   "start": "2026-12-11T19:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-11T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-11T19:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-11T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-11T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-11T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-11T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-11T20:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-11T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-11T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "astolfo",
-   "start": "2026-12-11T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-11T20:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-11T20:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-11T20:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-11T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "ein-wiener-sport-club",
-   "start": "2026-12-11T20:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-11T20:15:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "primetime",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bloody-tennis",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nachtschichten",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "jurassic-park",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-11T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "visions-between-reality-and-dream-ukrainian-short-films",
-   "start": "2026-12-11T20:45:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-11T20:50:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
   {
    "film": "the-visit",
    "start": "2026-12-11T21:00:00+01:00",
@@ -11100,6 +10149,14 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2026-12-19T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "after-hours",
    "start": "2026-12-19T20:30:00+01:00",
    "cinema": "Filmmuseum",
@@ -11114,6 +10171,14 @@
    "start": "2026-12-19T20:45:00+01:00",
    "cinema": "Metro Kinokulturhaus",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "kino-fuer-die-kleinsten-verkehrte-welt",
+   "start": "2026-12-20T11:00:00+01:00",
+   "cinema": "Admiral Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -11962,6 +11027,14 @@
    "booking": ""
   },
   {
+   "film": "tony",
+   "start": "2026-12-27T18:30:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "der-blaue-engel",
    "start": "2026-12-27T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12082,6 +11155,14 @@
    "booking": ""
   },
   {
+   "film": "hundreds-of-beavers",
+   "start": "2026-12-28T18:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "monkey-business",
    "start": "2026-12-28T18:00:00+01:00",
    "cinema": "Filmmuseum",
@@ -12148,6 +11229,14 @@
    "start": "2026-12-29T13:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "mein-nachbar-totoro",
+   "start": "2026-12-29T13:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "DF",
    "tags": [],
    "booking": ""
   },
@@ -12246,6 +11335,14 @@
    "start": "2026-12-29T20:10:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "tony",
+   "start": "2026-12-29T20:30:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -13232,6 +12329,14 @@
    "booking": ""
   },
   {
+   "film": "bravoe-hits-tour-2027",
+   "start": "2027-01-13T20:30:00+01:00",
+   "cinema": "Stadtkino Wien",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "william-shakespeares-romeo-juliet",
    "start": "2027-01-14T20:00:00+01:00",
    "cinema": "CineCenter",
@@ -13262,6 +12367,14 @@
   {
    "film": "alle-anderen",
    "start": "2027-01-18T20:15:00+01:00",
+   "cinema": "Stadtkino Wien",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2027-01-19T19:30:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
    "tags": [],
@@ -13303,6 +12416,14 @@
    "film": "eternity",
    "start": "2027-01-21T20:30:00+01:00",
    "cinema": "Stadtkino Wien",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "eternity",
+   "start": "2027-01-22T22:30:00+01:00",
+   "cinema": "Filmcasino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -13359,6 +12480,14 @@
   },
   {
    "film": "mila-marija",
+   "start": "2027-01-28T20:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "mila-marija",
    "start": "2027-01-31T13:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
@@ -13373,6 +12502,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "nomade-auf-zeit",
+   "start": "2027-02-09T20:00:00+01:00",
+   "cinema": "Stadtkino Wien",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   }
  ]
