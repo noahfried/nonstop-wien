@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:33+01:00",
+ "updated": "2026-12-16T15:40+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -968,6 +968,25 @@
    "score": null
   },
   {
+   "slug": "corpus-delicti",
+   "title": "Corpus Delicti",
+   "url": "https://nonstopkino.at/movies/corpus-delicti/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/228a4df8-74a7-444e-b99c-3d1fe4a427b9.jpeg?fit=max&w=120",
+   "director": "Lena Stahl",
+   "cast": "Hannah Herzsprung, Damian Hardung, Alexander Fehling",
+   "year": 2026,
+   "runtime": 108,
+   "spoken": "Deutsch",
+   "synopsis": "In einer nahen Zukunft repräsentiert die „Methode“ eine Gesellschaft, die Gesundheit und maximale Sicherheit für alle verspricht. Das Leben der Wissenschaftlerin Mia Holl (Hannah Herzsprung) ändert sich schlagartig, als ihr Bruder Moritz (Damian Hardung) des Mordes beschuldigt wird. Die Beweise sind erdrückend – und doch ist Mia von seiner Unschuld überzeugt. Ein Widerspruch, der sie zum Handeln zwingt – gegen ein System, das keinen Zweifel zulässt. Doch wem kann sie noch trauen? Ihrer Kollegin Christiane (Haley Louise Jones), dem Anwalt ihres Bruders (Christian Friedel) oder dem charismatischen Journalisten Kramer (Alexander Fehling)? Ihr Kampf um Wahrheit und Gerechtigkeit macht sie selbst zur Gejagten.",
+   "imdb": "tt37804242",
+   "rating": 5.8,
+   "votes": 291,
+   "genres": [
+    "Thriller"
+   ],
+   "score": 4
+  },
+  {
    "slug": "das-andere-leben",
    "title": "Das andere Leben",
    "url": "https://nonstopkino.at/movies/das-andere-leben/",
@@ -1408,6 +1427,27 @@
    "spoken": "",
    "synopsis": "Bastian entdeckt in einem Antiquariat ein Buch mit dem Titel „Die unendliche Geschichte“. Während er neugierig zu lesen beginnt, wird er buchstäblich in die fesselnde Geschichte hineingezogen. Basierend auf dem gleichnamigen Roman von Michael Ende nimmt DIE UNENDLICHE GESCHICHTE den Zuschauer mit auf eine abenteuerliche Reise in die Welt Phantásien. »Das Buch von Michael Ende ist so aktuell wie nie zuvor. Auch bei uns liegt die Zukunft in den Händen der jungen Generation.« Kurier",
    "score": null
+  },
+  {
+   "slug": "digger",
+   "title": "Digger",
+   "url": "https://nonstopkino.at/movies/digger/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/a9606c6d-a7b6-437f-b3f8-581654cd62c2.png?fit=max&w=120",
+   "director": "Alejandro González Iñárritu",
+   "cast": "Tom Cruise, Sandra Hüller, John Goodman, Jesse Plemons, Sophie Wilde",
+   "year": 2026,
+   "runtime": 128,
+   "spoken": "Englisch",
+   "synopsis": "Der mächtigste Mann der Welt begibt sich auf eine verzweifelte Mission, um zu beweisen, dass er der Retter der Menschheit ist, bevor die von ihm ausgelöste Katastrophe alles zerstört.",
+   "imdb": "tt31450459",
+   "rating": 7.5,
+   "votes": 50085,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "favorite": true,
+   "score": 81
   },
   {
    "slug": "dishonored",
@@ -2418,6 +2458,25 @@
    "score": 20
   },
   {
+   "slug": "la-gradiva",
+   "title": "La Gradiva",
+   "url": "https://nonstopkino.at/movies/la-gradiva/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/7bc63756-21bf-418f-9aab-f8be6a005c12.jpg?fit=max&w=120",
+   "director": "Marine Atlan",
+   "cast": "Colas Quignard, Suzanne Gerin, Mitia Capellier, Antonia Buresi",
+   "year": 2026,
+   "runtime": 145,
+   "spoken": "Italienisch",
+   "synopsis": "Eine Gruppe französischer Gymnasiast*innen reist im Rahmen einer Klassenfahrt nach Neapel, um die Ruinen von Pompeji und die vom Vesuv versteinerten Körper zu besichtigen. Dort beginnt ein innerer Abstieg: Einer nach dem anderen wird von Begierde und Wut erfasst, bis sie sich diesen Gefühlen vollständig hingeben.",
+   "imdb": "tt36107185",
+   "rating": 7.5,
+   "votes": 1867,
+   "genres": [
+    "Drama"
+   ],
+   "score": 2
+  },
+  {
    "slug": "la-perra",
    "title": "La Perra – Die Hündin",
    "url": "https://nonstopkino.at/movies/la-perra/",
@@ -2607,7 +2666,7 @@
    "slug": "lieblingsmenschen",
    "title": "Lieblingsmenschen",
    "url": "https://nonstopkino.at/movies/lieblingsmenschen/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/33e674d5-d9fb-4174-ab22-952175467c20.jpeg?fit=max&w=120",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/941eb954-493b-486a-9e76-e0bfd88ce8e6.jpeg?fit=max&w=120",
    "director": "Helena Hufnagel",
    "cast": "Katharina Thalbach, Bardo Böhlefeld, Ulrike Kriener, Noah Saavedra",
    "year": 2026,
@@ -3412,6 +3471,27 @@
    "score": 10
   },
   {
+   "slug": "primetime",
+   "title": "Primetime",
+   "url": "https://nonstopkino.at/movies/primetime/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/780dea57-c88f-4c4b-b0e5-10e0c5243214.jpg?fit=max&w=120",
+   "director": "Lance Oppenheim",
+   "cast": "Robert Pattinson, Merritt Weaver, Sykler Gisondo, Phoebe Bridgers",
+   "year": 2026,
+   "runtime": 110,
+   "spoken": "Englisch",
+   "synopsis": "Der Fernsehjournalist Chris Hansen startet eine hochbrisante investigative Reality-Sendung. Der auf einer wahren Begebenheit basierende düstere Psychothriller beleuchtet das intensive Chaos hinter den Kulissen, den rasanten Aufstieg zum Ruhm und die moralischen Dilemmata bei der Durchführung von im Fernsehen übertragenen verdeckten Ermittlungen gegen Online-Täter.",
+   "imdb": "tt34206385",
+   "rating": 6.8,
+   "votes": 58211,
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Crime"
+   ],
+   "score": 36
+  },
+  {
    "slug": "prinzessin-mononoke",
    "title": "Prinzessin Mononoke",
    "url": "https://nonstopkino.at/movies/prinzessin-mononoke/",
@@ -3545,6 +3625,26 @@
     "Drama"
    ],
    "score": 0
+  },
+  {
+   "slug": "sense-and-sensibility-2026",
+   "title": "Sense and Sensibility",
+   "url": "https://nonstopkino.at/movies/sense-and-sensibility-2026/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/b180f252-8459-4478-9dba-e22b9b081742.jpg?fit=max&w=120",
+   "director": "Georgia Oakley",
+   "cast": "Daisy Edgar-Jones, Bodhi Rae Breathnach, Fiona Shaw",
+   "year": 2026,
+   "runtime": 131,
+   "spoken": "Englisch",
+   "synopsis": "Nach dem plötzlichen Tod ihres Vaters sehen sich die Dashwood-Schwestern mit großer finanzieller Unsicherheit konfrontiert und müssen in ein bescheidenes Landhaus umziehen. Während die pragmatische älteste Schwester sich auf Vernunft und emotionale Zurückhaltung verlässt, um ihren Kummer zu bewältigen, stürzt sich ihre leidenschaftliche Schwester kopfüber in eine Liebesbeziehung, was beide dazu zwingt, ihre gegensätzlichen Charaktere inmitten strenger gesellschaftlicher Erwartungen und des Drucks der sozialen Schichten in Einklang zu bringen.",
+   "imdb": "tt13609648",
+   "rating": 7.1,
+   "votes": 15362,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "score": 17
   },
   {
    "slug": "shanghai-express",
@@ -4971,96 +5071,6 @@
  ],
  "screenings": [
   {
-   "film": "no-good-men",
-   "start": "2026-12-16T10:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-holiday",
-   "start": "2026-12-16T14:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-16T14:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-16T14:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-16T15:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2026-12-16T15:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-16T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-16T15:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-12-16T15:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-16T15:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-16T15:40:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
    "film": "minotaurus",
    "start": "2026-12-16T15:45:00+01:00",
    "cinema": "CineCenter",
@@ -5165,9 +5175,7 @@
    "start": "2026-12-16T17:15:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -5387,9 +5395,7 @@
    "start": "2026-12-16T19:30:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -5433,9 +5439,7 @@
    "start": "2026-12-16T19:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -5451,9 +5455,7 @@
    "start": "2026-12-16T20:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -5485,9 +5487,7 @@
    "start": "2026-12-16T20:00:00+01:00",
    "cinema": "Gartenbaukino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -5579,9 +5579,7 @@
    "start": "2026-12-16T20:30:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -5771,9 +5769,7 @@
    "start": "2026-12-17T16:30:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -5781,9 +5777,7 @@
    "start": "2026-12-17T16:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -5833,9 +5827,7 @@
    "start": "2026-12-17T17:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -5851,9 +5843,7 @@
    "start": "2026-12-17T17:15:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6053,9 +6043,7 @@
    "start": "2026-12-17T19:30:00+01:00",
    "cinema": "Bellaria Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6111,9 +6099,7 @@
    "start": "2026-12-17T20:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6483,6 +6469,14 @@
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
+   "film": "die-lieben-eltern",
+   "start": "2026-12-18T17:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "behemoth",
    "start": "2026-12-18T17:00:00+01:00",
    "cinema": "De France",
@@ -6509,6 +6503,14 @@
    "booking": ""
   },
   {
+   "film": "everytime",
+   "start": "2026-12-18T17:15:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "wild-horse-nine",
    "start": "2026-12-18T17:15:00+01:00",
    "cinema": "Bellaria Kino",
@@ -6521,9 +6523,7 @@
    "start": "2026-12-18T17:15:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6589,6 +6589,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "wir-das-orchester",
+   "start": "2026-12-18T18:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "dune-part-three",
@@ -6703,6 +6711,14 @@
   {
    "film": "la-bola-negra",
    "start": "2026-12-18T19:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
+   "film": "la-bola-negra",
+   "start": "2026-12-18T19:30:00+01:00",
    "cinema": "Bellaria Kino",
    "lang": "OmdU",
    "tags": [],
@@ -6713,9 +6729,7 @@
    "start": "2026-12-18T19:30:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6739,9 +6753,7 @@
    "start": "2026-12-18T19:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -6761,6 +6773,14 @@
    "booking": ""
   },
   {
+   "film": "wildwood",
+   "start": "2026-12-18T20:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "wild-horse-nine",
    "start": "2026-12-18T20:00:00+01:00",
    "cinema": "De France",
@@ -6773,9 +6793,7 @@
    "start": "2026-12-18T20:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6803,6 +6821,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "primetime",
+   "start": "2026-12-18T20:15:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "die-blutgraefin",
@@ -6923,9 +6949,7 @@
    "start": "2026-12-18T20:50:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7107,6 +7131,14 @@
    "booking": ""
   },
   {
+   "film": "wir-das-orchester",
+   "start": "2026-12-19T15:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "histoires-paralleles-parallele-leben",
    "start": "2026-12-19T15:30:00+01:00",
    "cinema": "CineCenter",
@@ -7123,12 +7155,28 @@
    "booking": ""
   },
   {
+   "film": "minotaurus",
+   "start": "2026-12-19T15:45:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "behemoth",
    "start": "2026-12-19T15:45:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "leica-ein-jahrhundert-in-bildern",
+   "start": "2026-12-19T16:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "leica-ein-jahrhundert-in-bildern",
@@ -7161,9 +7209,7 @@
    "start": "2026-12-19T16:15:00+01:00",
    "cinema": "Gartenbaukino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7179,9 +7225,7 @@
    "start": "2026-12-19T16:15:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7223,9 +7267,7 @@
    "start": "2026-12-19T16:50:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -7241,10 +7283,16 @@
    "start": "2026-12-19T17:15:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
+  },
+  {
+   "film": "bruno-der-junge-kreisky",
+   "start": "2026-12-19T17:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "heimsuchung-eine-jahrhundergeschichte",
@@ -7311,6 +7359,14 @@
    "lang": "OmeU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2026-12-19T18:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "dune-part-three",
@@ -7397,6 +7453,14 @@
    "booking": ""
   },
   {
+   "film": "naza",
+   "start": "2026-12-19T18:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "broken-english-marianne-faithfull",
    "start": "2026-12-19T18:30:00+01:00",
    "cinema": "Filmcasino",
@@ -7427,9 +7491,7 @@
    "start": "2026-12-19T19:30:00+01:00",
    "cinema": "Bellaria Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7473,6 +7535,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "la-gradiva",
+   "start": "2026-12-19T20:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "la-bola-negra",
@@ -7523,6 +7593,14 @@
     "Retrospektive"
    ],
    "booking": ""
+  },
+  {
+   "film": "the-invite",
+   "start": "2026-12-19T20:15:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "lieblingsmenschen",
@@ -7577,6 +7655,14 @@
    "booking": ""
   },
   {
+   "film": "die-lieben-eltern",
+   "start": "2026-12-19T20:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "no-good-men",
    "start": "2026-12-19T20:30:00+01:00",
    "cinema": "Admiral Kino",
@@ -7615,9 +7701,7 @@
    "start": "2026-12-19T20:30:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7651,9 +7735,7 @@
    "start": "2026-12-19T20:50:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7775,9 +7857,7 @@
    "start": "2026-12-20T12:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7875,9 +7955,7 @@
    "start": "2026-12-20T14:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7933,9 +8011,7 @@
    "start": "2026-12-20T14:45:00+01:00",
    "cinema": "Gartenbaukino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7991,6 +8067,14 @@
    "booking": ""
   },
   {
+   "film": "die-lieben-eltern",
+   "start": "2026-12-20T15:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "auf-der-suche-nach-der-weihnachtswerkstatt",
    "start": "2026-12-20T15:30:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
@@ -8015,6 +8099,14 @@
    "booking": ""
   },
   {
+   "film": "sterben-fuer-anfaenger",
+   "start": "2026-12-20T15:45:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "nur-getraeumt-juste-une-illusion",
    "start": "2026-12-20T15:45:00+01:00",
    "cinema": "CineCenter",
@@ -8029,6 +8121,14 @@
    "lang": "OV",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "corpus-delicti",
+   "start": "2026-12-20T16:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "das-letzte-einhorn-the-last-unicorn",
@@ -8133,6 +8233,14 @@
    "booking": ""
   },
   {
+   "film": "leica-ein-jahrhundert-in-bildern",
+   "start": "2026-12-20T17:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "from-inside-out-die-architektur-von-peter-zumthor",
    "start": "2026-12-20T17:30:00+01:00",
    "cinema": "Filmcasino",
@@ -8165,6 +8273,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "wir-das-orchester",
+   "start": "2026-12-20T17:45:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "heimsuchung-eine-jahrhundergeschichte",
@@ -8251,6 +8367,14 @@
    "booking": ""
   },
   {
+   "film": "naza",
+   "start": "2026-12-20T18:15:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "lieblingsmenschen",
    "start": "2026-12-20T18:15:00+01:00",
    "cinema": "CineCenter",
@@ -8313,10 +8437,16 @@
    "start": "2026-12-20T19:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
+  },
+  {
+   "film": "la-bola-negra",
+   "start": "2026-12-20T19:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "la-bola-negra",
@@ -8339,10 +8469,16 @@
    "start": "2026-12-20T19:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
+  },
+  {
+   "film": "minotaurus",
+   "start": "2026-12-20T19:45:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "dune-part-three",
@@ -8371,6 +8507,14 @@
    "booking": ""
   },
   {
+   "film": "heimsuchung-eine-jahrhundergeschichte",
+   "start": "2026-12-20T20:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "everytime",
    "start": "2026-12-20T20:00:00+01:00",
    "cinema": "Admiral Kino",
@@ -8383,9 +8527,7 @@
    "start": "2026-12-20T20:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8409,9 +8551,7 @@
    "start": "2026-12-20T20:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8659,6 +8799,14 @@
    "booking": ""
   },
   {
+   "film": "sterben-fuer-anfaenger",
+   "start": "2026-12-21T16:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "histoires-paralleles-parallele-leben",
    "start": "2026-12-21T16:45:00+01:00",
    "cinema": "De France",
@@ -8677,13 +8825,19 @@
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
+   "film": "la-bola-negra",
+   "start": "2026-12-21T17:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "you-can-see-everything",
    "start": "2026-12-21T17:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8703,6 +8857,14 @@
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
+   "film": "everytime",
+   "start": "2026-12-21T17:15:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "no-good-men",
    "start": "2026-12-21T17:15:00+01:00",
    "cinema": "Admiral Kino",
@@ -8715,9 +8877,7 @@
    "start": "2026-12-21T17:15:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8879,6 +9039,14 @@
    "booking": ""
   },
   {
+   "film": "die-lieben-eltern",
+   "start": "2026-12-21T18:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "broken-english-marianne-faithfull",
    "start": "2026-12-21T18:30:00+01:00",
    "cinema": "Filmhaus",
@@ -8899,9 +9067,7 @@
    "start": "2026-12-21T19:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8935,9 +9101,7 @@
    "start": "2026-12-21T19:30:00+01:00",
    "cinema": "Gartenbaukino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8965,9 +9129,7 @@
    "start": "2026-12-21T19:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -8977,6 +9139,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "digger",
+   "start": "2026-12-21T20:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "ebenezer-eine-weihnachtsgeschichte",
@@ -9039,6 +9209,14 @@
    "booking": ""
   },
   {
+   "film": "wir-das-orchester",
+   "start": "2026-12-21T20:15:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "nur-getraeumt-juste-une-illusion",
    "start": "2026-12-21T20:15:00+01:00",
    "cinema": "CineCenter",
@@ -9061,6 +9239,14 @@
    "lang": "OV",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "ein-talent-fuers-morden",
+   "start": "2026-12-21T20:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "wild-horse-nine",
@@ -9137,9 +9323,7 @@
    "start": "2026-12-21T20:50:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9307,6 +9491,14 @@
    "booking": ""
   },
   {
+   "film": "sterben-fuer-anfaenger",
+   "start": "2026-12-22T16:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "the-hunger-games-sunrise-on-the-reaping",
    "start": "2026-12-22T16:30:00+01:00",
    "cinema": "Haydn Kino",
@@ -9319,9 +9511,7 @@
    "start": "2026-12-22T16:30:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -9333,6 +9523,14 @@
     "Film der Woche"
    ],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
+  },
+  {
+   "film": "minotaurus",
+   "start": "2026-12-22T17:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "heimsuchung-eine-jahrhundergeschichte",
@@ -9355,9 +9553,7 @@
    "start": "2026-12-22T17:15:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9367,6 +9563,14 @@
    "lang": "DF",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2026-12-22T17:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "der-revisor",
@@ -9521,6 +9725,14 @@
    "booking": ""
   },
   {
+   "film": "wir-das-orchester",
+   "start": "2026-12-22T18:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "blonde-venus",
    "start": "2026-12-22T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -9575,10 +9787,16 @@
    "start": "2026-12-22T19:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
+  },
+  {
+   "film": "wildwood",
+   "start": "2026-12-22T19:45:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "wild-horse-nine",
@@ -9605,6 +9823,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "sense-and-sensibility-2026",
+   "start": "2026-12-22T20:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "la-bola-negra",
@@ -9651,9 +9877,7 @@
    "start": "2026-12-22T20:15:00+01:00",
    "cinema": "Gartenbaukino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9683,6 +9907,14 @@
    "lang": "OV",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "the-invite",
+   "start": "2026-12-22T20:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "no-good-men",
@@ -9715,9 +9947,7 @@
    "start": "2026-12-22T20:30:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9877,9 +10107,7 @@
    "start": "2026-12-23T16:00:00+01:00",
    "cinema": "Bellaria Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9899,12 +10127,28 @@
    "booking": ""
   },
   {
+   "film": "leica-ein-jahrhundert-in-bildern",
+   "start": "2026-12-23T16:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "la-bola-negra",
    "start": "2026-12-23T16:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "heimsuchung-eine-jahrhundergeschichte",
+   "start": "2026-12-23T16:45:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "the-loneliest-man-in-town",
@@ -9933,6 +10177,14 @@
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
+   "film": "la-gradiva",
+   "start": "2026-12-23T17:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "la-bola-negra",
    "start": "2026-12-23T17:00:00+01:00",
    "cinema": "CineCenter",
@@ -9953,9 +10205,7 @@
    "start": "2026-12-23T17:00:00+01:00",
    "cinema": "Gartenbaukino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9981,9 +10231,7 @@
    "start": "2026-12-23T17:15:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10129,6 +10377,14 @@
    "booking": ""
   },
   {
+   "film": "wir-das-orchester",
+   "start": "2026-12-23T18:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "no-good-men",
    "start": "2026-12-23T18:30:00+01:00",
    "cinema": "Admiral Kino",
@@ -10145,13 +10401,19 @@
    "booking": ""
   },
   {
+   "film": "la-bola-negra",
+   "start": "2026-12-23T19:15:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "you-can-see-everything",
    "start": "2026-12-23T19:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -10167,9 +10429,7 @@
    "start": "2026-12-23T19:30:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10215,13 +10475,19 @@
    "booking": ""
   },
   {
+   "film": "bruno-der-junge-kreisky",
+   "start": "2026-12-23T20:00:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OV",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
+  },
+  {
    "film": "you-can-see-everything",
    "start": "2026-12-23T20:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10285,9 +10551,7 @@
    "start": "2026-12-23T20:15:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10325,6 +10589,14 @@
    "lang": "OmdU",
    "tags": [],
    "booking": ""
+  },
+  {
+   "film": "die-blutgraefin",
+   "start": "2026-12-23T20:30:00+01:00",
+   "cinema": "Actors Studio",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
    "film": "everytime",
