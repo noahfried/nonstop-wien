@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:40+01:00",
+ "updated": "2026-12-17T11:14+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -372,27 +372,6 @@
     "Documentary"
    ],
    "score": 0
-  },
-  {
-   "slug": "audrey",
-   "title": "Audrey",
-   "url": "https://nonstopkino.at/movies/audrey/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/59e325bf-92d7-4c4b-b3d0-975cf596d132.jpeg?fit=max&w=120",
-   "director": "Helena Coan",
-   "cast": "",
-   "year": 2020,
-   "runtime": 100,
-   "spoken": "Englisch",
-   "synopsis": "Audrey Hepburn gewann ihren ersten Oscar im Alter von 24 Jahren und entwickelte sich zu einer der größten kulturellen Ikonen der Welt: Eine einmalige Schönheit und legendärer Star des Goldenen Zeitalters Hollywoods, dessen Stil und bahnbrechende Zusammenarbeit mit Hubert de Givenchy weiter an Fahrt aufnahm. Aber wer war die echte Audrey Hepburn? Die Filmemacherin Helena Coan untersucht das bemerkenswerte Leben und die Karriere der Schauspielerin und Modeikone Audrey Hepburn.",
-   "imdb": "tt10731386",
-   "rating": 7.1,
-   "votes": 2963,
-   "genres": [
-    "Biography",
-    "Documentary",
-    "History"
-   ],
-   "score": 4
   },
   {
    "slug": "auf-der-suche-nach-der-weihnachtswerkstatt",
@@ -1165,25 +1144,6 @@
     "Fantasy"
    ],
    "score": 0
-  },
-  {
-   "slug": "der-prozess",
-   "title": "Der Prozess",
-   "url": "https://nonstopkino.at/movies/der-prozess/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/bbba4dc8-46b4-47a1-9f0a-d3f7e1c4b6d9.jpg?fit=max&w=120",
-   "director": "GEORG WILHELM PABST",
-   "cast": "ERNST DEUTSCH, EWALD BALSER, MARIANNE SCHÖNAUER, AGLAJA SCHMID u.a.",
-   "year": 1948,
-   "runtime": 109,
-   "spoken": "",
-   "synopsis": "Angelehnt an eine wahre Begebenheit im Jahr 1882, geht Pabst zu den Anfängen des modernen Judenhasses zurück. Mit diesem Kunstgriff gelingt es ihm, die Nachkriegsgesellschaft nicht unmittelbar mit dem Naziregime zu konfrontieren, aber umso nachdrücklicher auf die Folgen des Antisemitismus hinzuweisen. Geschickt bürstet Pabst auch das Nazi-Kino gegen den Strich: Er zeigt Motive des Propagandakinos, die jüdische Orthodoxie – jedoch nicht in Form widerlicher Karikaturen oder fremder Exoten, sondern als normale, fromme Menschen. Der Gesang des Vorbeters in der Synagoge ist hier kein Kontrapunkt zu deutschen Volksweisen wie in JUD SÜSS. Vielmehr funktioniert der Film als Spiegel. DER PROZESS ist die erste wirkliche filmische Auseinandersetzung mit dem Antisemitismus in Österreich. Die Kinosäle damals blieben leer. (Klaus Davidowicz)",
-   "imdb": "tt0040714",
-   "rating": 7.4,
-   "votes": 170,
-   "genres": [
-    "Drama"
-   ],
-   "score": 2
   },
   {
    "slug": "der-regenbogenfisch",
@@ -1967,26 +1927,6 @@
    "score": 61
   },
   {
-   "slug": "guns-moses",
-   "title": "Guns & Moses",
-   "url": "https://nonstopkino.at/movies/guns-moses/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/cb9c94f7-bae7-4c0d-8c78-2be356a26daf.jpg?fit=max&w=120",
-   "director": "Salvador Litvak",
-   "cast": "Mark Feuerstein, Juju Journey Brener, Jarod Bainbridge, Christopher Lloyd, Dermot Mulroney, Neal McDonough",
-   "year": 2024,
-   "runtime": 94,
-   "spoken": "Englisch",
-   "synopsis": "»Once upon a time …« war einmal. Wir sind in der High Desert, in einem verschlafenen und nicht ganz korruptionsfreien Städtchen mitten im amerikanischen Nirgendwo. Es gibt eine kleine jüdische Gemeinde, und der Bau einer Synagoge steht bevor. Spoiler: Leider wird, als es zur Spendengala kommt, der großzügige Spender ermordet. Alle verdächtigen einen lokalen Nazi. Doch Rabbi Mo Zaltzman kann das nicht glauben, da der Beschuldigte doch einmal einen Brownie von ihm angenommen hat. Also holt Rabbi Mo seine Pistole, wird zum Privatdetektiv, und wir befinden uns mit ihm auf der actionreichen Jagd nach dem Täter. Diese Mischung aus Wüsten-Western, Krimi, rasanter Action und liebevoll-ironischer jüdischer Milieuschilderung ist beste Dezember-Unterhaltung. (Frank Stern)",
-   "imdb": "tt21861086",
-   "rating": 5.4,
-   "votes": 1069,
-   "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "score": 13
-  },
-  {
    "slug": "hard-boiled",
    "title": "Hard Boiled",
    "url": "https://nonstopkino.at/movies/hard-boiled/",
@@ -2722,26 +2662,6 @@
     "Drama"
    ],
    "score": 6
-  },
-  {
-   "slug": "los-domingos-glaube",
-   "title": "Los Domingos (Glaube)",
-   "url": "https://nonstopkino.at/movies/los-domingos-glaube/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/e5a02907-f516-4db1-a2e5-be90fd57f3f1.jpg?fit=max&w=120",
-   "director": "Alauda Ruiz de Azúa",
-   "cast": "Blanca Soroa, Juan Minujin, Miguel Garcés, Nagore Aranburu, Patricia López Arnáiz",
-   "year": 2026,
-   "runtime": 115,
-   "spoken": "Spanisch",
-   "synopsis": "Auf den ersten Blick gibt es nichts, was die 17-jährige Ainara (Blanca Soroa) von anderen Teenagern in ihrem Alter unterscheidet: auch in der katholischen Schule gibt es heimliche Trinkabende und der attraktive Chorpartner Mikel (Guille Zani) mag ihr nicht so recht aus dem Kopf gehen. Und doch sind die Gefühle der jungen Frau nicht allein von dieser Welt: sie fühlt sich zu Gott hingezogen. Wäre das Leben, das sich für sie richtig anfühlt, eines als Ordensschwester im katholischen Konvent? Voller Entschlossenheit begibt sich Ainara auf einen außergewöhnlichen Lebensweg. Doch der Plan bringt die Grundmauern ihrer Familie massiv ins Wanken. Während sich der immer etwas gleichgültige Vater Iñaki (Miguel Garcés) wenig in die Angelegenheiten seiner Tochter mischt, ist ihre selbstbestimmte Tante Maite (Patricia López Arnaiz) fassungslos und setzt alles daran, Ainara von ihrem Vorhaben abzubringen und sie umzustimmen.",
-   "imdb": "tt35513027",
-   "rating": 7.3,
-   "votes": 5961,
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "score": 9
   },
   {
    "slug": "love-actually",
@@ -3924,23 +3844,6 @@
    "score": 86
   },
   {
-   "slug": "the-designer-is-dead",
-   "title": "The Designer is Dead",
-   "url": "https://nonstopkino.at/movies/the-designer-is-dead/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a523f4d2-1ee9-4663-9cd3-7b3848111016.jpeg?fit=max&w=120",
-   "director": "Gonzalo Hergueta",
-   "cast": "Miguel Adrover",
-   "year": 2026,
-   "runtime": 86,
-   "spoken": "Spanisch, Englisch",
-   "synopsis": "THE DESIGNER IS DEAD erzählt die Geschichte von Miguel Adrover, dem wegweisenden New Yorker Designer, der die Modewelt mit seinen mutigen Statements zu Multikulturalismus, Nachhaltigkeit und Politik prägte. Einst als Zukunft der Mode gefeiert, verschwand er später aus dem Rampenlicht und suchte auf Mallorca nach neuer Inspiration. Anhand von seltenem Archivmaterial, bisher unveröffentlichten Modeschauen und Interviews mit Wegbegleiter:innen wie Jennifer Hoffman und der Pulitzer-Preisträgerin und Modekritikerin Robin Givhan zeichnet die Dokumentation seinen Aufstieg, Fall und kreativen Neuanfang nach.",
-   "imdb": "tt38207599",
-   "rating": null,
-   "votes": 0,
-   "genres": [],
-   "score": 6
-  },
-  {
    "slug": "the-devil-is-a-woman",
    "title": "The Devil Is a Woman",
    "url": "https://nonstopkino.at/movies/the-devil-is-a-woman/",
@@ -4967,7 +4870,7 @@
   },
   {
    "slug": "wo-die-wilden-kerle-wohnen-dt-fassung",
-   "title": "Wo die wilden Kerle wohnen (dt. Fassung)",
+   "title": "Wo die wilden Kerle wohnen",
    "url": "https://nonstopkino.at/movies/wo-die-wilden-kerle-wohnen-dt-fassung/",
    "poster": "https://culturekit-assets.imgix.net/4/assets/9434ea9d-c4b9-438c-adee-18d46e20c5fb.jpg?fit=max&w=120",
    "director": "Spike Jonze",
@@ -5070,578 +4973,6 @@
   }
  ],
  "screenings": [
-  {
-   "film": "minotaurus",
-   "start": "2026-12-16T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-16T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-16T16:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-12-16T16:40:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-16T16:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "los-domingos-glaube",
-   "start": "2026-12-16T17:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-16T17:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-16T17:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-16T17:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dishonored",
-   "start": "2026-12-16T17:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-16T17:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-16T17:15:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-16T17:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ein-talent-fuers-morden",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "sound-shorts-i",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-16T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-16T17:45:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-16T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-16T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-16T17:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-16T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-16T18:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "marie-antoinette",
-   "start": "2026-12-16T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-16T18:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "iron-winter",
-   "start": "2026-12-16T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-designer-is-dead",
-   "start": "2026-12-16T18:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-16T18:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-12-16T18:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "guns-moses",
-   "start": "2026-12-16T19:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "jim-queen",
-   "start": "2026-12-16T19:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "identitti",
-   "start": "2026-12-16T19:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-16T19:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "audrey",
-   "start": "2026-12-16T19:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "der-prozess",
-   "start": "2026-12-16T19:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-16T19:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "touch-of-evil",
-   "start": "2026-12-16T19:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-piano-tuner",
-   "start": "2026-12-16T19:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "atmosphere",
-   "start": "2026-12-16T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-16T19:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-16T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-16T19:45:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-16T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-16T20:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-16T20:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-16T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-nightmare-before-christmas",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "yo-la-peor-de-todas-ich-die-unwuerdigste-von-allen",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmeU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "war-of-the-worlds",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-16T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-terminator",
-   "start": "2026-12-16T21:00:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-16T21:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "liebhaberinnen",
-   "start": "2026-12-16T21:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-12-17T06:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
   {
    "film": "dune-part-three",
    "start": "2026-12-17T13:45:00+01:00",
@@ -9393,6 +8724,14 @@
    "booking": ""
   },
   {
+   "film": "atmosphere",
+   "start": "2026-12-22T15:00:00+01:00",
+   "cinema": "CineCenter",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "sterben-fuer-anfaenger",
    "start": "2026-12-22T15:00:00+01:00",
    "cinema": "De France",
@@ -10048,14 +9387,6 @@
    "film": "weihnachten-der-tiere",
    "start": "2026-12-23T15:00:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "atmosphere",
-   "start": "2026-12-23T15:00:00+01:00",
-   "cinema": "CineCenter",
    "lang": "DF",
    "tags": [],
    "booking": ""
@@ -11765,6 +11096,14 @@
    "booking": ""
   },
   {
+   "film": "wildwood",
+   "start": "2026-12-31T15:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "pippi-langstrumpf",
    "start": "2026-12-31T15:00:00+01:00",
    "cinema": "Votiv Kino",
@@ -11908,6 +11247,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "club-kid",
+   "start": "2027-01-01T20:30:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -12163,6 +11510,16 @@
    "start": "2027-01-03T20:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
    "lang": "DF",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "rocky",
+   "start": "2027-01-03T20:30:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [
     "Retrospektive"
    ],
