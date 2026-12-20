@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:29+01:00",
+ "updated": "2026-12-20T10:37+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -28,7 +28,7 @@
    "synopsis": "Panik an der amerikanischen Westküste. Kurz nach Pearl Harbor glauben Soldaten, Zivilist:innen und lokale Autoritäten gleichermaßen an eine bevorstehende japanische Invasion. Innerhalb weniger Stunden versinkt Los Angeles in einem Chaos aus Fehlalarmen, Hysterie, Explosionen und Fehleinschätzungen grandiosen Ausmaßes. Wo andere Regisseure Ordnung ins Durcheinander bringen würden, interessiert sich Spielberg für das Durcheinander im Durcheinander. 1941 wird mit fortschreitender Dauer immer lauter, größer und absurder. Flugzeuge rasen durch Straßenzüge, Häuser zerfallen und hunderte Figuren scheinen gleichzeitig unterschiedlichen Katastrophen entgegenzulaufen.",
    "imdb": "tt0078723",
    "rating": 5.7,
-   "votes": 40636,
+   "votes": 40679,
    "genres": [
     "Action",
     "Comedy",
@@ -50,7 +50,7 @@
    "synopsis": "Wer hätte gedacht, dass es sich einmal auszahlt, eine Bananenschale einfach auf den Boden zu schmeißen? Doch das so entsorgte Überbleibsel »fängt« einen flüchtenden Bankräuber und beschert Stan und Ollie ein Stipendium in Oxford. Dort malträtiert von Kommilitonen, erleidet Stan durch einen Schlag auf den Kopf eine Persönlichkeitsspaltung und gibt sich fortan als reicher, intelligenter und sportlicher Aristokrat, der Ollie als Diener engagiert … Nach einer Schaffenspause des Duos jubelt sogar Schriftsteller Graham Greene: »Laurel und Hardy sind wieder da! Das ist eine erfreulichere Nachricht als jede frohe Botschaft, welche Zeitungen sonst verkünden. A CHUMP AT OXFORD gehört zu ihren besten Filmen, die nach Urteil mancher Lästermäuler erfreulicher sind als die von Chaplin. Ihre Clownerien sind pure.« (red)",
    "imdb": "tt0032339",
    "rating": 7.2,
-   "votes": 4801,
+   "votes": 4809,
    "genres": [
     "Comedy",
     "Family"
@@ -70,7 +70,7 @@
    "synopsis": "Berlin, 1946: Wo Erika von Schlütows Vergangenheit als einstige Naziliebhaberin ihr noch Hintertüren öffnet, ist die Chanteuse ihrer amerikanischen Gegenspielerin suspekt. Die sittenstrenge Kongressabgeordnete Phoebe Frost soll die Besatzungskräfte kontrollieren. Statt Ordnung trifft sie im Lokal Lorelei auf ein von Liebelei und Trinkerei benommenes Viertel. Als Phoebe selbst dem falschen Charme eines Offiziers verfällt, gerät der Auftrag ins Wanken. Wilder konfrontiert sein Publikum mit Fiktion inmitten dokumentarischer Aufnahmen der zerbombten Stadt und demontiert die Amerikaner als heilige Retter der Demokratie. Entnazifizierung enttarnt als bürokratischer Witz, Jean Arthur als Karikatur der Moral, A FOREIGN AFFAIR als bittere Satire, in der das eigene Lachen politisch wird. (Lien May Lucas)",
    "imdb": "tt0040367",
    "rating": 7.3,
-   "votes": 9734,
+   "votes": 9752,
    "genres": [
     "Comedy",
     "Drama",
@@ -92,7 +92,7 @@
    "synopsis": "David, ein künstliches Ersatzkind, das darauf programmiert wurde, bedingungslos zu lieben, wird von seiner menschlichen »Mutter« zurückgewiesen. Wie Pinocchio macht er sich daraufhin auf die Suche nach der blauen Fee, die ihn in einen echten Jungen verwandeln soll, und nach dem Ort, »wo die Träume geboren werden« … Wenige von Spielbergs Filmen spalten die Gemüter so wie dieser: sentimentaler Kitsch oder ein missverstandener, gar visionärer Geniestreich? 25 Jahre nach Erscheinen ist man durchaus geneigt, Letzterem zuzustimmen – nicht nur, weil viele der Fragen, die A. I. – an dem ursprünglich Stanley Kubrick gearbeitet hat – aufwirft, uns heute mehr denn je beschäftigen: Kann eine Maschine Gefühle empfinden, und was folgt daraus für jene, die sie erschaffen? (Florian Widegger)",
    "imdb": "tt0212720",
    "rating": 7.2,
-   "votes": 345413,
+   "votes": 345611,
    "genres": [
     "Adventure",
     "Drama",
@@ -114,13 +114,13 @@
    "synopsis": "MGM versuchte den anarchischen Reiz der Marx Brothers zu mildern, indem deren Komik publikumsträchtige Romanzen beigemengt wurden: ein Unterfangen, das den unerhörten Humor der Brüder nur sehr langsam auszuhöhlen vermochte. A Night at the Opera, das erste und erfolgreichste MGM-Marx-Werk, ist laut Groucho „der beste unserer Filme“ und hat – nicht nur wegen der unsterblichen Kabinen-Szene – Chaplin und Brecht, Ionesco und Dalí als vorbehaltlose Fans. Guy Alombert über die Marx Brothers: „Unerbittliche Poesie, fast ebenso rabiater Frauenhass, unersättliche Geldgier und ein dämonischer Hass auf die Dummheit.“ (Christoph Huber) Foto: Österreichisches Filmmuseum",
    "imdb": "tt0026778",
    "rating": 7.8,
-   "votes": 37003,
+   "votes": 37021,
    "genres": [
     "Comedy",
     "Music",
     "Musical"
    ],
-   "score": 31
+   "score": 32
   },
   {
    "slug": "a-night-in-casablanca",
@@ -135,7 +135,7 @@
    "synopsis": "Ein Schwanengesang. Der letzte Film, der die personale Trinität von Zerstörungslust-Witz-Poesie, genannt The Marx Brothers, vereint: eine ihrer vergnüglichsten und bösartigsten Genreparodien. Wie eine Heuschreckenplage fallen sie über den Ernst von Casablanca und anderer Anti-Nazi-Filme her. Während sie deren Dramaturgie im Besonderen und die Logik des Weltgeistes im Allgemeinen schänden, lassen sie es sich nicht nehmen, der Muse der Nutzlosigkeit zu huldigen: mit einer Kaskade aus Worten, einem Fingertanz über die Tastatur des Klaviers und einem schweigenden Harfensolo am unmöglichsten Ort zur unmöglichsten Zeit. (H.T.)",
    "imdb": "tt0038777",
    "rating": 6.9,
-   "votes": 8230,
+   "votes": 8235,
    "genres": [
     "Comedy",
     "Family"
@@ -187,35 +187,14 @@
    "synopsis": "Ein Abenteuer suchend, verlässt Paul Hackett, ein alleinstehender Computer-Programmierer für eine Nacht die Einsamkeit und Sicherheit seines überschaubaren Daseins. In der Zeit zwischen Mitternacht und Sonnenaufgang gerät er in ein Netz kleiner und großer Katastrophen mit exaltierten Künstlern, vereinsamten Selbstdarstellern und Überlebenskünstlern, deren Opfer er beinahe wird. Im Gewand einer leichtfüßigen Komödie offenbart sich eine albtraumhafte Reise durch die urbane Subkultur, in der sich Komik und Bedrohung, Erlösung und Angst in einer virtuosen Inszenierung die Waage halten. ”Why don’t you just go home?” – “Pal, I’ve been asking myself that all night.” Noch heute ist der für den Regisseur Martin Scorsese tendenziell untypische Film Die Zeit nach Mitternacht ein gehöriger Spaß für all diejenigen, die sich darauf einlassen können. In einem moderaten Tempo, das auf Effekthascherei und Action verzichtet, folgt die Kamera der Odyssee Paul Hacketts in eine verregnete Nacht in der Stadt New York, auf der Suche nach ein paar Kicks und etwas Liebe. Drehbuchautor Joseph Minion würzt die Handlung des Films mit pointierten Dialogen und Martin Scorsese zeigt viel Gespür für Dramaturgie. Vor allem glückt den beiden ein überzeugendes Finale.",
    "imdb": "tt0088680",
    "rating": 7.6,
-   "votes": 102846,
+   "votes": 103064,
    "genres": [
     "Comedy",
     "Crime",
     "Drama"
    ],
    "favorite": true,
-   "score": 88
-  },
-  {
-   "slug": "alien",
-   "title": "Alien",
-   "url": "https://nonstopkino.at/movies/alien/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/78b0f2c5-0526-48af-9dd1-51cab12d7c49.jpg?fit=max&w=120",
-   "director": "Ridley Scott",
-   "cast": "Sigourney Weaver, Tom Skerritt, Veronica Cartwright",
-   "year": 1979,
-   "runtime": 117,
-   "spoken": "Englisch",
-   "synopsis": "Ein Raumschiff als unheimlicher Mutterleib, in dessen dunklen Ecken tödliche Gefahr lauert. Ein Bordcomputer namens »Mother«, der seine Kinder, die Crew, hintergeht und damit ebenjener Gefahr erst aussetzt. Eine Urszene, in der ein Mann »Opfer« von Penetration und Befruchtung wird und deren Aggressivität nur von der darauffolgenden Geburtsszene übertroffen wird. Ein phallisches Monster, das gleichzeitig auch Vagina dentata ist; und mittendrin Sigourney Weaver, die es schafft, sowohl Monster als auch Mutter zu vernichten und dabei sogar ein niedliches Kätzchen rettet. ALIEN erzeugt Horror, indem er mit freudscher Symbolik von Themen der Geburt, Mutterschaft, Sexualität und den sie umgebenden (männlichen) Ängsten spricht. Komplexes Science-Fiction-Kino, vielschichtig les- und sehbar!",
-   "imdb": "tt0078748",
-   "rating": 8.4,
-   "votes": 1085705,
-   "genres": [
-    "Horror",
-    "Sci-Fi"
-   ],
-   "favorite": true,
-   "score": 124
+   "score": 89
   },
   {
    "slug": "alle-anderen",
@@ -230,7 +209,7 @@
    "synopsis": "Es gibt eine ziemlich gute Gegen-die-Tür-lauf-Szene",
    "imdb": "tt1204773",
    "rating": 6.6,
-   "votes": 4342,
+   "votes": 4343,
    "genres": [
     "Drama",
     "Romance"
@@ -259,27 +238,6 @@
    "score": 0
   },
   {
-   "slug": "american-psycho-35mm",
-   "title": "American Psycho (35mm)",
-   "url": "https://nonstopkino.at/movies/american-psycho-35mm/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/b907ef5d-061e-40bd-a8ef-7dac7e4224a2.jpeg?fit=max&w=120",
-   "director": "Mary Harron",
-   "cast": "Christian Bale, Willem Dafoe, Jared Leto, Josh Lucas, Samantha Mathis, Matt Ross, Bill Sage",
-   "year": 2000,
-   "runtime": 102,
-   "spoken": "Englisch",
-   "synopsis": "Mary Harrons Verfilmung von Bret Easton Ellis’ legendärem Skandalroman ist mehr als eine möglichst getreue Umsetzung des berüchtigten Stoffes. Gemeinsam mit Drehbuchautorin Guinevere Turner übersetzt Harron Ellis’ Satire über Konsum, Konformität und die seelenlose Welt der 1980er in eine bitterböse schwarze Komödie mit Christian Bale, der als Patrick Bateman eine Performance liefert, die im narzisstischen Wahnsinn eskaliert und ihn zum Weltstar machte. Patrick Bateman (Christian Bale) ist jung, reich und perfekt. Das zumindest sein Anspruch. Er arbeitet an der Wall Street, trägt die teuersten Anzüge, wohnt im angesagtesten Apartment und kennt die besten Restaurants der Stadt. Doch hinter der makellosen Fassade verbirgt sich ein Serienmörder, der seine Gewaltfantasien zunehmend hemmungslos auslebt…",
-   "imdb": "tt0144084",
-   "rating": 7.6,
-   "votes": 867939,
-   "genres": [
-    "Crime",
-    "Drama",
-    "Horror"
-   ],
-   "score": 83
-  },
-  {
    "slug": "amy-und-die-wildgaense",
    "title": "Amy und die Wildgänse",
    "url": "https://nonstopkino.at/movies/amy-und-die-wildgaense/",
@@ -292,7 +250,7 @@
    "synopsis": "Amy, aufgewachsen in Neuseeland, zieht nach dem Tod der Mutter zu ihrem Vater ins kalte Kanada. Das gemeinsame Leben gestaltet sich schwierig, erst als das Mädchen ein Nest mit verwaisten Wildgänsen findet, gewinnt es seine Freude am Leben zurück. Ganz schönes Jugendabenteuer (nach einer wahren Geschichte). Pias Lieblingsfilm: Magisch dieses Eier-Ausbrüten in Amy‘s Kinderzimmer-Schublade. Purer Nervenkitzel (wann schlüpfen sie endlich?!) und ein absoluter Wunschtraum dieses Szenario! 16 klitzekleine, flauschige, piepsende Küken zuerst zu retten, nonstop kuscheln zu können und aufzuziehen war als Vorstellung für mich echt kaum zu toppen. Mein Spitzname daheim war passenderweise Piepsi.",
    "imdb": "tt0116329",
    "rating": 6.9,
-   "votes": 29351,
+   "votes": 29404,
    "genres": [
     "Adventure",
     "Drama",
@@ -313,7 +271,7 @@
    "synopsis": "A poetic soul has rarely come better disguised.« »Nini« ist ein quirliger, verträumter Rotschopf, ein Außenseiterkind aus ärmsten Verhältnissen. Schon früh sucht und findet sie Worte für eine Welt, die anderen verschlossen bleibt. Die gerät ins Wanken, als zwei Schwestern ertrinken, als junge Frau verbringt sie mit der Fehldiagnose Schizophrenie acht qualvolle Jahre in der Psychiatrie. Eine Biografie voller Brüche, die durch eines zusammengehalten wird: das Schreiben. Mit einer spürbaren Liebe, großer Sensibilität und einem Blick für das pur Menschliche übersetzt Jane Campion die inneren Landschaften der neuseeländischen Schriftstellerin Janet Frame in eine atemberaubende Filmpoesie. Vielfach prämiert und in Venedig gefeiert – eine Ode an ein Werk voller Leben.",
    "imdb": "tt0099040",
    "rating": 7.4,
-   "votes": 9591,
+   "votes": 9599,
    "genres": [
     "Biography",
     "Drama"
@@ -333,7 +291,7 @@
    "synopsis": "Wie The Cocoanuts nach einem erfolgreichen Marx-Brothers-Bühnenstück adaptiert, gibt sich Animal Crackers noch etwas statisch in der Inszenierung, aber umso surrealer und absurder im Ablauf. Antonin Artaud über die \"ganz besondere Magie\" dieses Films: \"Wenn es einen charakteristischen Zustand, einen erkennbaren poetischen Grad des Geistes gibt, der sich Surrealismus nennen darf, so gehört Animal Crackers voll und ganz dazu.\" Ein monologisches Demonstrationszitat, von Groucho als mit dem hinreißenden Song \"Hooray for Captain Spaulding\" gefeierter, nicht ganz glaubwürdiger Großwildjäger serviert: \"One morning I shot an elephant in my pyjamas. How he got in my pyjamas, I don't know.\" (C.H.)",
    "imdb": "tt0020640",
    "rating": 7.4,
-   "votes": 16461,
+   "votes": 16467,
    "genres": [
     "Comedy",
     "Family",
@@ -386,7 +344,7 @@
    "synopsis": "Samet, ein junger Kunstlehrer aus Istanbul, leistet seit vier Jahren seinen Pflichtdienst in einem abgelegenen Dorf in Anatolien. Er verrichtet seine Arbeit gewissenhaft, wartet aber, trotz einer Affäre mit seiner Kollegin, nur darauf, die Trostlosigkeit des Landlebens so schnell wie möglich verlassen zu können. Doch als er von zwei Schülerinnen beschuldigt wird, sich unangemessen verhalten zu haben, schwindet diese Hoffnung immer mehr – und Samet lernt Seiten an sich kennen, die einen völlig anderen Menschen offenbaren. Erneut liefert Nuri Bilge Ceylan mit AUF TROCKENEN GRÄSERN visuell beeindruckendes Kino, provokant und voller durchdringender Ideen, die seine Meisterschaft als Autorenfilmer einmal mehr zementieren. Der Film hatte seine Weltpremiere im Wettbewerb von Cannes 2023. Dort wurde Merve Dizdar zudem als beste Darstellerin ausgezeichnet.",
    "imdb": "tt13231544",
    "rating": 7.7,
-   "votes": 20600,
+   "votes": 20628,
    "genres": [
     "Drama"
    ],
@@ -404,8 +362,8 @@
    "spoken": "Deutsch",
    "synopsis": "Der gestresste Bauleiter Andi verspricht seiner Frau und seiner Tochter, die Weihnachtsorganisation in diesem Jahr zu übernehmen. Trotz einer detaillierten To-Do-Liste scheitert er jedoch auf ganzer Linie, da er seine Fähigkeiten maßlos überschätzt. Von der Beschaffung des Christbaums über die Zubereitung des Weihnachtsbratens bis hin zur Reparatur der eigenen Sicherheitstür - nichts läuft wie geplant. Und während die Zeit verrinnt, rieselt der Schmäh keineswegs leise, sondern macht Andis Situation nur noch komplizierter!",
    "imdb": "tt36472166",
-   "rating": 6.7,
-   "votes": 111,
+   "rating": 6.6,
+   "votes": 119,
    "genres": [
     "Comedy"
    ],
@@ -424,7 +382,7 @@
    "synopsis": "Das Ehepaar Cirulitis versucht seinen fünf Kindern ein schönes Weihnachtsfest zu bereiten. Doch als der Vater – ein Musiklehrer – seinen ersehnten Arbeitsplatz nicht bekommt und der Hausbesitzer auch noch die Wohnung aufkündigen will, kann nur noch ein Wunder den Weihnachtsabend retten … Ein mehrfach ausgezeichneter Kinderfilm, der ohne große Spezialeffekte den Kindern das Warten auf den kommen- den 24. Dezember erleichtert. (Raimund Fritz)",
    "imdb": "tt0220869",
    "rating": 7.7,
-   "votes": 288,
+   "votes": 292,
    "genres": [
     "Comedy",
     "Drama",
@@ -464,7 +422,7 @@
    "synopsis": "Der 17-jährige Marty McFly (Michael J. Fox) wird durch einen verrückten Zufall mit einer von seinem exzentrischen Freund Doc Brown (Christopher Lloyd) erfundenen Zeitmaschine ins Jahr 1955 katapultiert. Dort trifft er auf seine noch jugendlichen Eltern und bringt durch sein Eingreifen versehentlich das erste Kennenlernen der beiden durcheinander. Plötzlich steht seine eigene Existenz auf dem Spiel! Marty muss dafür sorgen, dass sich seine Eltern ineinander verlieben, und gleichzeitig einen Weg zurück in seine Gegenwart finden. Dafür bleiben ihm nur wenige Tage und eine ganze Menge turbulenter Hindernisse.",
    "imdb": "tt0088763",
    "rating": 8.5,
-   "votes": 1491451,
+   "votes": 1492638,
    "genres": [
     "Adventure",
     "Comedy",
@@ -485,7 +443,7 @@
    "synopsis": "Auf der Zugfahrt von Budapest nach Wien lernt die Französin Céline den Amerikaner Jesse kennen. Sie ist auf dem Weg in die Heimat, Jesse muss in Wien aussteigen, um in die USA zurück zu fliegen. Beide verstehen sich auf Anhieb gut. Ohne Zögern folgt Céline Jesses Vorschlag, gemeinsam mit ihm seine letzten Stunden in Wien zu verbringen. Es bleibt ihnen nur die Zeit bis Sonnenaufgang! In einer einzigartigen Nacht gehen sie ihren Träumen und Wünschen nach, verlieben sich. Und wenn sich ihre Wege am nächsten Morgen trennen, wird nichts mehr so sein wie früher. Werden sie sich jemals wieder sehen? \"Eines langen Tages Reise ins Morgengrauen: Ein Amerikaner und eine Französin lernen sich im Zug von Budapest nach Wien kennen und haben 24 Stunden füreinander Zeit. Was sie erleben, ist eine Affäre mit festgeschriebenem Verfallsdatum. Linklater ist mit SLACKER und DAZED AND CONFUSED zum Porträtisten der Generation X geworden, jener Leute, für die die Welt weniger Wille als Vorstellung ist. In BEFORE SUNRISE interessiert er sich eher für Dinge, die diese Generation mit früheren verbinden, als für das, was sie unterscheidet. Der Film ist nicht zufällig seinen Großeltern gewidmet. Julie Delpy und Ethan Hawke geben dieser Geschichte einen Körper, Leben jedoch verleiht ihr erst die Stadt Wien. Dabei ist Linklater weniger am unverwechselbaren Gesicht dieser Stadt interessiert als an der austauschbaren Topographie der Großstadt. Es gelingt ihm, und da ist er ganz Amerikaner, das Bekannte festzuhalten und doch einen eigenen Blick darauf zu werfen. So wird aus Wien ein verwunschener Ort, ein Spiegelkabinett, ein Irrgarten, ein Wunderland.\" (Michael Althen, film.at)",
    "imdb": "tt0112471",
    "rating": 8.1,
-   "votes": 388178,
+   "votes": 388550,
    "genres": [
     "Comedy",
     "Drama",
@@ -506,12 +464,12 @@
    "synopsis": "Der begabte Cellist Alex Serian (Pedro Pascal) kehrt nach 20 Jahren auf Tour in seine Heimat Los Angeles zurück. Die Musik, die stets die beständige und alles beherrschende Kraft seines Lebens war, entführt Alex auf ein Abenteuer, das ihn für immer verändern wird.",
    "imdb": "tt36415529",
    "rating": 7.2,
-   "votes": 4350,
+   "votes": 5982,
    "genres": [
     "Drama",
     "Music"
    ],
-   "score": 43
+   "score": 44
   },
   {
    "slug": "biermann",
@@ -525,8 +483,8 @@
    "spoken": "Deutsch",
    "synopsis": "Der legendäre Liedermacher Wolf Biermann hat schon immer polarisiert – bis heute. Seit über 60 Jahren sorgt die poetische Kraft seiner Texte für kleine und große politische Beben. Und so ist die Musik der Ausgangspunkt, sich dieser Jahrhundertpersönlichkeit filmisch zu nähern. Einem Mann, der die Dialektik lebt und lebendig macht, weil er sie auf seine verschmitzte Art sehr ernst nimmt. Er erklärt die Welt, indem er sie unablässig in Frage und gerne auf den Kopf stellt. Und bewahrt dabei Haltung. Die Kamera begleitet den 90-Jährigen bei der Begegnung mit jungen Künstler*innen, Politiker*innen sowie seiner Familie und verwebt dieses Material mit ikonischen, teils unveröffentlichten Archivaufnahmen. So entsteht ein mitreißendes und sehr persönliches Kaleidoskop eines Lebens, eine einzigartige Biografie eines einzigartigen Menschen. Denn: Mit keinem lebenden Künstler ist deutsch-deutsche Geschichte so eng verbunden wie mit Wolf Biermann BIERMANN ist ein Dokumentarfilm des Europäischen Filmpreis- und Golden Globe-Gewinners Jens Meurer (AN IMPOSSIBLE PROJECT, SEASIDE SPECIAL) über das Leben und Werk des Dichters und Liedermachers Wolf Biermann. Der Film zeichnet seine Biografie als unmittelbaren und hautnahen Rückblick nach und verbindet persönliche Erinnerungen mit politischer Zeitgeschichte. Im Zentrum stehen Biermanns Herkunft, seine Hinwendung zur Musik, sein Wirken in der DDR, das Kölner Konzert von 1976 und dessen Folgen sowie sein künstlerisches Arbeiten bis in die Gegenwart. Der Film nähert sich seinem Protagonisten über Musik, Sprache und historische Materialien. Archivaufnahmen, Zeitdokumente sowie Ausschnitte aus dem Kölner Konzert von 1976 und dem Konzert im November 2025 bilden das Rückgrat der Erzählung und machen deutlich, wie eng Biermanns Werk mit den politischen Umbrüchen Deutschlands verbunden ist.",
    "imdb": "tt40205719",
-   "rating": null,
-   "votes": 0,
+   "rating": 7.3,
+   "votes": 51,
    "genres": [
     "Biography",
     "Documentary"
@@ -546,7 +504,7 @@
    "synopsis": "Erst geraten Stan und Ollie – unschuldig, wie sie beteuern – ins Gefängnis, was sie jedoch nicht davon abhält, sich selbst und ihre Umgebung in Schwierigkeiten zu bringen. BLOCK-HEADS greift anschließend das Motiv der Gefangenschaft etwas anders auf: Stan hat den Ersten Weltkrieg im Schützengraben verschlafen und erfährt erst 20 Jahre später von dessen Ende. Ollie, sein einstiger Kamerad, nimmt ihn bei sich auf – und bald schon liegen sein Auto, seine Küche und seine Ehe in Trümmern … Die absurde Ausgangslage nutzt das Trio Laurel-Hardy-Roach für seinen letzten gemeinsamen Film für MGM, bei dem sie noch einmal alle Register ihres Könnens ziehen. Das Ergebnis ist eine Komödie über die Mühe, sich in einer Welt zurechtzufinden, die sich längst weitergedreht hat. (Florian Widegger)",
    "imdb": "tt0029923",
    "rating": 7.5,
-   "votes": 5079,
+   "votes": 5085,
    "genres": [
     "Comedy",
     "Family",
@@ -567,7 +525,7 @@
    "synopsis": "Im Hosenanzug ist Marlene Dietrich schon seit MOROCCO etabliert – hier reift sie als Helen Faraday zur verantwortungsvollen Mutter. Ihr Comeback ins Rampenlicht rührt nicht aus dem Hang zum Spektakel, sondern aus finanzieller Not: Körper und Talent werden zur Ware, um Geld für die Kur ihres kranken Gatten zu beschaffen. Sie trifft auf einen Millionär, der zum zärtlichen Gefährten wird – bis ihr Ehemann zurückkommt und die Affäre auffliegt. Was bis dahin eine klassische Romanze ist, kippt in die Flucht: vor Mann und Justiz. Dietrich als Heldin der Depression, die sich mit Schönheit und Entschlossenheit durch die Trümmer ihrer privaten wie gesellschaftlichen Welt schlägt. (Lien May Lucas)",
    "imdb": "tt0022698",
    "rating": 7.1,
-   "votes": 6480,
+   "votes": 6491,
    "genres": [
     "Drama"
    ],
@@ -586,7 +544,7 @@
    "synopsis": "Eine Swinging Sixties Zeitkapsel, der zu Streitgesprächen über den Male Gaze und Machtdynamiken einlädt.",
    "imdb": "tt0060176",
    "rating": 7.4,
-   "votes": 73919,
+   "votes": 73962,
    "genres": [
     "Drama",
     "Mystery",
@@ -608,19 +566,6 @@
    "score": null
   },
   {
-   "slug": "breitscheidplatz-19-12",
-   "title": "Breitscheidplatz 19/12",
-   "url": "https://nonstopkino.at/movies/breitscheidplatz-19-12/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/40a282ea-34ca-4a63-ad26-db4ecf930a56.jpeg?fit=max&w=120",
-   "director": "David Nawrath",
-   "cast": "Albrecht Schuch, Bayan Layla u.a.",
-   "year": 2026,
-   "runtime": 270,
-   "spoken": "Deutsch",
-   "synopsis": "Berlin, 19. Dezember 2016: Ein Lkw rast in eine Menschenmenge auf einem Weihnachtsmarkt, tötet 13 Menschen und verletzt Dutzende. Es ist einer der schwersten Terroranschläge in der Geschichte Deutschlands. Mehr als ein Jahr zuvor beobachten die junge Polizistin Isra und der Ermittler Frank die salafistische Szene rund um den Prediger Abu Walaa. Während sie dem Netzwerk immer näher kommen, gerät beider Privatleben zunehmend unter Druck: Isra verbirgt eine traumatische Familiengeschichte, die ihre Karriere gefährden könnte, Frank vergräbt sich in den Fall und bringt damit seine Ehe an den Rand des Scheiterns. Frank rekrutiert Murat, einen V-Mann, der sein Leben riskiert, um das islamistische Netzwerk zu infiltrieren. Bald stoßen sie auf Anis Amri, einen unberechenbaren, schwer fassbaren und zunehmend gefährlichen jungen Mann. Doch trotz ihrer wiederholten Warnungen nehmen weder das Bundeskriminalamt noch der Verfassungsschutz die Bedrohung ernst. Blockiert durch Bürokratie, politische Arroganz und institutionelle blinde Flecken sehen Frank und sein Team machtlos zu, wie sich die Tragödie entfaltet.",
-   "score": null
-  },
-  {
    "slug": "bright-star",
    "title": "Bright Star",
    "url": "https://nonstopkino.at/movies/bright-star/",
@@ -633,7 +578,7 @@
    "synopsis": "\"Du lehrtest mich zu lieben, sagtest aber nie: nur die Reichen, nur einen Fingerhut voll\", entgegnet Fanny Brawne ihrer Mutter, als diese ihr den Kontakt mit John Keats verbieten will. Im London des Jahres 1818 haben sich die schlagfertige junge Schneiderin und der melancholische Dichter verliebt. Doch nicht nur Keats' Geldprobleme und ein eifersüchtiger Dichterfreund stehen der Heirat des Paares entgegen. Auch Johns angeschlagene Gesundheit lässt eine gemeinsame Zukunft immer unwahrscheinlicher werden. Jane Campions historischer Liebesfilm beruht auf Andrew Motions Keats-Biografie, rückt jedoch Fannys Perspektive ins Zentrum. Die Sinnlichkeit und Dramatik der Gedichte des erst nach seinem Tod gefeierten Keats spiegeln sich im Film wider: von den zartesten Küssen im Frühlingsblumenmeer bis zur größten Verzweiflung, die Abbie Cornish beeindruckend auf die Leinwand bringt. (S.Z.)",
    "imdb": "tt0810784",
    "rating": 6.9,
-   "votes": 30155,
+   "votes": 30176,
    "genres": [
     "Biography",
     "Drama",
@@ -654,7 +599,7 @@
    "synopsis": "»Eine sechs Jahrzehnte umspannende Karriere, mehr als 30 Alben, und für die Welt ist sie noch immer bloß Mick Jaggers Ex-Freundin.« – Gar so düster sehen wir den Befund nicht, mit dem das fiktive Ministerium für das Nichtvergessen unter Leitung von Tilda Swinton die Sängerin, Songwriterin und Ikone Marianne Faithfull zum Gespräch bittet. Kurz vor ihrem Tod kann sie ihre Geschichte selbst erzählen – und macht das mit viel Coolness und Stil. Unter der Regie von Jane Pollard und Iain Forsyth, die bereits mit 20.000 DAYS ON EARTH und Nick Cave gezeigt haben, dass sie ein Händchen für ungewöhnliche Musik-Porträts haben, verschmelzen unter Zuhilfenahme von unzähligen Bildern, Aufnahmen und Interviews Erinnerungen und Mythos. Exzentrisch, fantasievoll und rebellisch, eben ganz Marianne Faithfull.",
    "imdb": "tt37660889",
    "rating": 7.3,
-   "votes": 452,
+   "votes": 458,
    "genres": [
     "Biography",
     "Documentary",
@@ -675,7 +620,7 @@
    "synopsis": "Österreichische Politik ist meist nur in Form von Dokumentarfilmen explizit Thema im österreichischen Kino. Nun hat Harald Sicheritz einer der prägendsten Figuren der Zweiten Republik ein erstes Biopic gewidmet. Wie dem Titel zu entnehmen ist, richtet der Film seinen Fokus allerdings auf die frühen Jahre des späteren Bundeskanzlers und erzählt in opulenten Bildern davon, wie der Sohn aus gutbürgerlichem Haus sich in den 1920er-Jahren in der sozialistischen Arbeiterjugend bewährt und dabei aus seinem näheren Umfeld Skepsis und Widerstand erfährt. Inmitten einer sich zunehmend radikalisierenden Gesellschaft setzen er und seine Genoss:innen mit ihren Aktionen auch ihr Leben aufs Spiel. Eine bis in kleinste Nebenrollen prominent besetzte, mitreißend-modern inszenierte Geschichtsstunde. (Florian Widegger)",
    "imdb": "tt36472663",
    "rating": 6.7,
-   "votes": 95,
+   "votes": 99,
    "genres": [
     "History"
    ],
@@ -712,8 +657,8 @@
    "spoken": "",
    "synopsis": "In der westukrainischen Stadt ehemals bekannt als Stanislaviv leben ukrainische, polnische und jüdische Familien friedlich Tür an Tür. Ihre Kinder wachsen gemeinsam auf, ihre Eltern teilen musikalische Abende und die Freude an gemeinsamen Weihnachtstraditionen. Doch mit der sowjetischen Besatzung 1939 und dem Einmarsch der Nationalsozialisten zerbricht diese Welt. Verfolgung, Deportation und Gewalt reißen die Familien auseinander. Die ukrainische Gesangslehrerin Sofia versucht, die bedrohten Kinder der Nachbarschaft zu retten und ihnen ein Zuhause zu geben. Doch auch nach dem Ende der NS-Herrschaft bringt die Rückkehr der sowjetischen Macht neues Leid. Die ukrainische Regisseurin Olesia Morhunets-Isaienko erzählt in diesem bewegenden Historiendrama von Freundschaft, Menschlichkeit und dem Überleben in Zeiten zweier totalitärer Regime. Im Zentrum steht das ukrainische Weihnachtslied „Shchedryk“, das als „Carol of the Bells“ weltberühmt wurde. Seine Melodie verbindet die Schicksale der Kinder über Krieg, Verlust und politische Grenzen hinweg. Ein eindringlicher Film über die zerstörerische Kraft von Hass und Unterdrückung und über die Hoffnung, dass Musik und Zusammenhalt selbst in dunkelsten Zeiten weiterleben.",
    "imdb": "tt8332658",
-   "rating": 8.0,
-   "votes": 1455,
+   "rating": 7.9,
+   "votes": 1460,
    "genres": [
     "Drama",
     "History"
@@ -733,7 +678,7 @@
    "synopsis": "Humphrey Bogart und Ingrid Bergman: die nordafrikanische Hitze und die träge rotierenden Ventilatoren, die große Politik und die an diesem gottverlassenen Ort Gestrandeten, Rick’s American Café; eine herzzereißende Liebesgeschichte; der sich mit Zynismus wappnende Kerl und die Fraue des anderen; sein selbstloser Verzicht, ihre Abschiedstränen und der alle Sehnsüchte bündelnde Song \"As time goes by\". Ein von der Kritik noch immer nicht gewürdigtes Meisterwerk.",
    "imdb": "tt0034583",
    "rating": 8.5,
-   "votes": 665543,
+   "votes": 665921,
    "genres": [
     "Drama",
     "Romance",
@@ -754,7 +699,7 @@
    "synopsis": "Ob als Pilot, Arzt oder Anwalt – Frank Abagnale schlüpft mühelos in jede Uniform. Der gerissene Hochstapler musste schließlich schon in jungen Jahren lernen, sich mit kleinen Trickbetrügereien über Wasser zu halten. Inzwischen ist er damit richtiggehend berühmt geworden, und ein eifriger FBI-Agent schickt sich an, dem jungen Mann das Handwerk zu legen … Betrug, bekanntlich Teil des American Way of Life, erscheint hier als elegante Choreografie aus Kostümen und selbstbewusst vorgetragenen Behauptungen. Aber Obacht: Hinter dem swingenden Tempo dieses Schelmenstücks – nach einer wahren Geschichte – verbirgt sich eine melancholische Grundierung: Franks Verfolger wird für ihn zu einer Art Ersatzvater, weil er der Einzige ist, der sich wirklich für ihn zu interessieren scheint. (Florian Widegger)",
    "imdb": "tt0264464",
    "rating": 8.1,
-   "votes": 1278134,
+   "votes": 1279332,
    "genres": [
     "Biography",
     "Crime",
@@ -796,7 +741,7 @@
    "synopsis": "Charlie gewinnt eines der begehrten goldenen Tickets und darf zusammen mit vier anderen Kindern die geheimnisvolle Schokoladenfabrik des exzentrischen Willy Wonka besuchen. Während der Führung geraten die anderen Kinder durch ihr Verhalten in skurrile, aber lehrreiche Schwierigkeiten, sodass am Ende nur Charlie übrig bleibt. Schließlich wählt Wonka ihn zu seinem Nachfolger, und Charlie hilft ihm, wieder den Wert von Familie zu erkennen. Marcos Lieblingsfilm: Ich kann mich noch gut daran erinnern, als ich den Film das erste Mal gesehen habe Es hat sich ein bisschen angefühlt wie ein dystopisches Lazy Town. Die grundsätzliche Idee, dass Schokolade damals auf eine derarte Weise hergestellt wird, war für den 5-jährigen Marco gar nicht mal so abwegig, die Erwachsenenwelt war ja ohnehin komisch genug. Aber trotz all der unangenehmen Dinge, die im Laufe des Films passieren, habe ich die DVD verrückterweise dann immer wieder eingelegt, und mittlerweile kann ich den Film auch schon fast ohne in mir aufstoßende Übelkeit ansehen.",
    "imdb": "tt0367594",
    "rating": 6.7,
-   "votes": 583754,
+   "votes": 584266,
    "genres": [
     "Adventure",
     "Comedy",
@@ -817,7 +762,7 @@
    "synopsis": "Paris, 1835. Frédéric Chopin ist 25 Jahre alt und bereits ein gefeierter Star der Pariser Gesellschaft. Während seine Musik mit ihrer poetischen und virtuosen Kraft begeistert, kämpft der junge Komponist mit seiner angeschlagenen Gesundheit und der Sehnsucht nach seiner polnischen Heimat. Die Begegnung mit der unkonventionellen Schriftstellerin George Sand eröffnet ihm eine leidenschaftliche, aber auch von Krisen geprägte Beziehung. Zwischen Liebe, Krankheit und künstlerischem Schaffensdrang findet Chopin immer stärker zu einer eigenen musikalischen Sprache. Michał Kwiecińskis atmosphärisches Biopic zeichnet das Porträt eines außergewöhnlichen Künstlers und eines zutiefst verletzlichen Menschen, dessen Musik bis heute nachhallt.",
    "imdb": "tt33305572",
    "rating": 6.4,
-   "votes": 1131,
+   "votes": 1139,
    "genres": [
     "Biography",
     "Drama",
@@ -838,7 +783,7 @@
    "synopsis": "Eine traumhaft-stylische Auseinandersetzung mit Liebe und Einsamkeit im nie schlafenden Hongkong. Mein liebster Wong Kar-Wai Film.",
    "imdb": "tt0109424",
    "rating": 7.9,
-   "votes": 115672,
+   "votes": 115810,
    "genres": [
     "Comedy",
     "Crime",
@@ -872,7 +817,7 @@
    "synopsis": "Nach einer Reihe unerklärlicher weltweiter Ereignisse erlebt der Strommonteur Roy Neary eine erschütternde Begegnung mit einem UFO, die ihn von einem immer wiederkehrenden Bild in seinem Kopf besessen macht. Von seltsamen Zwängen getrieben, begibt er sich auf eine Reise zum Devil’s Tower in Wyoming. Dort wird er zusammen mit Wissenschaftlern und anderen Visionären Zeuge eines spektakulären ersten Kontakts zwischen der Menschheit und einer friedlichen außerirdischen Zivilisation.",
    "imdb": "tt0075860",
    "rating": 7.6,
-   "votes": 240488,
+   "votes": 240716,
    "genres": [
     "Drama",
     "Sci-Fi"
@@ -893,12 +838,12 @@
    "synopsis": "Das turbulente Leben eines partybegeisterten Club-Promoters aus New York City wird durch die Ankunft seines 10-jährigen Sohnes, von dessen Existenz er nichts wusste, völlig auf den Kopf gestellt.",
    "imdb": "tt38058097",
    "rating": 8.1,
-   "votes": 6924,
+   "votes": 8075,
    "genres": [
     "Comedy",
     "Drama"
    ],
-   "score": 13
+   "score": 14
   },
   {
    "slug": "corpus-delicti",
@@ -912,8 +857,8 @@
    "spoken": "Deutsch",
    "synopsis": "In einer nahen Zukunft repräsentiert die „Methode“ eine Gesellschaft, die Gesundheit und maximale Sicherheit für alle verspricht. Das Leben der Wissenschaftlerin Mia Holl (Hannah Herzsprung) ändert sich schlagartig, als ihr Bruder Moritz (Damian Hardung) des Mordes beschuldigt wird. Die Beweise sind erdrückend – und doch ist Mia von seiner Unschuld überzeugt. Ein Widerspruch, der sie zum Handeln zwingt – gegen ein System, das keinen Zweifel zulässt. Doch wem kann sie noch trauen? Ihrer Kollegin Christiane (Haley Louise Jones), dem Anwalt ihres Bruders (Christian Friedel) oder dem charismatischen Journalisten Kramer (Alexander Fehling)? Ihr Kampf um Wahrheit und Gerechtigkeit macht sie selbst zur Gejagten.",
    "imdb": "tt37804242",
-   "rating": 5.8,
-   "votes": 291,
+   "rating": 5.6,
+   "votes": 344,
    "genres": [
     "Thriller"
    ],
@@ -944,8 +889,8 @@
    "spoken": "Deutsch",
    "synopsis": "Die liebevoll gezeichnete Zeichentrickverfilmung des beliebten Kinderbuchs von Otfried Preußler: Ein kleines weißes Nachtgespenst, das seit Jahrhunderten jede Nacht durch Burg Eulenstein spukt, hat einen großen Traum: einmal bei Tageslicht durch die Hallen zu wandeln. Und tatsächlich geht der Wunsch eines Tages durch einen Zufall in Erfüllung. Doch durch die Sonnenstrahlen wird das kleine Gespenst pechschwarz und verbreitet so Angst und Schrecken unter den Bewohnern des Städtchens. Erst als sich die Kinder des Apothekers, die sich als einzige nicht fürchten, des kleinen Gespenstes annehmen, kann alles wieder in Ordnung kommen und das Gespenst zu seinem „Nacht-Spuk-Rhythmus“ zurückfinden.",
    "imdb": "tt0104623",
-   "rating": 5.8,
-   "votes": 85,
+   "rating": 5.9,
+   "votes": 86,
    "genres": [
     "Animation",
     "Family",
@@ -966,7 +911,7 @@
    "synopsis": "Der böse König Haggard will das Schönste aller Einhörner für sich haben. Deshalb hat er dem Roten Stier befohlen, alle Einhörner der Welt zusammenzutreiben. Nur ein Einhorn ist nun noch übriggeblieben und erfährt von einem Schmetterling die schreckliche Wahrheit. Schnell macht es sich auf den Weg, um seine Artgenossen zu retten. Auf dieser gefährlichen Reise lernt es den unbegabten Zauberer Schmendrick und die Räuberbraut Molly Grue kennen, die sich dem Einhorn sogleich anschließen. Als das Einhorn jedoch auch von dem roten Stier angegriffen wird, verwandeln seine neugewonnenen Freunde es sogleich in die hübsche Lady Amalthea, da der Rote Stier keine Menschen jagt. Sie ziehen weiter und als sie Prinz Lir, dem Sohn des bösen Königs, begegnen, verliebt er sich sogleich in die schöne junge Frau. Wird es dem letzten Einhorn gelingen seine eigentliche Gestalt wiederzuerlangen und seine Artgenossen zu retten?",
    "imdb": "tt0084237",
    "rating": 7.3,
-   "votes": 34084,
+   "votes": 34116,
    "genres": [
     "Adventure",
     "Animation",
@@ -987,7 +932,7 @@
    "synopsis": "Sophie, Hutmacherin im Geschäft ihres verstorbenen Vaters, lernt durch Zufall den Zauberer Hauro kennen, verliebt sich in ihn und wird daraufhin von einer eifersüchtigen Hexe mit einem Fluch belegt, der sie eine alte Frau verwandelt. Heimlich wird sie Putzfrau in dem geheimnisvollen wandelnden Schloss des Zauberers, um Hauro näher zu sein. Die märchenhafte und erneut von wundersamen Fantasie-Kreaturen belebte Story basiert auf dem 1997 in Japan erschienenen Roman „Sophie im Schloss des Zauberers“ (OT: „Howl’s Moving Castle“) der britischen Schriftstellerin Diana Wynne Jones. Die Geschichte wurde von Miyazakis Ghibli-Studio einmal mehr mit atemberaubenden Einfällen auf die Leinwand gebannt.",
    "imdb": "tt0347149",
    "rating": 8.2,
-   "votes": 527445,
+   "votes": 527959,
    "genres": [
     "Adventure",
     "Animation",
@@ -1008,7 +953,7 @@
    "synopsis": "\"Allen Menschen gewidmet, die den Mut haben, anders zu sein, um so sie selbst zu sein.\" So der Vorspann von Bembergs letztem Film, der auf einem surrealistischen Text von Julio Llinás basiert. Die Handlung spielt in den 1930er Jahren in der argentinischen Provinz. Erzählt wird die Geschichte einer kleinwüchsigen Frau, über deren sichtbares Anderssein man in der Kleinstadt nicht spricht. Unter dem von der Mutter errichteten Tabu wird die Heranwachsende in die Gesellschaft eingefügt, bis sie am Ende ausbricht: Sie zeigt sich in ihrer Einzigartigkeit und erhebt sich über alle Konventionen des Sprechens und Schweigens. Alejandra Podestá beweist in ihrer ersten Rolle den Mut, sie selbst zu sein und ihre Besonderheit auszuspielen. Filmkritikerin Silvia Hallensleben: \"Wenn die Heldin am Schluss in einer sturmdurchtosten Nacht auf einem Schimmel mit dem Zirkus davonreitet, ist das auch heute ein träumerischer Akt der Befreiung aus der Umklammerung durch Mutter und Ehemann.\" (K.G.)",
    "imdb": "tt0106678",
    "rating": 6.9,
-   "votes": 428,
+   "votes": 429,
    "genres": [
     "Drama",
     "Romance"
@@ -1028,7 +973,7 @@
    "synopsis": "Lola Lolas Faszination entspringt einer Gleichgültigkeit, die ihr die Männerwelt zu Füßen liegen lässt, oder – wenn man will – zu ihren Beinen. Als Varietésängerin unterhält sie im Blauen Engel ihr Publikum, während sie für den verklemmten Professor Unrat zur Projektionsfläche seiner unterdrückten Triebe erwächst. Aufgeladene Erotik, transformiert zur Bühne gesellschaftskritischer Tragik: Im ruinösen Knistern zwischen Emil Jannings und Marlene Dietrich findet Sternbergs Visualisierung einen tieferen Kern. Die Bilder fangen die gesellschaftlichen Zwänge jener Zeit ein und legen das Fundament des ewigen Mythos jener Ikone, die bereits der unverkennbare Textschimmel prophezeit: »Männer umschwirr’n mich wie Motten um das Licht, und wenn sie verbrennen, ja, dafür kann ich nicht.« (Lien May Lucas)",
    "imdb": "tt0020697",
    "rating": 7.6,
-   "votes": 18005,
+   "votes": 18021,
    "genres": [
     "Drama",
     "Music",
@@ -1070,7 +1015,7 @@
    "synopsis": "Einer norwegischen Legende nach verliebte sich die Prinzessin des Winterlandes in den König des Sommerlandes. Letzterer war verflucht, da er sich weigerte, eine Hexe zu heiraten. Durch den Fluch verwandelte sich der König untertags in einen Eisbären, der aber nachts menschliche Gestalt annahm, wobei sein Gesicht von niemandem gesehen werden durfte. Eine verzwickte Sache. Konnte der Fluch von der Prinzessin gebannt werden? Ein spannendes Märchen. (Raimund Fritz)",
    "imdb": "tt0102247",
    "rating": 6.0,
-   "votes": 1034,
+   "votes": 1035,
    "genres": [
     "Adventure",
     "Family",
@@ -1090,8 +1035,8 @@
    "spoken": "Dänisch",
    "synopsis": "Der Troll Billy lebt zusammen mit seiner Familie sicher unter der Erde und hat für Regeln nicht viel übrig. Daher ignoriert er ganz locker die oberste Trollregel: Gehe nie an die Oberfläche, denn die Menschen sind gefährlich. Zusammen mit seiner Schwester Bonny erkundet er die Menschenwelt und macht eine erschütternde Entdeckung: Die Menschen planen den Bau eines Freizeitparks, welcher das trollige Höhlenhaus zum Einsturz bringen würde. Doch so leicht lassen sich Trolle nicht besiegen, also beschützen sie ihr Zuhause mit allen Mitteln.",
    "imdb": "tt33334564",
-   "rating": 6.3,
-   "votes": 91,
+   "rating": 6.2,
+   "votes": 93,
    "genres": [
     "Animation",
     "Family",
@@ -1111,8 +1056,8 @@
    "spoken": "Deutsch",
    "synopsis": "Der Regenbogenfisch ist mit seinem glitzernden Prachtkleid der schönste Fisch im ganzen Ozean, und er weiß es. Eitel und stolz macht er sich bei den anderen Meeresbewohnern nicht gerade beliebt: Statt mit ihnen zu spielen oder bei Problemen zu helfen, betrachtet sich der Schönling lieber im Spiegel und ignoriert alle anderen. Dann passiert’s! Der Regenbogenfisch verliert seine allerliebste Glitzerschuppe. Ausgerechnet der Kleine Blaue Fisch, den er sonst links liegen lässt, eilt ihm sofort zu Hilfe. Gemeinsam machen sich die beiden in den Tiefen der See auf die Suche. Auf diesem aufregenden Abenteuer erkennt der Regenbogenfisch, dass es viel Wertvolleres als eine verlorene Schuppe gibt",
    "imdb": "tt43632661",
-   "rating": 7.3,
-   "votes": 50,
+   "rating": 7.2,
+   "votes": 56,
    "genres": [
     "Animation",
     "Family"
@@ -1145,7 +1090,7 @@
    "synopsis": "Der rasante Verwechslungsthriller erzählt die Geschichte des New Yorker Werbefachmanns Roger Thornhill, der irrtümlich für einen Spion gehalten wird und sich plötzlich auf einer atemlosen Flucht quer durch die USA wiederfindet. Zwischen skrupellosen Agenten, falschen Identitäten und einer mysteriösen Fremden entspinnt sich ein Katz‑und‑Maus-Spiel, das Roger Thornhill bis an die ikonischen Präsidentenköpfe des Mount Rushmore führt. Hitchcock verbindet hier elegante Spannung, Humor und romantische Verwicklungen zu einem seiner stilprägendsten Filme. Die paranoide Atmosphäre des Kalten Krieges, geprägt von Geheimdiensten, Überwachung und politischer Unsicherheit, wirkt bis heute nach – in einer Zeit, in der Desinformation, Identitätsfragen und geopolitische Spannungen erneut das gesellschaftliche Klima prägen.",
    "imdb": "tt0053125",
    "rating": 8.2,
-   "votes": 374026,
+   "votes": 374215,
    "genres": [
     "Action",
     "Adventure",
@@ -1180,7 +1125,7 @@
    "synopsis": "Gegensätze ziehen sich bekanntlich an. So landen eine Pariser Juwelendiebin und ein Automechaniker im selben Wagen auf dem Weg Richtung Spanien. Zuvor gelingt ihr noch mit Charme, Kalkül und Gespür für Situationskomik der Raub einer millionenschweren Perlenkette. Doch die Flucht und ebenjener Mann, dessen Lebensfreude sie aus der Reserve lockt und ihren Plan gefährdet, werden zum Verhängnis. Das glamouröse Spiel mit falschen Identitäten, Pelzen und Luxus, inszeniert durch visuelle Andeutungen und doppelbödige Dialoge, erinnert nicht zufällig an TROUBLE IN PARADISE von Ernst Lubitsch, der hier als Produzent mitwirkt und in einigen Szenen sogar Regie führt. Borzage wandelt die Gaunerei in ergreifende Romantik, die vielleicht keine Berge, aber Moral versetzen kann. (Lien May Lucas)",
    "imdb": "tt0027515",
    "rating": 7.1,
-   "votes": 3458,
+   "votes": 3466,
    "genres": [
     "Comedy",
     "Crime",
@@ -1201,7 +1146,7 @@
    "synopsis": "In der Kleinstadt Bottleneck regieren Brutalität und Anarchie. Mittendrin das kriminelle Gespann aus Saloon-Besitzer Kent und der Sängerin Frenchy, die beim nächtlichen Poker die Karten zinken. Das läuft glatt, bis die Neugier des alten Sheriffs in dessen Tod gipfelt und der Pazifist Thomas seine Aufgaben übernimmt. Bewaffnet mit Sonnenschirm und Kanarienkäfig bricht er jeden Sittenkodex: Recht und Ordnung, ganz ohne Waffen. George Marshall wandelt die Pferdeoper zur Komödie, in der jeder Gesetzeshüter sein kann und Schwesternschaft vor dem Blutbad bewahrt. Befreit aus der sternbergschen Unantastbarkeit wird Dietrich zum greifbaren Wesen, das den Männern im Saloon die Hosen auszieht. (Lien May Lucas)",
    "imdb": "tt0031225",
    "rating": 7.6,
-   "votes": 13759,
+   "votes": 13772,
    "genres": [
     "Comedy",
     "Western"
@@ -1221,7 +1166,7 @@
    "synopsis": "Nachdem die Ärztin Hanna (Nina Hoss) ihre Familie durch den Ausbruch einer tödlichen Krankheit verloren hat, lebt sie allein in der Wildnis. In einer Welt, die von Misstrauen und Angst geprägt ist, ist sie als Infizierte gezwungen, ihr Leben hinter sich zu lassen. Auf ihrer Reise erfährt sie nicht nur eine grenzenlose Freiheit, sondern erinnert sich auch an die Bedeutung menschlicher Nähe und das Gefühl von Zugehörigkeit. Als sie auf die junge Frau Lila (Precious Mariam Sanusi) trifft, entschließen sich die beiden Ausgegrenzten, gemeinsam über die Alpen nach Süden zu reisen, in der Hoffnung, dort weiterhin in Freiheit leben zu können.",
    "imdb": "tt42373658",
    "rating": 6.6,
-   "votes": 81,
+   "votes": 84,
    "genres": [
     "Adventure",
     "Drama",
@@ -1242,7 +1187,7 @@
    "synopsis": "Nachdem die Blutgräfin (Isabelle Huppert) aus ihrem langen Schönheitsschlaf erwacht und aus der Unterwelt emporsteigt, begibt sie sich mit ihrer ergebenen Zofe (Birgit Minichmayr) auf eine aberwitzige Jagd durch Wien. Auf der Suche nach dem roten Elixier des Lebens und der Geschichte ihrer Ahnen ist Eile geboten: ein mysteriöses Buch bedroht das Vampirreich, sollte es dessen Feinden in die Hände fallen. Ihnen dicht auf den Fersen sind der vegetarische Neffe (Thomas Schubert), sein Psychotherapeut (Lars Eidinger), zwei Vampirologen (André Jung und Marco Lorenzini), ein Polizeiinspektor (Karl Markovics) und weitere schillernde Figuren (wie Tom Neuwirth aka Conchita Wurst) in dieser rasenden und humorvollen Vampirgeschichte. In zentralen, weiteren Rollen sind Thomas Schubert, Lars Eidinger, André Jung, Marco Lorenzini, Maresi Riegner, Karl Markovics, Inge Maux, Tom Neuwirth aka Conchita Wurst, Noah Saavedra, Valentin Postlmayr und Burghart Klaußner zu sehen. Dialoge unter Mitwirkung von Literaturnobelpreisträgern Elfriede Jelinek.",
    "imdb": "tt28151657",
    "rating": 5.4,
-   "votes": 383,
+   "votes": 388,
    "genres": [
     "Comedy",
     "Drama",
@@ -1263,7 +1208,7 @@
    "synopsis": "Der toughe New Yorker Polizist John McClane (Bruce Willis in der Rolle seines Lebens) fährt zum Weihnachtsfest nach Kalifornien, um sich dort mit seiner Frau, die bei einem japanischen Konzern Karriere gemacht hat, zu versöhnen. Als er in dem riesigen Bürohaus ankommt und sich gerade im Waschraum frischmacht, stürmen dreißig schwerbewaffnete Gangster, die es auf die Wertpapiere des Konzerns abgesehen haben, das Gebäude und riegeln es hermetisch ab.",
    "imdb": "tt0095016",
    "rating": 8.2,
-   "votes": 1047997,
+   "votes": 1049894,
    "genres": [
     "Action",
     "Thriller"
@@ -1283,7 +1228,7 @@
    "synopsis": "Als Alice und Vincent Gauthier ihre drei Kinder zu einer dringenden Besprechung zusammenrufen, kommen diese voller Angst und befürchten das Schlimmste. Doch es gibt gute Nachrichten: Ihre Eltern haben tatsächlich den Jackpot geknackt! Das Problem ist nur, dass sie nicht vorhaben, ihren Kindern auch nur einen Cent davon abzugeben. Inmitten von verborgenen Wahrheiten und Eifersucht wird die Familie auf den Kopf gestellt. Die Weigerung der Eltern, den Gewinn zu teilen, löst Spannungen, Enthüllungen und Rivalitäten aus, weil jedes Kind seinen Platz in der scheinbar eng verbundenen Familie sucht. Herrlich erfrischende Komödie mit viel Witz und einer Portion Nachdenklichkeit über die Familie, Liebe, Geld, den Platz des Einzelnen im Ganzen.",
    "imdb": "tt35405429",
    "rating": 5.6,
-   "votes": 498,
+   "votes": 505,
    "genres": [
     "Comedy"
    ],
@@ -1302,7 +1247,7 @@
    "synopsis": "Die Muppets-Version von Charles Dickens' klassischer Erzählung über den Heiligen Abend, an dem Scrooge Besuch von drei Geistern bekommt, die ihm zusammen mit Bob Cratchit (Kermit der Frosch) Augen und Herz für die wahre Bedeutung von Weihnachten öffnen. Lucas Lieblingsfilm: Als ich ein Kind war gab es bei uns in der Familie die Tradition, viele verschiedene Verfilmungen der Weihnachtsgeschichte von Charles Dickens zu schauen. Jedes Jahr fanden wir neue Verfilmungen, jedoch war meine Lieblingsversion nie eine der zahlreichen Realverfilmungen oder Animationsfilme sondern das Jim Henson Weihnachts-Muppets-Meisterwerk. Das Puppen-Design ist genau so kreativ und aufwendig wie teilweise schon creepy und ich liebs noch immer wie furchtbar ernst die Realschauspieler mit den Muppets gemeinsam performen.",
    "imdb": "tt0104940",
    "rating": 7.8,
-   "votes": 85163,
+   "votes": 86264,
    "genres": [
     "Comedy",
     "Drama",
@@ -1376,7 +1321,7 @@
    "synopsis": "Der mächtigste Mann der Welt begibt sich auf eine verzweifelte Mission, um zu beweisen, dass er der Retter der Menschheit ist, bevor die von ihm ausgelöste Katastrophe alles zerstört.",
    "imdb": "tt31450459",
    "rating": 7.5,
-   "votes": 50085,
+   "votes": 52257,
    "genres": [
     "Comedy",
     "Drama"
@@ -1397,7 +1342,7 @@
    "synopsis": "Eine in Leder gekleidete, am Flügel rhapsodierende einstige Sexarbeiterin findet als Geheimagentin eine neue Leidenschaft. Ihre Mission führt sie an die russische Front und in eine Amour fou voll Trugzauber und Taktieren. Dabei dient die Handlung rein dem Zweck, die Szenerie zu einem traumhaften Delirium zu verdichten. Die Kamera malt Figuren über persönliche Abstraktionen und begreift sie als Teil ihres Umfelds, während nur ihre Schatten romantische Exzesse erleben. Hier befreit sich Dietrich aus der Befangenheit des Objekts, das sie noch als Lola Lola war, und wird zur emanzipierten Wächterin über die Blicke der Voyeure. Suspense liegt in den Duellen von Angesicht zu Angesicht – zwischen Staatsräson und Leidenschaft wird jeder Blick zum riskanten Spiel auf Leben und Tod. (ll)",
    "imdb": "tt0021800",
    "rating": 7.1,
-   "votes": 3676,
+   "votes": 3684,
    "genres": [
     "Drama",
     "Romance",
@@ -1418,7 +1363,7 @@
    "synopsis": "Auf den ersten Blick könnte Donnie Darko ein normaler, unkomplizierter Teenager sein: geordnete Familienverhältnisse, verständnisvolle Eltern, eine nette Freundin. Aber Donnie hat ein mentales Problem: Ihm erscheint ein Kaninchen namens Frank – ein drei Meter großes, ziemlich dämonisches Kaninchen. Nachts, wenn alles schläft, spricht seine sonore Stimme zu ihm und erteilt ihm Ratschläge. Die sind manchmal hilfreich (‘Geh mal vor die Tür, denn gleich durchschlägt eine Flugzeugturbine deine Zimmerdecke.’) und manchmal nicht (‘Lege deine Schule in Trümmer.’), bezüglich jedweder Zukunftsprognose aber grundsätzlich zutreffend. Die elterlicherseits engagierte Diplompsychologin ist genauso ratlos wie der schuleigene Motivationstrainer oder die freundliche Klassenlehrerin. Als Frank Donnie erklärt, dass in ziemlich genau 28 Tagen, 6 Stunden, 42 Minuten und 12 Sekunden die Welt untergeht, ist guter Rat wirklich teuer.",
    "imdb": "tt0246578",
    "rating": 8.0,
-   "votes": 927268,
+   "votes": 927817,
    "genres": [
     "Drama",
     "Mystery",
@@ -1452,7 +1397,7 @@
    "synopsis": "Die Marx Brothers im Krieg, der hier nur logische Extension des allumfassenden Wahnsinns ist und den am Ende zwingend derjenige verliert, der gerade am peinlichsten dasteht. Ein zeitloses Meisterwerk. Hito Steyerl: „Eine alternative marxistische Theorie existiert schon lange, und zwar genau seit 1933. Sie wird nur gewöhnlich weder als marxistisch noch als Theorie verstanden. Die Rede ist von Duck Soup. Obwohl jeder der Beteiligten später vehement abstritt, dass dieser Film auch nur das Geringste mit Politik zu tun habe, kann er nicht nur als Theorie der Polarisierung verstanden werden, sondern als apokalyptische Beschreibung jenes massiven Terrors, den die liberale Demokratie als ihr Abbild im Spiegel entdeckt.“ (Christoph Huber) Foto: Österreichisches Filmmuseum",
    "imdb": "tt0023969",
    "rating": 7.7,
-   "votes": 64799,
+   "votes": 64825,
    "genres": [
     "Comedy",
     "Musical"
@@ -1471,15 +1416,15 @@
    "spoken": "Englisch",
    "synopsis": "Als Imperator ringt Paul Atreides mit den Folgen seines Machtantritts, während politische Intrigen und ein galaxisweiter heiliger Krieg die Zukunft bedrohen, die nur er allein voraussehen kann.",
    "imdb": "tt31378509",
-   "rating": null,
-   "votes": 0,
+   "rating": 7.9,
+   "votes": 46569,
    "genres": [
     "Action",
     "Adventure",
     "Drama"
    ],
    "favorite": true,
-   "score": 62
+   "score": 89
   },
   {
    "slug": "e-t-der-ausserirdische",
@@ -1494,7 +1439,7 @@
    "synopsis": "Ein schüchterner Junge muss seinen ganzen Mut zusammennehmen, um seinem außerirdischen Freund dabei zu helfen, die Erde zu verlassen und nach Hause zurückzukehren. Der junge Elliott traut seinen Augen kaum, als er in einem Schuppen einen kleinen Ausserirdischen findet. Der schrumpelige Kobold musste bei einem Erkundungsflug von seinen Kollegen auf der Erde zurückgelassen werden, weil sie in Gefahr gerieten, von Menschen entdeckt zu werden. Elliot versucht, seinen neuen Freund vor den Wissenschaftlern der Regierung zu verstecken, denn der will seine weit entfernten Verwandten anfunken. Doch E.T. wird vor Heimweh immer schwächer.",
    "imdb": "tt0083866",
    "rating": 7.9,
-   "votes": 480646,
+   "votes": 481061,
    "genres": [
     "Adventure",
     "Family",
@@ -1516,7 +1461,7 @@
    "synopsis": "Eine spannende Geistergeschichte, die in Dickens' London spielt und der übernatürlichen Reise eines Mannes folgt, um sich seiner Vergangenheit, Gegenwart und Zukunft zu stellen, während er um eine zweite Chance auf Erlösung kämpft.",
    "imdb": "tt38773219",
    "rating": 7.2,
-   "votes": 22151,
+   "votes": 24829,
    "genres": [
     "Adventure",
     "Comedy",
@@ -1537,7 +1482,7 @@
    "synopsis": "Teil der Special Reihe JOLLY SEASON Kim: Hold me. Edward: I can't. Edward lebt allein in einem Schloss, erschaffen von einem Erfinder, der starb, bevor er ihm Hände geben konnte. Stattdessen trägt Edward Scheren und wird von einer Avon-Beraterin in die Vorstadt gebracht. Dort wird er zur Sensation, zum Gärtner, Frisör und Außenseiter. Als sich Edward in die Tochter seiner Pflegefamilie, Kim, verliebt, beginnt eine zarte, tragische Weihnachtsgeschichte. Johnny Depp spielt Edward mit stiller Verletzlichkeit, Winona Ryder als Kim bringt Wärme in die kühle Vorstadtwelt. Burtons visuelle Handschrift – gotisch, verspielt, melancholisch – macht den Film zu einem modernen Märchen über Anderssein und Sehnsucht.",
    "imdb": "tt0099487",
    "rating": 7.8,
-   "votes": 575574,
+   "votes": 576064,
    "genres": [
     "Drama",
     "Fantasy",
@@ -1558,7 +1503,7 @@
    "synopsis": "In den Weihnachtsferien wird Eia von ihrer Mutter auf einen Hof in den Wäldern Estlands gebracht, wo sie von zwei benachbarten Familien liebevoll aufgenommen wird. Schnell gewöhnt sich das Mädchen an die neue Umgebung, in der die Menschen noch Menschen und Bäume lebendig sind. Nur langsam entdeckt Eia das Familiengeheimnis, das sie an diesen Ort bindet. Dann trifft die Nachricht ein, dass der Wald um den Hof herum abgeholzt werden soll. Die Tiere und Pflanzen, die dort leben, würden verschwinden und das Glück seiner Bewohner zerstört. Das Blatt wendet sich, als Eia die Feder einer großen Graueule findet. Ein herzerwärmendes Märchen über Menschen aus drei Generationen, die sich in Liebe, Freundschaft und dem gemeinsamen Ziel, die Natur um sich herum zu retten, verbunden fühlen.",
    "imdb": "tt9261284",
    "rating": 7.3,
-   "votes": 665,
+   "votes": 671,
    "genres": [
     "Drama",
     "Family"
@@ -1578,7 +1523,7 @@
    "synopsis": "Als 90 Prozent der isländischen Frauen an einem Herbstmorgen im Jahr 1975 ihre Arbeit niederlegten und ihre Häuser verließen, weil sie sich weigerten, zu arbeiten, zu kochen und sich um die Kinder zu kümmern, brachten sie ihr Land zum Stillstand und katapultierten Island zum „besten Ort der Welt, um eine Frau zu sein“. In EIN TAG OHNE FRAUEN erzählen die Protagonistinnen dieses radikalen Aktes selbst ihre Geschichte sowie die davon, wie das Land vorher war. Archivmaterial und Animationen sowie die Stimmen der durchaus heute noch belustigten Akteurinnen machen Lust auf subversiven Widerstand: Ein Film über die kollektive Kraft der Frauen, ihre Gesellschaft zu verändern.",
    "imdb": "tt31937069",
    "rating": 7.9,
-   "votes": 285,
+   "votes": 290,
    "genres": [
     "Documentary"
    ],
@@ -1597,7 +1542,7 @@
    "synopsis": "Ein geheimnisvoller junger Mann eines New Yorker Verlags reist in die Schweiz, um eine berühmte Schriftstellerin zu einem letzten Ripley-Roman zu überreden. 1995 hat sich die gefeierte Krimiautorin Patricia Highsmith in ihr Chalet in den Schweizer Alpen zurückgezogen. Der Welt längst überdrüssig, umgibt sie sich nur noch mit Büchern und ihrer geliebten Sammlung antiker Waffen. Die selbstgewählte Einsamkeit endet jäh, als der junge Lektor Edward plötzlich vor ihrer Tür steht. Im Auftrag ihres Verlags soll er die eigensinnige Amerikanerin zu einem letzten Roman mit ihrer berühmtesten Figur überreden: dem Hochstapler und Mörder Tom Ripley. Highsmith lehnt ab. Es sei denn, Edward hilft ihr, den perfekten Mord zu erfinden. Als Realität und Fiktion zu verschwimmen beginnen, wird aus dem Besuch bei der alten Dame ein gefährliches Katz-und-Maus-Spiel.",
    "imdb": "tt14129116",
    "rating": 6.2,
-   "votes": 3874,
+   "votes": 4183,
    "genres": [
     "Biography",
     "Crime",
@@ -1650,13 +1595,32 @@
    "synopsis": "Als 1941 die Japaner Shanghai angreifen, fällt für den 11-jährigen Jim eine Welt, genauer: sein behütetes Leben im britischen Viertel, in sich zusammen. In der ausbrechenden Panik von seinen Eltern getrennt, muss sich der von Flugzeugen faszinierte Junge allein durchschlagen und findet in einem Internierungslager einen pragmatischen Beinahe-Vaterersatz … Indem er eine kindliche Überlebensgeschichte mit der Frage koppelt, wie sich der Krieg auf dessen Vorstellungskraft auswirkt, bewegt sich Spielberg, der sich nach THE COLOR PURPLE erneut mit einem ernsthaften Stoff vom Image des Blockbuster-Regisseurs zu emanzipieren sucht, auf hakeliges Terrain. Was damals nur verhalten aufgenommen wurde, entpuppt sich im Rückblick jedoch als ambitioniertes, nicht zu vernachlässigendes Schlüsselwerk. (Florian Widegger)",
    "imdb": "tt0092965",
    "rating": 7.7,
-   "votes": 145948,
+   "votes": 146051,
    "genres": [
     "Drama",
     "War"
    ],
    "favorite": true,
    "score": 88
+  },
+  {
+   "slug": "erinnerungen-eines-waldes",
+   "title": "Erinnerungen eines Waldes",
+   "url": "https://nonstopkino.at/movies/erinnerungen-eines-waldes/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/41b6dfa7-71c4-469d-85d3-8f58b1113603.jpg?fit=max&w=120",
+   "director": "Katharina Rabl",
+   "cast": "Julia Windischbauer, Lukas Walcher, Johanna Orsini-Rosenberg",
+   "year": 2027,
+   "runtime": 91,
+   "spoken": "",
+   "synopsis": "Frieda steht kurz vor der Erfüllung ihres Traumes: Schafft sie es, ihre Dissertation bis zum Ende des Sommers fertigzustellen, winkt ihr ein Jobangebot an der Universität in Wien. Doch dann verstirbt ihre Großmutter und Frieda kehrt in ihr Heimatdorf ins ländliche Niederösterreich zurück. Dort muss sie sich mit der Vergangenheit konfrontieren – und mit den gegenwärtigen Erwartungen ihrer Eltern.",
+   "imdb": "tt42719199",
+   "rating": null,
+   "votes": 0,
+   "genres": [
+    "Drama"
+   ],
+   "score": 0
   },
   {
    "slug": "eternity",
@@ -1671,7 +1635,7 @@
    "synopsis": "In einem Jenseits, in dem Seelen eine Woche Zeit haben zu entscheiden, wo sie die Ewigkeit verbringen wollen, steht Joan (Elizabeth Olsen) vor der unmöglichen Wahl zwischen dem Mann, mit dem sie ihr Leben teilte (Miles Teller), und ihrer ersten großen Liebe (Callum Turner), der jung starb und Jahrzehnte auf ihre Ankunft gewartet hat.",
    "imdb": "tt24950660",
    "rating": 6.9,
-   "votes": 71903,
+   "votes": 72222,
    "genres": [
     "Comedy",
     "Drama",
@@ -1692,7 +1656,7 @@
    "synopsis": "Wir freuen uns auf den neuen Film von Jimmy Chin, der in großen Bildern an die Nordseite des Everest führt. Jim Morrison und Hilaree Nelson gehören zur Weltelite des Skibergsteigens. Gemeinsam träumen sie davon, die direkte Nordwand des Everest zu durchsteigen und auf Ski abzufahren – eine der schwierigsten Linien im Himalaya. Doch 2022 stirbt Nelson bei der Abfahrt vom Manaslu. Aus dem Film über ein spektakuläres Abenteuer wird eine persönliche Geschichte über Liebe, Verlust und die Frage, wie man nach einem Schicksalsschlag weiterlebt. Drei Jahre später kehrt Morrison an den Everest zurück. Am 15. Oktober 2025 gelingt ihm, was zuvor niemand geschafft hat: Er steigt über die „Everest Super Direct“ zum Gipfel und fährt anschließend durch das legendäre Hornbein-Couloir ab – rund 2.700 Höhenmeter, bis zu 50 Grad steil. Jimmy Chin ist mit der Kamera hautnah dabei. Die Oscar-prämierten Macher von „Free Solo“ verbinden spektakuläre Bilder mit dem intimen Porträt zweier Menschen, deren gemeinsamer Traum über den Tod hinausreicht.",
    "imdb": "tt38691481",
    "rating": 7.6,
-   "votes": 987,
+   "votes": 1007,
    "genres": [
     "Documentary",
     "Sport"
@@ -1712,7 +1676,7 @@
    "synopsis": "Everytime ist faszinierend, traurig und tröstend. Am Ende löst er sich in surrealen Bildern von AFTERSUN Kameramann Gregory Oke auf, die man nie mehr vergisst. Einer der besten Filme der letzten Jahre.",
    "imdb": "tt41592057",
    "rating": 7.1,
-   "votes": 1298,
+   "votes": 1388,
    "genres": [
     "Drama"
    ],
@@ -1731,7 +1695,7 @@
    "synopsis": "Eine Frauenleiche und ein Diamantenraub bilden die beiden – erst mal zusammenhanglos erscheinenden – Ausgangspunkte, die Belgiens scharfsinnigsten Privatdetektiv Hercule Poirot auf eine kleine Insel in der Adria verschlagen. In einem luxuriösen Hotel trifft nach und nach eine illustre Gästeriege ein, darunter auch eine mit ihren Allüren alle nahe an den Wahnsinn treibende Schauspielerin, mit der es sich aber doch keiner so richtig zu verscherzen wagt. Bis sie eines Tages tot am Strand aufgefunden wird … Gier, Eitelkeit und alte Rechnungen – Bond-Regie-Veteran Guy Hamilton versteht es, die opulente Eleganz, leichte Ironie und unbestechliche Logik der Vorlage auf die Leinwand zu transformieren. Ein Krimi wie ein exquisiter Sommerdrink: charmant, präzise, mit einem bittersüßen Nachgeschmack. (Florian Widegger)",
    "imdb": "tt0083908",
    "rating": 7.1,
-   "votes": 24768,
+   "votes": 24797,
    "genres": [
     "Crime",
     "Drama",
@@ -1752,7 +1716,7 @@
    "synopsis": "Nonstop mit Aufpreis gültig. Als Alice ihrem Mann William ihre geheimen sexuellen Fantasien mitteilt, bekommt die glückliche Ehe des jungen Paares plötzlich Risse. Verstört vom Geständnis seiner Frau, stürzt sich William ins New Yorker Nachtleben. Sexuelle Versuchungen, mögliche Seitensprünge und erotische (Tag-)träume kulminieren im Besuch einer rauschhaften Orgie. Das letzte Werk des detailverliebten Meisterregisseurs Stanley Kubrick sprengte alle bisher gewohnten Dimensionen der Filmproduktion. Die lange Drehzeit und die Vermischung der filmischen Handlung mit der privaten Wirklichkeit des Ehepaares Nicole Kidman und Tom Cruise erregte ebenso Aufsehen wie die expliziten Sexszenen. Mit der Adaptierung von Arthur Schnitzlers „TRAUMNOVELLE“ stellt Kubrick letztlich die Frage: Was ist Traum, was ist Realität?",
    "imdb": "tt0120663",
    "rating": 7.5,
-   "votes": 447677,
+   "votes": 448594,
    "genres": [
     "Drama",
     "Mystery",
@@ -1774,7 +1738,7 @@
    "synopsis": "Jerry Lundegaard hat sich verrannt. Ein Autohändler mit zu wenig Geld und zu viel Selbstüberschätzung, der dem Unausweichlichen in verzweifelter Versteinerung entgegen grinst. Sein Plan, eine Entführung zu inszenieren, wirkt von Beginn an wie ein Kartenhaus im Schneesturm. Die Männer, die er dafür anheuert, sind weit davon entfernt, Profis zu sein. Bald liegt Blut auf dem Eis. Polizistin Marge Gunderson folgt den Spuren mit klarem Blick und ruhiger Stimme. Sie urteilt nicht, sie versteht. Frances McDormand stapft hochschwanger durch diese Elegie über Gier, Dummheit und das fragile Gleichgewicht zwischen Ordnung und Wahnsinn. Die Gewalt kommt plötzlich, die Dialoge sind lakonisch, die Bilder eiskalt. Minnesota Nice schützt nicht vor dem Abgrund. Aber es macht ihn erträglicher und vielleicht amüsanter. (Otto Römisch)",
    "imdb": "tt0116282",
    "rating": 8.1,
-   "votes": 805001,
+   "votes": 805639,
    "genres": [
     "Crime",
     "Drama",
@@ -1795,8 +1759,8 @@
    "spoken": "",
    "synopsis": "Der große Abräumer von Cannes 2026! Nach Michael Haneke, Francis Ford Coppola und Ken Loach – nun auch die zweite Goldene Palme für Cristian Mungiu! Seit seinem im Jahr 2007 mit der Goldenen Palme ausgezeichneten Meisterwerk ,,4 Monate, 3 Wochen und 2 Tage“ ist Cristian Mungiu ein Dauergast in Cannes. Mit seinem neuesten Werk FJORD gelingt ihm nun ein fulminantes Comeback, mit welchem er gleich seine zweite goldene Palme gewinnen durfte. Erstmals auf Englisch gedreht, untersucht der renommierte rumänische Filmemacher in diesem mit Renate Reinsve (,,Sentimental Value“, ,,Der schlimmste Mensch der Welt“) und Sebastian Stan (,,A Different Man“, The Apprentice“) hochkarätig besetzten, spannenden Familiendrama die feinen Grenzen zwischen kultureller Identität, Privatleben, Elternschaft und moralischem Urteil. Die Familie Gheorghius – katholisch und rumänisch – lässt sich in einem norwegischen Dorf nieder, dem Geburtsort der Mutter. Sie schließen schnell Freundschaft mit den Halbergs, die im Nachbarhaus in der Nähe der Bucht wohnen. Trotz ihrer sehr unterschiedlichen Erziehungsstile werden die Kinder beider Familien bald enge Freunde. Bis die Gheorghius verdächtigt werden, ihren eigenen Kindern zu schaden.",
    "imdb": "tt35410859",
-   "rating": 7.5,
-   "votes": 13679,
+   "rating": 7.4,
+   "votes": 15491,
    "genres": [
     "Drama",
     "Thriller"
@@ -1816,7 +1780,7 @@
    "synopsis": "Phoebe Waller-Bridges (‚Killing Eve‘) preisgekrönte One Woman Show FLEABAG, die die gleichnamige Kultserie inspiriert hat, kommt nun auf die große Leinwand! Fleabag mag oversexed, ungefiltert und egozentrisch erscheinen, aber das ist nur die Spitze des Eisbergs. Während Familie und Freundschaften unter Druck stehen und ein Meerschweinchen-Café um sein Überleben kämpft, hat Fleabag plötzlich nichts mehr zu verlieren… Aufgenommen 2019 im Wyndham’s Theatre in London gibt das Stück, geschrieben und gespielt von Phoebe Waller-Bridge (Fleabag, Killing Eve) und inszeniert von Vicky Jones, einen brutal komischen Einblick in das Leben einer für trockenen Humor und heilloses Chaos begabten, jungen Londonerin.",
    "imdb": "tt10160742",
    "rating": 8.6,
-   "votes": 570,
+   "votes": 572,
    "genres": [
     "Drama",
     "Romance"
@@ -1836,7 +1800,7 @@
    "synopsis": "Mit dem gemeinsamen Kurzfilm „Notes From A Day In The Life Of An Architect“ schufen Regisseur Wim Wenders und der Architekt Peter Zumthor auf Einladung von David Chipperfield ihr erstes gemeinsames Projekt. Wie sich herausstellte, war dieser Film nur der Auftakt für etwas viel Größeres. Sie stellten fest, dass sie eine ähnliche Arbeitsweise haben: Sie entwickeln Dinge von innen heraus. Der Wunsch, gemeinsam ein filmisches Projekt anzugehen, wurde immer größer. So befasst sich Wim Wenders in diesem Dokumentarfilm mit Peter Zumthors Arbeit und hat mit dem Erweiterungsbau der Fondation Beyeler in Riehen bei Basel und den Neubau des Los Angeles Country Museum of Art zwei kommende Architekturvorhaben von Zumthor als Leitthema.",
    "imdb": "tt43704808",
    "rating": 7.3,
-   "votes": 143,
+   "votes": 164,
    "genres": [
     "Documentary"
    ],
@@ -1855,7 +1819,7 @@
    "synopsis": "Gerade ist die erfolgreiche Pianistin Lucy mit ihrer Familie aufs Land gezogen, als plötzlich die Polizei vor der Tür steht und sämtliche elektronischen Geräte ihres Mannes beschlagnahmt. Für Lucy beginnt die verstörende Suche nach der Antwort auf eine vermeintlich einfache Frage: Wer ist dieser Mensch eigentlich, mit dem sie ihr bisheriges Leben geteilt hat? Ohne effekthascherische Zuspitzung, dafür mit umso größerer Präzision richtet Marie Kreutzer in ihrem neuesten, in Cannes gefeierten Film den Blick auf die leisen Erschütterungen eines Alltags, der plötzlich unbewohnbar wird. Gemeinsam mit einer grandios nuancierten Léa Seydoux entsteht beklemmendes Kino über Vertrauen, Verdrängung und Machtverhältnisse und zeigt dabei, wie nah das Monströse oft an der Normalität liegt.",
    "imdb": "tt37020296",
    "rating": 6.5,
-   "votes": 2646,
+   "votes": 3010,
    "genres": [
     "Drama",
     "Thriller"
@@ -1875,7 +1839,7 @@
    "synopsis": "Der Teenager Billy Peltzer wohnt in der idyllischen Kleinstadt Kingston Fall, die in Weihachtsbeleuchtung und Schnee glänzt. Billy hat ein ungewöhnliches Geschenk von seinem Vater bekommen: ein kleines pelziges Wesen namens Gizmo. Drei einfachen Regeln muss Billy folgen: er muss Gizmo von Wasser und von hellem Licht fern halten und – am wichtigsten – darf ihn niemals nach Mitternacht füttern. Wolles Lieblingsfilm: Fluffy und chaotisch: Ein Gremlin als Haustier klang für mich interessanter als jeder Hamster. Ich habe nie einen gefunden, aber die Hoffnung noch nicht ganz aufgegeben.",
    "imdb": "tt0087363",
    "rating": 7.3,
-   "votes": 281264,
+   "votes": 282044,
    "genres": [
     "Comedy",
     "Fantasy",
@@ -1896,7 +1860,7 @@
    "synopsis": "Ein erfolgreicher, aber rücksichtsloser Polizist in Hongkong kämpft gegen eine Bande von Waffenhändlern, in die sich mit nicht weniger zimperlichen Methoden ein Undercover-Agent eingeschleust hat. Erst allmählich raufen sich die beiden zusammen und beginnen einen Krieg, der seinen Höhepunkt in einem Krankenhaus findet, in dem die Gangster ihr Waffenlager verstecken.",
    "imdb": "tt0104684",
    "rating": 7.7,
-   "votes": 61393,
+   "votes": 61445,
    "genres": [
     "Action",
     "Crime",
@@ -1917,7 +1881,7 @@
    "synopsis": "Ein eindrückliches Panorama des letzten Jahrhunderts deutscher Geschichte in einem Haus an einem märkischen See: Schauplatz für Geschichten und Lebenswege der wechselnden Besitzer und ihrer Schicksale, die miteinander verwoben und von monumentalen historischen Ereignissen geprägt sind. Die Bewohner erleben die Weimarer Republik, das Dritte Reich, den Krieg und dessen Ende, die DDR und die Wendezeit, während sie auf der Suche nach Heimat und einem Ort der Zugehörigkeit sind.",
    "imdb": "tt38805050",
    "rating": 6.6,
-   "votes": 441,
+   "votes": 468,
    "genres": [
     "Drama",
     "History"
@@ -1937,7 +1901,7 @@
    "synopsis": "Auf der Suche nach Inspiration für ihren neuen Roman beobachtet Sylvie ihre Nachbarn auf der anderen Straßenseite. Als sie den jungen Adam engagiert, um sie im Alltag zu unterstützen, ahnt sie nicht, dass ihr Leben – und ihr Schreiben – völlig aus den Fugen geraten wird, bis schließlich die von ihr erdachte Fiktion und die Realität immer mehr verschwimmen…",
    "imdb": "tt36646880",
    "rating": 6.0,
-   "votes": 1982,
+   "votes": 2053,
    "genres": [
     "Drama",
     "Mystery",
@@ -1958,7 +1922,7 @@
    "synopsis": "Jim Hardy (Bing Crosby) hat genug vom Showgeschäft. Statt auf den Bühnen des Landes aufzutreten, möchte er seine Tage lieber fernab des Großstadttrubels auf einer Farm verbringen. Der Plan geht ungefähr so gut auf wie die meisten Neujahrsvorsätze. Gemeinsam mit seiner neuen Partnerin Linda Mason (Marjorie Reynolds) eröffnet er als Kompromisslösung das Holiday Inn, einen Nachtclub, der ausschließlich an Feiertagen seine Türen öffnet. Von Weihnachten über Silvester bis zum Independence Day hangelt sich die Geschichte durch den amerikanischen Festkalender und liefert den perfekten Vorwand für Musiknummern, Tanzszenen und romantische Verwicklungen. Zusätzliche Unruhe (und Swing) bringt Jim Hardys ehemaliger Bühnenpartner Ted Hanover (Fred Astaire) ins Geschehen, der nicht nur geschäftliche Interessen verfolgt, sondern auch ein Auge auf Linda geworfen hat. Weihnachten mag das Fest der (Nächsten-)Liebe sein, Konkurrenz belebt aber bekanntlich das Geschäft.",
    "imdb": "tt0034862",
    "rating": 7.3,
-   "votes": 19959,
+   "votes": 20122,
    "genres": [
     "Comedy",
     "Drama",
@@ -1979,7 +1943,7 @@
    "synopsis": "Die junge Australierin Ruth (Kate Winslet) reist nach Indien, wo sie unter den Einfluss eines charismatischen religiösen Führers gerät und sich seiner Sekte anschließt. Ihre Familie holt sie nach Hause zurück und beauftragt einen amerikanischen Experten (Harvey Keitel), ihre Tochter von ihrer kultischen Abhängigkeit zu befreien und ihre indoktrinierte Gedankenwelt neu zu programmieren. Der selbstbewusste Psychologe und die eigensinnige Ruth schließen sich drei Tage lang in einer Hütte in der Wüste ein; an dieser Stelle legt der Film seinen spielerischen Ton ab und verwandelt sich in eine kühne Analyse der Geschlechterverhältnisse, wobei er gleichzeitig Konzepte wie Heimat, Familie und Religion feministisch dekonstruiert. Jane Campion und Kate Winslet erhielten für Holy Smoke 1999 bei den Filmfestspielen von Venedig den nach der italienischen Pionierin des frühen Kinos benannten Elvira-Notari-Preis. (J.M.)",
    "imdb": "tt0144715",
    "rating": 5.9,
-   "votes": 16578,
+   "votes": 16587,
    "genres": [
     "Comedy",
     "Drama"
@@ -1999,7 +1963,7 @@
    "synopsis": "Ein achtjähriger Lausbub muss sein Haus vor zwei Einbrechern schützen, nachdem seine Familie ihn während der Weihnachtsferien versehentlich allein zu Hause zurückgelassen hat.",
    "imdb": "tt0099785",
    "rating": 7.8,
-   "votes": 765817,
+   "votes": 769340,
    "genres": [
     "Comedy",
     "Family"
@@ -2019,7 +1983,7 @@
    "synopsis": "»Whatever it is«, so Groucho Marx in diesem satirischen Depressionsära-Rundumschlag, »I’m against it!« Simone de Beauvoir dazu: »Mit Hochgenuss sah ich zu, wie die Marx Brothers jetzt dem Film den ­ Garaus machten. Wütend zerfetzten sie nicht nur die gesellschaftliche Routine, das gesteuerte Denken, die Sprache, sogar den Sinn der Dinge und schufen sie dadurch neu. Zerstörung und Poesie: Was für ein schönes Programm.« Oder wie es Groucho hier, als professioneller Wortverdreher und die Konzeptlosigkeit zum Konzept erhebender College-Leiter Prof. Quincy Adams Wagstaff auf den Punkt bringt: »Could you all stand up, so I can see my son rise?« (C. H.) Foto: Österreichisches Filmmuseum",
    "imdb": "tt0023027",
    "rating": 7.5,
-   "votes": 14373,
+   "votes": 14378,
    "genres": [
     "Comedy",
     "Family",
@@ -2040,7 +2004,7 @@
    "synopsis": "Irene tritt ihre neue Arbeitsstelle als Rezeptionistin in einem abgelegenen, aber umso renommierteren Berghotel an. Als sie erfährt, dass ihre Vorgängerin angeblich unter mysteriösen Umständen verschwunden ist, findet sie sich zunehmend weniger zurecht: Immer fremder kommen ihr die Kolleg:innen und die – vor allem nachts – endlos-einsamen Flure vor, in denen sie sich schließlich mehr und mehr verliert … »Das Spiel mit Genre-Elementen hat mich schon immer gereizt. HOTEL war eine Art Fingerübung in Hitchcock. Mich interessiert Filmsprache. Und das Genrekino hat eine sehr ausgeprägte Filmsprache entwickelt. Ich finde es spannend, mit diesen Konventionen zu spielen, weil man damit auch eine gewisse Erwartungshaltung des Publikums hinterfragt oder verunsichert.« (Jessica Hausner) (Florian Widegger) Mi 16.4.: In Anwesenheit von Jessica Hausner.",
    "imdb": "tt0415855",
    "rating": 5.6,
-   "votes": 2362,
+   "votes": 2363,
    "genres": [
     "Drama",
     "Horror",
@@ -2061,7 +2025,7 @@
    "synopsis": "Tackert euch die Augenlider an die Stirn, denn blinzeln verboten angesichts des visuellen Irrsinns, der 108 aberwitzige Minuten auf euch einprasselt. Als hätten sich Buster Keaton, Monty Python-Trickfilmgenie Terry Gilliam, die Chaostruppe der Looney Tunes und Wes Anderson, der Großmeister des verschrobenen Witzes, zusammengetan, um sich in einen wahren Rausch an brillant-absurden Gags hineinzusteigern. Der mit Preisen überschüttete Realfilm-Cartoon verblüfft, verzückt, irritiert, lässt in schallendes Gelächter ausbrechen und begeistert restlos. Sherlock Holmes und Dr. Watson mischen auch noch mit. Hätte er mal besser auf seine Apfelbrandanlage aufgepasst! Dann müsste er sich jetzt nicht völlig (lebens-)mittellos durch den Tiefschnee kämpfen. Aber Jean Kayak weiß sich zu helfen: Er wird Pelzjäger! Und legt sich mithilfe ausgetüftelter Fallen mit sarkastischen Waschbären, schwulen Hasen und Hunderten von Bibern an. Wären ihm die mannsgroßen Tiere nur nicht baumstammhoch überlegen… Stummfilm (mit englischen Tableaus).",
    "imdb": "tt12818328",
    "rating": 7.5,
-   "votes": 18570,
+   "votes": 18675,
    "genres": [
     "Action",
     "Adventure",
@@ -2085,7 +2049,8 @@
    "votes": 0,
    "genres": [
     "Biography",
-    "Documentary"
+    "Documentary",
+    "Music"
    ],
    "score": 0
   },
@@ -2102,7 +2067,7 @@
    "synopsis": "In der endlosen Weite der mongolischen Steppe beginnt ein Wettlauf gegen die erbarmungslose Kälte. Wenn der Winter hereinbricht und die Temperaturen auf bis zu minus 50 Grad fallen, ziehen die zwei jungen Pferdehirten Batbold und Tsagana mit rund 2.000 Tieren durch eine eisige Landschaft auf der Suche nach lebensrettenden Weidegründen. Wölfe, Schneestürme und klirrende Kälte machen die monatelange Reise zu einem Kampf ums Überleben. Doch für die beiden jungen Männer geht es um mehr als das Wohl ihrer Tiere. Zwischen uralten Traditionen beim Erwachsenwerden und den Verlockungen des modernen Lebens stehen sie vor der Frage, welche Zukunft das nomadische Erbe ihrer Vorfahren noch hat. Der Ruf der Stadt wird lauter, während der Klimawandel die vertraute Welt der Hirten zunehmend verändert. Mit atemberaubenden Bildern und unmittelbarer Intensität begleitet Regisseur Kasimir Burgess in IRON WINTER eine außergewöhnliche Reise durch eine der rauesten Landschaften der Erde. Ein bildgewaltiges Kinoerlebnis über Freundschaft, Mut und die fragile Verbindung zwischen Menschen, Tier und Natur und über eine Lebensweise, die im Begriff ist, für immer zu verschwinden.",
    "imdb": "tt33083414",
    "rating": 8.0,
-   "votes": 54,
+   "votes": 56,
    "genres": [
     "Documentary"
    ],
@@ -2121,7 +2086,7 @@
    "synopsis": "Das eigenwillige und erfinderische Porträt einer Frau das zugleich die Zeit filmen will. Anlässlich Birkins 40. Geburtstag bricht das verspielte Mosaik aus fantasievollen Vignetten mit den Konventionen einer vermeintlichen Dokumentation und wird zum Akt des Vertrauens zwischen Malerin und Modell: ein Zwischenraum, aus dem das Bild einer Frau in den Fugen und Verzerrungen ihrer gesellschaftlichen Rollen geschöpft wird. Die leidenschaftlichen Beziehungen der Künstlerinnen zu ihrem Schaffen verschwimmen zu einem pastelligen Spiegelspiel, gleich einem flirrenden Ort, an dem die Fantasie brütet: So entspringt der einjährigen Drehzeit auch jene Kurzgeschichte aus Birkins Feder, die mit KUNG-FU MASTER! ihre kompromisslose Umsetzung findet und ihr Souveränität über die eigene Erzählung schenkt. (Lien May Lucas)",
    "imdb": "tt0093295",
    "rating": 7.2,
-   "votes": 1928,
+   "votes": 1930,
    "genres": [
     "Biography",
     "Documentary",
@@ -2142,7 +2107,7 @@
    "synopsis": "Die Überreste einer völlig zerfetzten Leiche werden am Strand des kleinen Badeortes Amity angespült. Der neue Polizeichef Brody vermutet schon bald eine Haiattacke, doch Bürgermeister Vaughn will davon nichts wissen und weigert sich die Strände zu sperren - der Profit durch die anstehende Badesaison und den Tourismus hat Vorrang. Viel zu spät reagiert Vaughn und heuert den Haifänger Quint an, der sich zusammen mit Brody und dem Meeresbiologen Matt Hooper auf den Weg macht, die Bestie zu töten...",
    "imdb": "tt0073195",
    "rating": 8.1,
-   "votes": 756097,
+   "votes": 756696,
    "genres": [
     "Adventure",
     "Drama",
@@ -2164,7 +2129,7 @@
    "synopsis": "Bereits 1969 haucht Jane Birkin an der Seite ihres Partners »Je t’aime« ins Mikro. Mit dem Räucherstäbchensex des Evergreens hat der gleichnamige Film allerdings wenig gemeinsam. Das lustvolle Gestöhne weicht schmerzvollen Schreien: Der muskulöse Müllwagenfahrer Krassky steht eigentlich auf Männer, beginnt jedoch eine Affäre mit der burschikosen Raststättenkellnerin Johnny, was seinem Geliebten Padovan ganz und gar missfällt. Krassky kann nur mit Johnny schlafen, wenn sie so tut, als wäre sie ein Mann … »Unmoralisch und skandalös« für die einen, »radikal und modern« für die anderen (darunter auch François Truffaut). Jedenfalls ein Werk, das einen zum Nachdenken anregt über die Beziehung zwischen Gainsbourg und Birkin, und ein Film, wie er nur in Frankreich in den 1970er-Jahren entstehen konnte. (Florian Widegger)",
    "imdb": "tt0073196",
    "rating": 5.9,
-   "votes": 2630,
+   "votes": 2635,
    "genres": [
     "Drama",
     "Western"
@@ -2184,7 +2149,7 @@
    "synopsis": "„Du wirst heterosexuell werden!“ Das Leben des queeren Fitness-Influencers Jim gerät aus den Fugen, als in Paris die Heterose grassiert – ein mysteriöses Virus, das schwule Männer hetero macht. Während die Millionen Follower des schwulen Traumprinzen über Nacht verschwinden, bleibt er isoliert zurück – bis Lucien, ein junger Fan, der sich noch nicht geoutet hat, zu seinem einzigen Verbündeten wird. Gemeinsam begeben sich die beiden auf die Suche nach einem Heilmittel, um nicht nur Jim zu retten, sondern die gesamte Community vor dem Aussterben zu bewahren...Was folgt ist ein lebhafter, surrealer und sehr lustiger Roadtrip durch Identität, Ruhm und Queer Kultur. Dieser liebenswerte, originelle und urkomische Crowd-Pleaser war mit Abstand der lustigste Film in Cannes 2026. Festival-Direktor Thierry Fremaux sprach in Variety von „einer der schönsten Vorführungen in der Geschichte des Festivals“ JIM QUEEN ist ein wildes, einzigartiges Kinoereignis, kühn, farbenfroh und voller Energie und Schärfe. Mit ihrer Animationskomödie für Erwachsene tauchen die Regisseure Marco Nguyen und Nicolas Athané tief in die queere Gegenwartskultur ein und ließen sich dabei von persönlichen Erfahrungen innerhalb der Pariser LGBTQIA+-Szene inspirieren. Die bissige Satire hinterfragt neben Heteronormativität auch die Codes und internen Ausgrenzungsmechanismen der schwulen Community.",
    "imdb": "tt36955518",
    "rating": 7.5,
-   "votes": 2066,
+   "votes": 2249,
    "genres": [
     "Adventure",
     "Animation",
@@ -2205,7 +2170,7 @@
    "synopsis": "Ein reicher Unternehmer errichtet auf einer abgelegenen Pazifikinsel einen Erlebnispark der besonderen Art. Dank modernster Technologie ist es ihm gelungen, Dinosaurier und weiteres Urzeitgetier zum Leben zu erwecken. Bevor die Öffentlichkeit von der Sensation erfährt, soll ein Forscherteam die Anlage auf Herz und Nieren prüfen – doch ein Stromausfall ändert den Plan … Überzeugend verbindet Spielberg zum ersten Mal in seiner Arbeit computergenerierte Spezialeffekte mit echten Schauspielern und handgemachten Animatronics (von SFX-Legende Stan Winston). Dennoch scheint die Conclusio dieses Blockbusters, der 1993 in den Kinos und in den Kaufhäusern alle Rekorde bricht, in eine andere Richtung zu gehen: Egal, wie fortgeschritten die Technik auch sein mag – die Natur lässt sich nicht so einfach zähmen. (Florian Widegger)",
    "imdb": "tt0107290",
    "rating": 8.2,
-   "votes": 1209184,
+   "votes": 1210069,
    "genres": [
     "Adventure",
     "Sci-Fi"
@@ -2265,7 +2230,7 @@
    "synopsis": "Was als beschaulicher Urlaub für Wen und ihre beiden Väter beginnt, nimmt ein jähes Ende, als vier Fremde bei ihrer Holzhütte im Wald auftauchen und ihnen eröffnen, dass die Apokalypse bevorsteht … Auf engstem Raum entfaltet Shyamalan ein beklemmendes, bravourös gespieltes und nachdenklich stimmendes Kammerspiel rund um die Frage, wie weit man bereit ist zu gehen, um die Menschheit zu retten. (Florian Widegger)",
    "imdb": "tt8272064",
    "rating": 6.1,
-   "votes": 145249,
+   "votes": 145365,
    "genres": [
     "Horror",
     "Mystery",
@@ -2286,7 +2251,7 @@
    "synopsis": "Die 40-jährige Mary-Jane verliert sich in den Eigenarten des jungen Julien, eines Schulkameraden ihrer Tochter. Seine Welt kreist um den Arcade-Automaten und das darin flackernde Kung-Fu Master, frühreifes Rauchen und jugendliche Unnahbarkeit. Dazu die radikale familiäre Besetzung mit Vardas Sohn und Birkins Töchtern, die das Zusehen in seiner moralischen Ausdauer probt. Agnès Varda: »Birkin war Everybody’s Darling. Aber in ihrer eigenen Geschichte wollte sie einmal eine schlechte Person sein, die etwas Falsches, etwas Verwerfliches tut und dafür bestraft und von den Leuten verachtet wird. Man sollte den ersten Stein auf sie werfen.« (Lien May Lucas)",
    "imdb": "tt0093371",
    "rating": 6.9,
-   "votes": 2610,
+   "votes": 2613,
    "genres": [
     "Drama",
     "Romance"
@@ -2306,13 +2271,13 @@
    "synopsis": "Der Film spielt auf drei Zeitebenen – im republikanischen Spanien des Jahres 1932, während des Bürgerkriegs 1937 und im Spanien der Gegenwart im Jahr 2017 – und zeichnet das Geflecht miteinander verflochtener Lebenswege nach, in dessen Mittelpunkt drei junge homosexuelle Männer stehen, deren emotionale und politische Verbindungen sich nach und nach offenbaren.",
    "imdb": "tt35511966",
    "rating": 8.1,
-   "votes": 21656,
+   "votes": 24312,
    "genres": [
     "Drama",
     "History",
     "Romance"
    ],
-   "score": 20
+   "score": 22
   },
   {
    "slug": "la-gradiva",
@@ -2327,7 +2292,7 @@
    "synopsis": "Eine Gruppe französischer Gymnasiast*innen reist im Rahmen einer Klassenfahrt nach Neapel, um die Ruinen von Pompeji und die vom Vesuv versteinerten Körper zu besichtigen. Dort beginnt ein innerer Abstieg: Einer nach dem anderen wird von Begierde und Wut erfasst, bis sie sich diesen Gefühlen vollständig hingeben.",
    "imdb": "tt36107185",
    "rating": 7.5,
-   "votes": 1867,
+   "votes": 2025,
    "genres": [
     "Drama"
    ],
@@ -2346,7 +2311,7 @@
    "synopsis": "Auf einer abgelegenen, vom Wind gepeitschten Insel vor der chilenischen Küste verdient Silvia ihren Lebensunterhalt mit dem Sammeln von Seetang und führt ein ruhiges Leben an der Seite ihres Partners. Als sie den streunenden Welpen Yuri bei sich aufnimmt, sind ihre Tage erfüllt von Freude, Liebe und einer Zärtlichkeit. Doch Yuris plötzliches Verschwinden lässt ein quälendes Kindheitstrauma wieder aufleben und zwingt Silvia, sich einer Vergangenheit zu stellen, die sie nie wirklich hinter sich gelassen hat.",
    "imdb": "tt38468551",
    "rating": 5.9,
-   "votes": 109,
+   "votes": 111,
    "genres": [
     "Drama"
    ],
@@ -2365,7 +2330,7 @@
    "synopsis": "Als Alma eines Nachts wieder auf ihre einstige Geliebte trifft, flammt die Leidenschaft von damals erneut auf. Und doch: So einfach ist es nicht, denn auch ihren Ehemann will Alma nicht verlassen. Ein rastloses Ringen um Nähe und Besitz beginnt, das alle Beteiligten durch Hotelzimmer, über Autobahnen und schließlich hinaus aufs offene Meer treibt. Birkin verleiht dieser widersprüchlichen Figur eine spröde, unberechenbare Präsenz, ihr furchtloses Spiel hält die Spannung zwischen Begehren und Rebellion offen. Doillon erzählt diese dunkle Dreiecksgeschichte als eruptives Kammerspiel, in dem Zärtlichkeit jederzeit in Aggression umschlagen und ein Liebesbekenntnis auch ein Besitzanspruch sein kann: der provokante Schwebezustand als Schauplatz eines unnachgiebigen Gefühlskampfs. (Florian Widegger)",
    "imdb": "tt0087918",
    "rating": 5.0,
-   "votes": 496,
+   "votes": 498,
    "genres": [
     "Drama",
     "Romance"
@@ -2385,7 +2350,7 @@
    "synopsis": "Die Teenagerin Sarah muss widerwillig auf ihren kleinen Bruder aufpassen und wünscht ihn in einem Moment der Verärgerung fort. Als dieser Wunsch tatsächlich vom magischen Koboldkönig erfüllt wird, bleiben ihr nur 13 Stunden, um ein geheimnisvolles und gefährliches Labyrinth zu durchqueren, das zum Schloss der Kobolde führt. Um ihren Bruder zu retten, begibt sie sich auf eine fantastische Reise durch eine Welt, in der nichts so ist, wie es scheint.",
    "imdb": "tt0091369",
    "rating": 7.3,
-   "votes": 168666,
+   "votes": 168801,
    "genres": [
     "Adventure",
     "Family",
@@ -2406,7 +2371,7 @@
    "synopsis": "Was macht ein Regie-Superstar, dem nach einer Reihe von Erfolgen erstmals harscher Wind entgegenbläst? Shyamalan scheint sich nach THE VILLAGE nicht besonders darum zu scheren – hätte er sonst LADY IN THE WATER gedreht? Ein modernes Märchen über einen Hausmeister, der eines Nachts eine junge Frau aus dem Swimmingpool rettet, die sich als Fabelwesen mit dem Namen »Story« entpuppt und einen genialen Schriftsteller (gespielt vom Autor selbst) von seiner Schreibblockade befreien soll … Was ursprünglich eine Gutenachtgeschichte für seine Töchter war, erweist sich als kommerzielles Debakel und befremdet Zuschauer und Kritiker – zumindest in den USA. Die Cahiers du cinéma hingegen nehmen den Titel auf ihre Liste der zehn Besten des Jahres 2006 – wir finden: völlig zu Recht! (Florian Widegger)",
    "imdb": "tt0452637",
    "rating": 5.5,
-   "votes": 109084,
+   "votes": 109131,
    "genres": [
     "Drama",
     "Fantasy",
@@ -2427,25 +2392,12 @@
    "synopsis": "Liebe, Status, Obsession und eine Gesellschaft, in der Herkunft oft mehr zählt als Talent. LALKA bringt einen der großen Klassiker der polnischen Literatur auf die Leinwand und erzählt eine Geschichte, die auch heute noch erstaunlich aktuell wirkt. Im Mittelpunkt steht Stanisław Wokulski, ein wohlhabender Kaufmann, der sich unsterblich in Izabela Łęcka verliebt. Sie ist schön, privilegiert und von den gesellschaftlichen Erwartungen ihrer Klasse geprägt. Er hat sich seinen Reichtum hart erarbeitet, bleibt für die aristokratische Welt allerdings ein Außenseiter. Um Izabelas Herz zu gewinnen, riskiert Wokulski immer mehr, bis Liebe und Ehrgeiz ihn in einen Strudel aus Illusionen und folgenschweren Entscheidungen ziehen. Basierend auf dem Meisterwerk von Bolesław Prus von 1890 entwirft der Film ein faszinierendes Panorama der polnischen Gesellschaft des 19. Jahrhunderts. Zwischen glänzenden Salons, sozialen Gegensätzen und persönlichen Sehnsüchten geht es um Klassenunterschiede, Aufstieg, Selbsttäuschung und die Frage, welchen Preis wir für Anerkennung und Liebe zu zahlen bereit sind.",
    "imdb": "tt37082105",
    "rating": 7.7,
-   "votes": 1849,
+   "votes": 1883,
    "genres": [
     "Drama",
     "Romance"
    ],
    "score": 2
-  },
-  {
-   "slug": "learning-by-doing",
-   "title": "Learning By Doing",
-   "url": "https://nonstopkino.at/movies/learning-by-doing/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/62edfb23-b674-49b2-8ea8-dc2a3fe720b7.png?fit=max&w=120",
-   "director": "Caspar Pfaundler",
-   "cast": "Mitgliedern des Taipei Li-Yuan Peking Opera Theatre, Nury Guarnaschelli, Rudolf Korp, Mitgliedern der Hakka Rom Shing Opera Troupe, Walter Gartler",
-   "year": 2026,
-   "runtime": 83,
-   "spoken": "Deutsch, Englisch",
-   "synopsis": "Nachdem er bereits die Arbeit des Wiener Staatsballetts und des Cloud Gate Dance Theatre of Taiwan mit der Kamera begleitet hat, richtet Caspar Pfaundler in seinem neuen Film den Blick auf klassische Musik, Peking-Oper und bildende Kunst. Gemäß seinem Titel betrachtet LEARNING BY DOING auch das Üben und Proben als schöpferische Tätigkeiten und übersieht dabei nicht, wie viel davon zunächst einmal aus mühsamer Arbeit besteht. Ohne Kommentar und Interviews, dafür mit einem genauen Blick, eröffnet der Film Zugänge zu künstlerischen Prozessen, die die Wahrnehmung schärfen und die Lust am kreativen Tun wecken.",
-   "score": null
   },
   {
    "slug": "leica-ein-jahrhundert-in-bildern",
@@ -2479,7 +2431,7 @@
    "synopsis": "Die introvertierte Prinzessin Saira, Tochter der lesbischen Königinnen des Planeten Clitopolis, ist am Boden zerstört: Ihre Freundin, die Kopfgeldjägerin Kiki, hat mit ihr Schluss gemacht! Saira sei einfach zu langweilig, sagt sie. Dabei hat sie ihr ein so schönes Beziehungsalbum gebastelt! Doch als Kiki von den Straight White Maliens, den Incels der Zukunft, entführt wird, muss Saira den Safe Space des queeren Weltraums verlassen und binnen 24 Stunden das Lösegeld überbringen: die königliche Labrys – eine goldene Doppelaxt von schier unglaublicher lesbischer Macht. Das einzige Problem… Saira hat sie nicht! Umwerfend witzig, knallbunt und euphorisch, kompromisslos queer: Der erste Spielfilm des australischen Regie-Duos Leela Varghese und Emma Hough Hobbs ist ein mitreißender intergalaktischer Selbstfindungstrip mit Lust auf Krawall und ganz großem Herzen, irgendwo zwischen wilder Sci-fi-Musical-Komödie und heilsamer Coming-of-Age-Abenteuerreise. Dafür gab es auf der Berlinale 2025 den Teddy-Award und den 2. Platz beim Panorama-Publikumspreis. Ein riesiger Spaß für die ganze Familie, finden wir. Freigegeben ab 16, finden die Sittenwächter:innen der FSK – aus Gründen, so geheimnisvoll wie der unendliche Weltraum.",
    "imdb": "tt29781139",
    "rating": 4.0,
-   "votes": 11781,
+   "votes": 11823,
    "genres": [
     "Animation",
     "Comedy",
@@ -2500,7 +2452,7 @@
    "synopsis": "Amir (Bardo Böhlefeld), ein 28-jähriger schwuler Flüchtling aus dem Iran, trifft auf Agnes (Katharina Thalbach), eine lebhafte 101-jährige Berlinerin. Sie beschließen, zusammenzuziehen. Was als ungewöhnliche Wohngemeinschaft beginnt, entwickelt sich zu einer tiefen Freundschaft, die die kulturellen und altersbedingten Grenzen sprengt. Dabei lernen sie nicht nur voneinander, sondern finden auch neue Freude und Lebensmut. Eine wahre Geschichte über unerwartete Freundschaft und die Wunder, die das Leben bereithält.",
    "imdb": "tt43598591",
    "rating": 7.7,
-   "votes": 267,
+   "votes": 315,
    "genres": [
     "Comedy",
     "Drama"
@@ -2520,7 +2472,7 @@
    "synopsis": "Wenige US-Präsidenten haben im Kino so tiefe Spuren hinterlassen wie der 16. Ein Mann aus einfachen Verhältnissen, Anführer eines verlustreichen Krieges zwischen Nord- und Südstaaten und überzeugter Gegner der Sklaverei – als Republikaner, wohlgemerkt! LINCOLN ist aber kein Film der großen Gesten und Schlachten und sein Protagonist auch kein unfehlbarer Held oder abgebrühter Stratege. Sein Zentrum bildet das zähe Ringen um politische Verhandlungslösungen, oft in von Geschichte durchdrungenen, geschlossenen Räumen. Zufall, dass der Film rund um die Wiederwahl Obamas in die Kinos kommt? Phänomenal gespielt und in Szene gesetzt, erinnert er daran, dass gesellschaftlicher Fortschritt stets das Ergebnis mühsamer Kompromisse ist, für die es sich zu kämpfen lohnt. (Florian Widegger)",
    "imdb": "tt0443272",
    "rating": 7.3,
-   "votes": 288545,
+   "votes": 288679,
    "genres": [
     "Biography",
     "Drama",
@@ -2561,7 +2513,7 @@
    "synopsis": "LOVE ACTUALLY hat Frank Capras Klassiker „It’s A Wonderful Life“ als Weihnachtsfilm schlechthin inzwischen abgelöst. Die Mischung aus Liebesfilm, Satire und Märchen funktioniert bestens, nicht zuletzt wegen der schwungvollen Inszenierung und der Besetzung – von Hugh Grant über Emma Thompson, Keira Knightley, Alan Rickman, Bill Nighy, Laura Linney und Colin Firth hatten alle sichtlich Spaß bei den Dreharbeiten. Wir finden, man kann sich diesen Weihnachtsfilm aller Weihnachtsfilme ruhig einmal im Kino ansehen!",
    "imdb": "tt0314331",
    "rating": 7.5,
-   "votes": 589531,
+   "votes": 591512,
    "genres": [
     "Comedy",
     "Drama",
@@ -2582,7 +2534,7 @@
    "synopsis": "Auf dem Höhepunkt ihrer Musikkarriere bricht Maja zusammen und muss ihre Ambitionen aufgeben. Deprimiert und mittellos zieht sie wieder zu ihrer Mutter und arbeitet in Teilzeit an einer örtlichen Oberschule. Fernab vom Rampenlicht und umgeben von der Freundlichkeit des Alltags findet sie langsam wieder zurück ins Leben.",
    "imdb": "tt35603011",
    "rating": 6.8,
-   "votes": 327,
+   "votes": 333,
    "genres": [
     "Drama"
    ],
@@ -2601,7 +2553,7 @@
    "synopsis": "Vier tierische Freunde erleben den totalen Kulturschock, als sie aus der Gefangenschaft im New Yorker Zoo ausbrechen und auf der Insel Madagaskar an Land gehen. Valentins Lieblingsfilm: Madagascar, Was brauch ich mehr sagen? Absoluter Klassiker, geht immer, egal ob groß oder klein, jung oder alt. Eine perfekte Mischung aller Emotionen in einem Gesamtpaket + Dance Musik, ‘cause: we like to move it! Außerdem schafft es kaum eine Filmreihe in 3 Teilen absolut abzuliefern, und weiterhin Ikonisch zu bleiben, von Moto-Moto bis zu Edith Piaf, es wurde an alles gedacht. Wenn ich an Filme aus meiner Kindheit denke, dann denke ich an Madagascar, und wer das nicht tut, hat etwas verpasst!",
    "imdb": "tt0351283",
    "rating": 7.0,
-   "votes": 491352,
+   "votes": 491689,
    "genres": [
     "Adventure",
     "Animation",
@@ -2622,7 +2574,7 @@
    "synopsis": "Die Schattenberge, 1983. Red und Mandy führen ein liebevolles und friedliches Leben. Doch als ihr nach Kiefern duftender Zufluchtsort brutal zerstört wird, wird Red auf eine phantasmagorische Reise voller blutiger Rache und Feuer katapultiert.",
    "imdb": "tt6998518",
    "rating": 6.5,
-   "votes": 100517,
+   "votes": 100575,
    "genres": [
     "Action",
     "Fantasy",
@@ -2643,7 +2595,7 @@
    "synopsis": "1768. Die österreichische Erzherzogin Marie Antoinette gelangt an den Hof von Versailles, um den französischen Dauphin zu heiraten. Zunächst noch amüsiert, passt sie sich der unbehaglichen Etikette an. Den Vollzug der Ehe schiebt Ludwig hinaus; frustriert gibt Marie Antoinette sich royalem Nichtstun hin. Erst als sich doch noch ein Thronfolger einstellt, wird »die Österreicherin« von den Hofschranzen akzeptiert. An politischen Vorgängen desinteressiert, beginnt sie eine Affäre mit einem schwedischen Adligen. Dass die öffentliche Meinung sich im Vorfeld der Französischen Revolution gegen sie richtet, ignoriert Marie Antoinette … »Ich finde sie entzückend. Sie sieht aus wie ein Törtchen.« Helle Farben in Pastelltönen bestimmen die Staatsroben der »Fashion Queen« Marie Antoinette, während das »Traumkleid« der selbstbewussten Hofmätresse du Barry in einem kräftigen Blau gehalten ist. Die authentischen Kleiderschnitte werden konterkariert durch anachronistische Accessoires. Sofia Coppola und Milena Canonero ging es nicht darum, die Epoche historisch exakt abzubilden. Vielmehr dürfen sich Stil-Ikonen und »Shopping Queens« der Gegenwart in Marie Antoinette widergespiegelt sehen.",
    "imdb": "tt0422720",
    "rating": 6.5,
-   "votes": 135159,
+   "votes": 135268,
    "genres": [
     "Biography",
     "Drama",
@@ -2664,7 +2616,7 @@
    "synopsis": "In diesem wunderschönen Musical, eine Mischung aus Real- und Animationsfilm, reisen die Kinder Jane und Michael mit ihrem neuen Kindermädchen Mary Poppins in Phantasiewelten, lernen dass Arbeiten und Aufräumen manchmal sogar Spaß machen kann und erleben viele magische Momente. Die Ausflüge führen sie über die Dächer der Stadt, durch die Straßen von London und in die bunte Welt hinter den gemalten Straßenbildern. Einfach nur Supercalifragilisticexplialigetisch! regulär: nonstop gültig SCHINKEN am 15.12.24 im Gartenbaukino: 3 Euro Aufpreis mit nonstop",
    "imdb": "tt0058331",
    "rating": 7.8,
-   "votes": 201845,
+   "votes": 201992,
    "genres": [
     "Comedy",
     "Family",
@@ -2717,7 +2669,7 @@
    "synopsis": "20 Jahre nach dem ersten Zusammentreffen geht die beliebte Komödienreihe in die vierte Runde. Das Familienleben könnte eigentlich so harmonisch und entspannt sein. Greg Focker hat die Differenzen mit seinem Schwiegervater mittlerweile größtenteils überwunden, ist verheiratet und hat mittlerweile erwachsene Kinder. Als sein Sohn jedoch seine Freundin Olivia mit nach Hause bringt und zu allem väterlichen Misstrauen auch noch ankündigt, sie heiraten zu wollen, ertappt sich Greg in der Helikopter-Vater-Manier, gegen die er selbst Jahre zuvor ankämpfen musste. Comedy-Ikone und Emmy-Preisträger Ben Stiller lässt dabei kein noch so peinliches Missverständnis aus und spielt erneut an der Seite des zweifachen Oscar-Preisträgers Robert De Niro. Ergänzt wird der Cast zusätzlich durch die Oscar-nominierte Grammy-Gewinnerin Ariana Grande. Ein humorvoller Balanceakt zwischen familiärer Erwartung und ungeschickten Annäherungsversuchen.",
    "imdb": "tt34966140",
    "rating": 6.3,
-   "votes": 9337,
+   "votes": 11150,
    "genres": [
     "Comedy",
     "Drama"
@@ -2737,34 +2689,12 @@
    "synopsis": "Ein Bergdorf in Kärnten/ Koroška 1942: Mila und ihr Bruder Hanzi schließen sich im Zweiten Weltkrieg dem bewaffneten Widerstand der Kärntner slowenischen Partisan:innen an. Doroteja Nadrah und Oskar Haag verkörpern die beiden Geschwister mit eindringlicher Körperlichkeit in einem hochkarätigen, mehrsprachigen Ensemble u.a. mit Edita Malovčić und Marko Mandić. Unter dem Decknamen Marija steigt Mila zur Befehlshaberin ihrer Einheit auf und trifft im Kampf für die Freiheit Entscheidungen über Leben und Tod…",
    "imdb": "tt29355605",
    "rating": 8.1,
-   "votes": 61,
+   "votes": 62,
    "genres": [
     "Drama",
     "War"
    ],
    "score": 6
-  },
-  {
-   "slug": "minority-report",
-   "title": "Minority Report",
-   "url": "https://nonstopkino.at/movies/minority-report/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/123f6c95-0803-4369-bbd2-152cf4ca9dbd.jpeg?fit=max&w=120",
-   "director": "Steven Spielberg",
-   "cast": "Tom Cruise, Colin Farrell, Samantha Morton, Max von Sydow",
-   "year": 2002,
-   "runtime": 145,
-   "spoken": "Englisch",
-   "synopsis": "Washington D.C., 2054. Verbrechen gehören der Vergangenheit an. Genauer gesagt der Zukunft. Drei sogenannte „Precogs“ sehen Morde voraus, bevor sie geschehen, und ermöglichen es einer Spezialeinheit, Täter festzunehmen, noch ehe sie zur Tat schreiten. Als Polizist John Anderton (Tom Cruise) selbst als künftiger Mörder identifiziert wird, gerät die scheinbar perfekte Ordnung ins Wanken. Was folgt, ist ein atemloser Verfolgungsthriller, der seinen Protagonisten von einer technologisch überwachten Welt verschlucken lässt. Doch wie so oft bei Spielberg geht es letztlich um weit mehr als Suspense. Die Jagd wird zur Reflexion über den freien Willen und die Frage, ob die Zukunft unverrückbares Schicksal oder bewusste Entscheidung ist.",
-   "imdb": "tt0181689",
-   "rating": 7.6,
-   "votes": 631596,
-   "genres": [
-    "Action",
-    "Crime",
-    "Mystery"
-   ],
-   "favorite": true,
-   "score": 102
   },
   {
    "slug": "minotaurus",
@@ -2825,7 +2755,7 @@
    "synopsis": "Die Gebrüder Marx als blinde Passagiere auf einem Schiff – und als eminenter Störfaktor im Tagesablauf des Kapitäns sowie diverser rivalisierender Banden: Monkey Business ist eine der ersten direkt fürs Kino konzipierten Marx-Brothers-Komödien, die ultimative Vorstudie zur endgültigen surrealistischen Explosion Duck Soup. Zu den gigantischen Sequenzen dieses Wahnwitz-Meisterwerks gehört der eindrucksvoll unsinnige Versuch aller Brüder, sich als Maurice Chevalier auszugeben, um von Bord zu kommen. Raymond Durgnat: »Die Marx Brothers haben etwas Unbezähmbares, Instinkthaftes, Freies und Triumphierendes, das ihre Filme über die Satire hinaus zu einem Manifest der Lebensfreude macht.« (C. H.) Foto: Österreichisches Filmmuseum",
    "imdb": "tt0022158",
    "rating": 7.4,
-   "votes": 13958,
+   "votes": 13964,
    "genres": [
     "Comedy",
     "Family",
@@ -2846,7 +2776,7 @@
    "synopsis": "Nach dem Erfolg von PETTERSSON UND FINDUS und NEUES VON PETTERSSON UND FINDUS jetzt die dritte Verfilmung des Kinderbuchklassikers von Sven Nordqvist. Diesmal verspricht Pettersson seinem Kater Findus, dass der Weihnachtsmann am Heiligabend Findus seine Geschenke bringen wird. Um sein Versprechen zu halten, glaubt Pettersson doch selbst nicht an den Weihnachtsmann, baut er für Findus eine Weihnachtsmannmaschine. Doch als er an Heiligabend am Auslöser seiner Konstruktion zieht, geschieht etwas Unerwartetes und Magisches. Empfohlen ab 4 Jahren.",
    "imdb": "tt0493440",
    "rating": 6.4,
-   "votes": 485,
+   "votes": 495,
    "genres": [
     "Animation",
     "Comedy",
@@ -2867,7 +2797,7 @@
    "synopsis": "Die Geschichte der Sängerin Amy Jolly, die vor ihrem alten Leben bis nach Marokko flieht, bestückt Dietrichs Handgepäck, als sie Berlin für den Vertrag bei Paramount verlässt. Sternberg verwandelt dieses Transferstück in täuschend echten Kulissen zu Landschaften der Seele. Zwischen der Zuneigung eines reichen Manns von Welt und dem Legionär Tom hin- und hergerissen, findet sich Amy im Antlitz schimmernder Lichtspiele ihrer eigenen Sehnsucht sowie der Demütigung durch die Liebe ausgesetzt. Vieles darin trägt den Mythos der Dietrich weiter: ihr androgyner Reiz im Hosenanzug, der freche Kuss für eine Frau, die schmalen Gratwanderungen entlang der Grenzen des Pre-Code-Hollywood. Es entsteht eine berauschend-sinnliche Filmwelt, in der Liebe eine Schwäche und Romantik zerbrechlich ist. (Lien May Lucas)",
    "imdb": "tt0021156",
    "rating": 7.0,
-   "votes": 8663,
+   "votes": 8676,
    "genres": [
     "Drama",
     "Romance"
@@ -2900,7 +2830,7 @@
    "synopsis": "Clark Griswold will mit seiner Familie ein beschauliches Weihnachtsfest im trauten Heim feiern. Die Kinder zittern diesem Ereignis jedoch entgegen. Sie ahnen, was auf sie zukommt. Das Suchen nach dem geeigneten Weihnachtsbaum entwickelt sich zum Horrortrip, die Installation der Lichterkette sorgt für eine schmerzhafte Erfahrung. Höhepunkt der Festtage ist jedoch das Eintreffen der lieben Verwandtschaft.",
    "imdb": "tt0097958",
    "rating": 7.5,
-   "votes": 252387,
+   "votes": 253915,
    "genres": [
     "Comedy"
    ],
@@ -2919,7 +2849,7 @@
    "synopsis": "Ein sehr aktueller Film, der 2019 sein 35-jähriges Jubiläum feierte – und ein doppeltes Hayao Miyazaki Werk, denn er war verantwortlich für die Mangavorlage und den Anime. In einer postapokalyptischen Zukunft ist die Erde ein wüstes Ödland. Die Sporen eines Pilzwaldes sind lebensgefährlich für die Menschheit. Diese fühlt sich auch von den Ohmu-Rieseninsekten bedroht. Ganz anders denkt die junge Prinzessin Nausicaä aus dem Tal der Winde, einer der letzten Oasen auf der Erde. Nausicaäs Ziel ist ein friedliches Zusammenleben zwischen Menschen und Tieren. Ihre Gegenspielerin ist Prinzessin Kushana aus dem Königreich Torumekia. Skrupellos greift diese das Tal der Winde an. Sie will das Meer der Fäulnis austrocknen und auch die Insekten ausrotten. Dass diese lebensnotwendig für das Erdsystem sind, negiert sie und schlägt die Weissagung der Ältesten, dass damit eine zerstörende Insektenflut droht, in den Wind.",
    "imdb": "tt0087544",
    "rating": 8.0,
-   "votes": 200792,
+   "votes": 200928,
    "genres": [
     "Adventure",
     "Animation",
@@ -2940,12 +2870,12 @@
    "synopsis": "Eine unbestreitbare journalistische Arbeit und weitere Veranschaulichung des Völkermords in Gaza.",
    "imdb": "tt44766123",
    "rating": 8.4,
-   "votes": 10464,
+   "votes": 11996,
    "genres": [
     "Documentary",
     "War"
    ],
-   "score": 24
+   "score": 25
   },
   {
    "slug": "near-dark",
@@ -2960,7 +2890,7 @@
    "synopsis": "Eines Nachts lernt der junge Rancher Caleb an einer Tankstelle die mysteriöse Landstreicherin Mae kennen. Die beiden verbringen einige Zeit in romantischer Zweisamkeit, bis sie ihm in den frühen Morgenstunden ihre spitzen Eckzähne in den Hals rammt. Seine neu entwickelte Sonnenallergie zwingt den jungen Cowboy dazu Hof und Familie zurückzulassen und sich widerwillig Mae und ihren untoten Begleitern anzuschließen. Zumal diese von Anfang an daran zweifeln, dass er das Zeug zum schonungslosen Blutsauger hat.",
    "imdb": "tt0093605",
    "rating": 6.8,
-   "votes": 50787,
+   "votes": 50826,
    "genres": [
     "Horror"
    ],
@@ -2979,7 +2909,7 @@
    "synopsis": "Die romantische Komödie aus Afghanistan spielt vor der Machtübernahme der Taliban im Jahr 2021. Naru, Kamerafrau beim Fernsehen, hasst alle Männer, nachdem sie von ihrem immer wieder betrogen wurde. Nun wohnt sie zusammen mit ihrem Sohn in der Einzimmerwohnung der Eltern in Kabul, doch der Sohn gehört nach afghanischem Recht dem Vater. Bei der Arbeit verliebt sie sich in den verheirateten Qodrat – ist er ein Ebenbild ihres Ex-Mannes oder gibt es tatsächlich einen guten Mann in Afghanistan? Und gelingt es Naru, ihren Sohn zu behalten?",
    "imdb": "tt13868840",
    "rating": 7.4,
-   "votes": 779,
+   "votes": 811,
    "genres": [
     "Biography",
     "Comedy",
@@ -3037,13 +2967,13 @@
    "spoken": "Französisch",
    "synopsis": "Zwischen Walkman, Neonfarben und Schulterpolstern gelingt dem ZIEMLICH BESTE FREUNDE-Erfolgsduo Éric Toledano und Olivier Nakache eine ebenso humorvolle wie herzerwärmende Hommage an die magischen 80er-Jahre ihrer Jugend. Starbesetzt mit Camille Cottin, Louis Garrel, Pierre Lottin und Newcomer Simon Boublil ist NUR GETRÄUMT ein Feelgood-Highlight voller Nostalgie und unvergesslicher Hits.",
    "imdb": "tt36842933",
-   "rating": 7.3,
-   "votes": 2793,
+   "rating": 7.2,
+   "votes": 2916,
    "genres": [
     "Comedy",
     "Drama"
    ],
-   "score": 50
+   "score": 48
   },
   {
    "slug": "oh-wie-schoen-ist-panama",
@@ -3058,7 +2988,7 @@
    "synopsis": "Der kleine Bär und der kleine Tiger leben glücklich in ihrem Haus am Fluss bis eines Tages eine Kiste mit der Aufschrift „Panama“ vorbeischwimmt, die nach Bananen duftet. Gemeinsam brechen sie auf, um sich auf die Suche nach dem geheimnisvollen Land zu begeben. Mit dabei sind die Tigerente, die Angel und ein Topf. Sie treffen auf ihrer langen Reise viele Tiere und geraten in abenteuerliche und gefährliche Situationen. Im Sturm stranden sie auf einer einsamen Insel, wo es tatsächlich Bananen in Hülle und Fülle gibt. Bald jedoch langweilen sie sich im „Paradies“ und sehnen sich nach ihrem Zuhause …",
    "imdb": "tt0806139",
    "rating": 6.6,
-   "votes": 293,
+   "votes": 294,
    "genres": [
     "Animation",
     "Family"
@@ -3078,7 +3008,7 @@
    "synopsis": "Endlich Urlaub – den hat die kriselnde vierköpfige Cappa-Familie auch bitter nötig. Doch auf dem Privatstrand des Luxusresorts geht etwas nicht mit rechten Dingen zu: Binnen weniger Stunden altern die Badegäste rapide – und ein Entkommen ist unmöglich … Mitten in der Covid-Pandemie fängt die Parabel über Sterblichkeit und die Angst vor der Medizin das verwirrende Gefühl ein, dass die Zeit sich gleichzeitig beschleunigt und dabei stillsteht. (Florian Widegger)",
    "imdb": "tt10954652",
    "rating": 5.8,
-   "votes": 189107,
+   "votes": 189317,
    "genres": [
     "Drama",
     "Mystery",
@@ -3099,7 +3029,7 @@
    "synopsis": "Ein Tribut an Dennis Potter, der in Pennies from Heaven und The Singing Detective die transformative Kraft des Musicals untersuchte. Altmeister Alain Resnais nutzt Potters Strategien, um einer eleganten Komödie über Beziehungsprobleme, Immobilienhandel und Klassenunterschiede surrealen Drall zu verleihen: Mitten in den Dialogen beginnen die Akteure unvermittelt, populäre Lieder zu singen, die ihre Stimmung auf vielfältige Weise kommentieren. Anfangs weigert sich Stadtkommandant Choltitz, Hitlers Befehl zur Zerstörung von Paris auszuführen, und stimmt lieber Josephine Bakers \"J'ai deux amours\" an. Anschließend wird es in der Gegenwart zu historisch weniger bedeutsamen, aber nichtsdestoweniger atemberaubenden Überschneidungen zwischen Topografie und Emotion kommen, bis auf unerklärliche Weise Quallen durchs Bild treiben und in einem kathartischen Moment Jane Birkins \"wirkliche\" und \"künstliche\" Stimme in eins fallen. (C.H.)",
    "imdb": "tt0119828",
    "rating": 7.3,
-   "votes": 4692,
+   "votes": 4696,
    "genres": [
     "Comedy",
     "Drama",
@@ -3120,7 +3050,7 @@
    "synopsis": "»They’ll never recognize us in a 100 years … For once in your life, you’ve hit upon a good idea!« Sich das Gesicht – wenn hier auch aus der Not heraus – schwarz anzumalen, wäre heute aus guten Gründen wohl kein probates Mittel mehr. Für Stan und Ollie, nach einer illegalen Brauaktion im Gefängnis gelandet und dank eines ruchlosen Zellengenossen aus selbigem wieder entwischt, ist es jedoch die praktikable Möglichkeit, bei den Arbeitern einer Baumwollplantage in den Südstaaten »unterzutauchen«. Gerade die unverstellte, fast unschuldige Darstellung der entsprechenden Szenen macht den ersten Langfilm des Duos auch zu einem faszinierenden historischen Zeitdokument. Hardys gefühlvolle Interpretation von »Lazy Moon« und Laurels folgenreiche Tanzeinlage – in vielerlei Hinsicht denkwürdig!",
    "imdb": "tt0022251",
    "rating": 6.8,
-   "votes": 3146,
+   "votes": 3154,
    "genres": [
     "Comedy"
    ],
@@ -3165,7 +3095,7 @@
    "synopsis": "Absolut jeder hier hat das Assignment verstanden.",
    "imdb": "tt32321317",
    "rating": 6.9,
-   "votes": 26533,
+   "votes": 26695,
    "genres": [
     "Comedy",
     "Drama",
@@ -3186,7 +3116,7 @@
    "synopsis": "Durch eine Flaschenpost erfährt Pippi, dass ihr Vater von Piraten auf der Insel Taka-Tuka-Land festgehalten wird. Erst wenn er das Versteck des Familienschatzes verrät, wollen die Seeräuber ihn freilassen. Mit der Hilfe ihrer beiden Freunde Annika und Tommy möchte Pippi ihren Vater retten. Und so machen sich die drei auf den Weg nach Taka-Tuka-Land... Pippi und ihre Freunde Tommy und Annika verleben wunderbare Tage: Die Eltern der beiden sind verreist und Pippi soll auf die zwei aufpassen und für sie sorgen. Sie ist ungeheuer erfinderisch in immer neuen Spielen. Doch plötzlich findet sie eine Flaschenpost und muss erkennen, dass ihr Vater von Piraten gefangen gehalten wird. Pippi beschließt, sofort zu einer Rettungsexpedition aufzubrechen, um ihren geliebten Papa zu befreien. Tommy und Annika müssen natürlich mit, denn Pippi hat den Eltern doch versprochen, sie keine Stunde allein zu lassen. In ihrem \"Myskodil\", einem Freiballon an dem ein Bett hängt, fahren die drei los nach Taka-Tuka, die Insel, auf der ihr Vater festgehalten wird. Nach vielen kleinen und großen Hindernissen erreichen sie die Festung, in der Papa Langstrumpf unter kargsten Bedingungen sein Dasein fristen muss. Die erfindungsreiche Pippi sorgt aber sehr bald für Möglichkeiten, um ihren Vater zu retten, den Piraten ihr Schiff wegzunehmen und die übrige Mannschaft zu befreien.",
    "imdb": "tt0066227",
    "rating": 6.9,
-   "votes": 6151,
+   "votes": 6157,
    "genres": [
     "Adventure",
     "Comedy",
@@ -3207,7 +3137,7 @@
    "synopsis": "Jeder kennt die rothaarige Pippi Langstrumpf aus der Villa Kunterbunt, und jeder weiss, dass sie auf Eltern, Erziehung und Ordnung im Leben wunderbar verzichten kann. Und ganz besonders auf die lästige Schule. Als sie aber hört, dass ihre Lieblingsfreunde Tommy und Annika Weihnachtsferien bekommen und sie nicht, ist sie geradezu empört über diese himmelschreiende Ungerechtigkeit. Und prompt erscheint sie am nächsten Tag zum Unterricht. Aber schon zwei Stunden reichen, und Pippi kann getrost auf Ferien verzichten. Da hat sie nun doch wirklich Besseres zu tun, frei nach ihrem Motto: \"Ich mach' mir die Welt, wiedewiedewie sie mir gefällt.\" Einigen erwachsenen Besserwissern gefällt das allerdings gar nicht...",
    "imdb": "tt0366905",
    "rating": 7.0,
-   "votes": 6095,
+   "votes": 6102,
    "genres": [
     "Adventure",
     "Comedy",
@@ -3228,7 +3158,7 @@
    "synopsis": "Hayao Miyazakis PRINZESSIN MONONOKE ist ein Meilenstein der Animationskunst und ein Film von unübertroffener Kraft und Schönheit. Eine epische Geschichte von Konflikten zwischen Menschen, Göttern und der Natur. Ein Dämon in Form eines riesenhaften Ebers bricht aus dem Wald und greift das Dorf von Ashitaka an. Der tapfere junge Krieger erlegt den Eber, trägt aber eine Wunde davon, die sich immer tiefer in seinen Körper fressen und ihn töten, oder schlimmer noch, selbst zu einem Dämon verwandeln wird. Auf der Suche nach dem Ursprung dieses ansteckenden Zorns und nach Heilung trifft Ashitaka auf eine Eisenhütte und deren Herrin Eboshi. Diese lässt Bäume fällen um Erz abbauen zu können, und schreckt dabei auch nicht davor zurück sich gegen die Tiere des Waldes mit der neuen Erﬁndung des Schießpulvers zu behaupten. Die Tiere und deren Götter sammeln sich nun zum aussichtslosen letzten Gefecht gegen die Zivilisation.",
    "imdb": "tt0119698",
    "rating": 8.3,
-   "votes": 495905,
+   "votes": 496327,
    "genres": [
     "Adventure",
     "Animation",
@@ -3249,7 +3179,7 @@
    "synopsis": "Mit Fedora, Peitsche und einer ausgeprägten Abneigung gegen Schlangen stürzt sich Archäologieprofessor Indiana Jones in ein Abenteuer, das ihn von Peru über Nepal und Ägypten bis in die Ägäis führt. Im Auftrag des US-Geheimdienstes soll er die sagenumwobene Bundeslade finden, bevor sie den Nazis in die Hände fällt … Historische Mysterien, haarsträubende Gefahren und trockener Humor samt sympathischer Hauptfigur, mit der man tatsächlich mitfiebert: Obwohl RAIDERS Groschenromane vergangener Jahrzehnte aufgreift, verfällt er keiner Nostalgie und gilt als Inbegriff des modernen Abenteuerkinos. Hier wird vorzüglich demonstriert, wie viel Vergnügen in präzisem Timing, handgemachter Action und einem Helden liegt, der gerade in brenzligen Situationen Humor beweist. (Florian Widegger)",
    "imdb": "tt0082971",
    "rating": 8.4,
-   "votes": 1127638,
+   "votes": 1128235,
    "genres": [
     "Adventure"
    ],
@@ -3269,7 +3199,7 @@
    "synopsis": "Rocky Balboa, Club-Boxer aus ärmsten Verhältnissen und im Brotberuf Geldeintreiber, erhält das Angebot seines Lebens: Zur 200-Jahr-Feier der amerikanischen Unabhängigkeit soll er – der Underdog – gegen den Schwergewichtsweltmeister Apollo Creed antreten. Nach dem Motto »Du hast keine Chance, aber nutze sie!« bereitet sich »The Italian Stallion« auf seinen wichtigsten Kampf vor … Die Geschichte des Films wurde Hollywood-Realität, ging für den damals unbekannten Sylvester Stallone doch selbst ein Traum in Erfüllung. Bis 1976 noch ein kleiner Darsteller in B-Movies, traf er mit der Milieustudie nach seinem Drehbuch ins Schwarze und stieg zum Superstar auf. »Tough Guy« Eric Pleskow (O-Ton Stallone), der dem Projekt grünes Licht gab, obwohl ihm viele davon abrieten, nahm für die United Artists den Oscar für den besten Film entgegen. (Raimund Fritz/red)",
    "imdb": "tt0075148",
    "rating": 8.1,
-   "votes": 711959,
+   "votes": 713179,
    "genres": [
     "Drama",
     "Sport"
@@ -3302,7 +3232,7 @@
    "synopsis": "Zuckende Blitze über der Mattisburg, ein Donner und die Mattisburg bricht mitten entzwei. In genau diesem Augenblick wird Ronja, die Tochter des Räuberhauptmanns Mattis, geboren. Als sie mit elf Jahren zum ersten Mal in den großen dunklen Mattiswald hinaus will, ist ihr Vater zunächst schon sehr besorgt. Auf einem ihrer Spaziergänge trifft sie auf den elfjärigen Jungen Birk, Sohn des Erzfeindes ihres Vaters Borka. Mattis ist außer sich vor Wut, als er von seiner Tochter erfährt, dass Borka und seine Bande im anderen Teil der Burg lebten. Doch gegen den Willen ihres Vaters werden Ronja und Birk große Freunde. Deshalb zerstreitet sie sich mit ihrem Vater und verlässt letztendlich aus Wut die Mattisburg. Kann Ronjas Mutter Lovis die zwei Streithähne wieder an einen Tisch bringen sollen? Die außerordentlich aufwändige, prachtvolle und fantasievolle Verfilmung des Romans (1981) von Astrid Lindgren gilt als beste Lindgren-Adaption überhaupt und wurde 1985 auf der Berlinale mit dem Silbernen Bären wegen \"besonderer Fantasie\" ausgezeichnet.",
    "imdb": "tt0088015",
    "rating": 7.3,
-   "votes": 13165,
+   "votes": 13166,
    "genres": [
     "Adventure",
     "Drama",
@@ -3323,7 +3253,7 @@
    "synopsis": "In den Wirren des 30-jährigen Krieges erscheint ein fremder Soldat (ROSE) in einem abgeschiedenen, protestantischen Dorf und behauptet, der Erbe eines seit langem verwaisten Gutshofes zu sein. Ein vorgelegtes Dokument belegt seinen Anspruch, sehr zum Missfallen der Gemeinde. Doch der Fremde setzt alles daran seinen Wunsch in die Tat umzusetzen, ein neues Leben zu beginnen. Er tut sein Möglichstes, um von der Gemeinschaft anerkannt und aufgenommen zu werden. Lässt sich selbst auf eine arrangierte Ehe mit der Tochter eines Großbauern ein. Und setzt damit alles aufs Spiel. Denn er ist mit falscher Identität, unter falschem Namen und unter Vortäuschung eines falschen Geschlechts in dieses Dorf gekommen.",
    "imdb": "tt25399154",
    "rating": 7.4,
-   "votes": 4405,
+   "votes": 4737,
    "genres": [
     "Biography",
     "Drama",
@@ -3344,7 +3274,7 @@
    "synopsis": "Im Grunde eigentlich eine Familiengeschichte im doppelten Sinne: Da ist zum einen die Suche nach dem Soldaten James Ryan, den seine Kameraden in Frankreich 1944 aus dem Kampfgebiet holen sollen, weil seine drei Brüder bereits gefallen sind und man seiner Mutter weiteres Leid ersparen möchte. Zum anderen zeigt der Film die Armee ebenfalls als eine große Familie, in der einer für den anderen einsteht. Aber in welchem (Miss-)Verhältnis steht diese Suche zu den Verlusten, die sie verursacht? Spielberg macht daraus ein moralisches Dilemma, sucht nach Sinn inmitten von Chaos – ohne dem Krieg dadurch überhaupt Sinn abzugewinnen. Die 25-minütige Eröffnungssequenz rund um die Landung am Omaha Beach veranschaulicht das auf verstörende Weise. (Florian Widegger)",
    "imdb": "tt0120815",
    "rating": 8.6,
-   "votes": 1676624,
+   "votes": 1677793,
    "genres": [
     "Drama",
     "War"
@@ -3365,7 +3295,7 @@
    "synopsis": "Nach dem plötzlichen Tod ihres Vaters sehen sich die Dashwood-Schwestern mit großer finanzieller Unsicherheit konfrontiert und müssen in ein bescheidenes Landhaus umziehen. Während die pragmatische älteste Schwester sich auf Vernunft und emotionale Zurückhaltung verlässt, um ihren Kummer zu bewältigen, stürzt sich ihre leidenschaftliche Schwester kopfüber in eine Liebesbeziehung, was beide dazu zwingt, ihre gegensätzlichen Charaktere inmitten strenger gesellschaftlicher Erwartungen und des Drucks der sozialen Schichten in Einklang zu bringen.",
    "imdb": "tt13609648",
    "rating": 7.1,
-   "votes": 15362,
+   "votes": 16245,
    "genres": [
     "Drama",
     "Romance"
@@ -3385,7 +3315,7 @@
    "synopsis": "Während draußen Bürgerkrieg herrscht, regiert drinnen der Luxus: Im Zug nach Shanghai trifft Lily ihre verflossene Liebe wieder. Sofort entsteht eine vermeintlich unantastbare Ruhe, die nicht ewig halten soll: Die Maskerade eines Passagiers verbirgt gefährliche politische Absichten, die in eine Geiselnahme münden. Trotz dieses Aufruhrs ist es die Kamera, die in den Bann zieht – und Marlene Dietrich ist daran nicht unbeteiligt: Durch ihre Mitsprache bei Belichtung und Kostümwahl wird sie zur Mitgestalterin ihres eigenen Bildes. Zwischen Schlagschatten und Dampf mutiert der Zug zum Schauplatz eines klaustrophobischen Kammerspiels voll psychologischer Spannung – und zu einem Ensemblestück, das Dietrich hinter Schleiern, Federn und Pelz dennoch ganz für sich einnimmt. (Lien May Lucas)",
    "imdb": "tt0023458",
    "rating": 7.3,
-   "votes": 12101,
+   "votes": 12119,
    "genres": [
     "Adventure",
     "Drama",
@@ -3405,8 +3335,8 @@
    "spoken": "Englisch",
    "synopsis": "Auf der Mossy Bottom Farm laufen die Vorbereitungen für Halloween auf Hochtouren. Die Vorfreude der Schafherde wird jedoch jäh getrübt, als der tollpatschige Farmer versehentlich das Kürbisbeet zerstört. Entschlossen, das Fest doch noch zu retten, sucht Shaun nach einer Lösung und greift dabei zu ungewöhnlichen Mitteln. Seine Experimente lösen jedoch eine Reihe unerwarteter Ereignisse aus, die das Leben auf der Farm gehörig durcheinanderbringen. Kurz darauf ist der Farmer spurlos verschwunden und in den Wäldern von Mossingham taucht ein rätselhaftes, haariges Wesen auf. Während sich immer mehr Fragen stellen, müssen Shaun und seine wolligen Freunde gemeinsam herausfinden, was hinter den seltsamen Vorkommnissen steckt. Zwischen chaotischen Erfindungen, geheimnisvollen Begegnungen und jeder Menge Chaos entwickelt sich ein turbulentes Halloween-Abenteuer für die ganze Familie.",
    "imdb": "tt36841161",
-   "rating": 7.1,
-   "votes": 4605,
+   "rating": 7.0,
+   "votes": 4763,
    "genres": [
     "Adventure",
     "Animation",
@@ -3427,7 +3357,7 @@
    "synopsis": "Früher einmal, da war für Reverend Hess alles in Ordnung. Da hat seine Frau noch gelebt, und er hat noch an Gott geglaubt. Nun ist ihm beides abhandengekommen. Mit seinem asthmakranken Sohn, seiner kleinen Tochter und seinem Bruder, einem gescheiterten Baseballspieler, bewirtschaftet er zurückgezogen eine Farm in Pennsylvania. Die Ruhe ist vorbei, als er eines Morgens einen riesigen Kornkreis in seinen Feldern entdeckt … Alien-Invasion oder göttliche Intervention? SIGNS erzählt im Grunde lediglich davon, wie ein verlorenes Schaf (Hess) wieder zurück zu seiner Herde, d. h. Sinn in seinem Leben findet, während um ihn he- rum die Welt zusammenbricht. Und er tut das mit viel Gespür für Raum, Sounddesign und Spannungsaufbau – nie war Shyamalan Hitchcock näher als hier. (Florian Widegger)",
    "imdb": "tt0286106",
    "rating": 6.8,
-   "votes": 421763,
+   "votes": 421946,
    "genres": [
     "Drama",
     "Mystery",
@@ -3495,7 +3425,7 @@
    "synopsis": "Stan und Ollie und die Frauen – zumindest mit den beiden angeheirateten haben sie’s nicht leicht. Ohne deren Wissen nehmen sie am Jahrestreffen des exklusiven Clubs der »Wüstensöhne« teil. Das Manöver bleibt natürlich nicht unbemerkt und führt zu häuslichen Scharmützeln … Obwohl »nur« eine um einige Szenen erweiterte Kompilation der Kurzfilme WE FAW DOWN und BE BIG!, zählt SONS OF THE DESERT zu den absoluten Klassikern des Duos. Nicht ohne Grund hat sich der weltweit größte Laurel-&-Hardy-Fanclub nach dem Film benannt und sich ähnlich »freimaurerisch« aufgebaut. Legendär: die musikalische Darbietung von »Honolulu Baby« mit exotischer Tanzperformance und das Unterhaltungsversprechen an das Publikum, das sich auch durch die folgenden Programme zieht: »Well, here’s another nice mess you’ve gotten me into …«",
    "imdb": "tt0024601",
    "rating": 7.5,
-   "votes": 10596,
+   "votes": 10603,
    "genres": [
     "Comedy",
     "Family"
@@ -3541,7 +3471,7 @@
    "synopsis": "Ein Vorbote für das unzuverlässige Erzählen, in dem Bilder zur Lüge werden und mit der ungeschriebenen Regel Hollywoods brechen – das ist STAGE FRIGHT, in der illusionistischen Scheinwelt des Theaters ganz zu Hause. Der angehende Schauspieler Jonathan wird verdächtigt, den Ehemann des gefeierten Theaterstars Charlotte aus Eifersucht umgebracht zu haben. Seine Freundin Eve versucht derweil auf eigene Faust, seine Unschuld zu beweisen und gerät direkt an die Quelle der Wahrheit. Ein mörderisches Vexierspiel, in dem jede Figur mindestens zwei Identitäten bespielt, Marlene Dietrich beinah nur in Spiegeln gefangen bleibt und die Bühne als glamouröse Flucht aus der Realität dient, und als Tatort. (Lien May Lucas)",
    "imdb": "tt0042994",
    "rating": 7.0,
-   "votes": 18143,
+   "votes": 18154,
    "genres": [
     "Film-Noir",
     "Mystery",
@@ -3582,7 +3512,7 @@
    "synopsis": "1984 waren die Talking Heads die vielleicht hipste Band des Planeten. Jonathan Demmes fulminanter Konzertfilm fängt das eindrucksvoll ein. Zum 40. Geburtstag kommt STOP MAKING SENSE nun frisch 4K-restauriert auf die große Leinwand zurück. Burning down the house (again)! Zu sehen und zu hören sind die Hauptmitglieder der Band David Byrne, Tina Weymouth, Chris Frantz und Jerry Harrison zusammen mit Bernie Worrell, Alex Weir, Steve Scales, Lynn Mabry und Edna Holt. Der Live-Auftritt wurde im Laufe von drei Abenden im Pantages Theater in Hollywood im Dezember 1983 aufgenommen und enthält die denkwürdigsten Songs der Talking Heads. Für viele Kritiker:innen ist dies der beste Konzertfilm aller Zeiten.",
    "imdb": "tt0088178",
    "rating": 8.7,
-   "votes": 24879,
+   "votes": 24912,
    "genres": [
     "Documentary",
     "Music"
@@ -3602,7 +3532,7 @@
    "synopsis": "Stop! That! Train! ist eine Actionkomödie, die den Katastrophenfilmklassiker „Airplane!“ auf Schienen bringt – nur mit mehr Glitzer, mehr Drag und dem Camp-Humor von „RuPaul’s Drag Race“. Die besten Freundinnen Tess (Ginger Minj) und DeeDee (Jujubee) werden kurzerhand Zugbegleiterinnen im luxuriösen „Glamazonian Express“, doch ihr Traumjob wird zum Albtraum, als der Zug mitten in den „Stormaganza“ rast. Nur die beiden und die fabelhafte Präsidentin Gagwell (gespielt von niemand anderem als RuPaul herself!) können noch alle an Bord retten. Eine wilde Rettungsmission voller Slapstick, Running Gags und Popkulturreferenzen, die wir als laut-fröhlichen Akt queeren Widerstands verstehen",
    "imdb": "tt38128726",
    "rating": 5.8,
-   "votes": 4827,
+   "votes": 4897,
    "genres": [
     "Action",
     "Comedy"
@@ -3622,7 +3552,7 @@
    "synopsis": "Welch ein Glück für die junge Sweetie: Da sagt ihr ein teeblattlesendes Orakel voraus, dass die große Liebe auf sie wartet, in der Gestalt eines Mannes, der ein Fragezeichen im Gesicht trägt. Kurz darauf trifft sie jemanden mit einer satzzeichenförmigen Kombination aus Schmalzlocke und Leberfleck. Die wundervoll verwobene Neurosenpoesie, in der die fabelhafte Welt der Sweetie mit virtuosen Schrägperspektiven-Verrenkungen und Weitwinkel-Looks (Kamera: Sally Bongers) zum Leben erweckt wird, markiert das Spielfilmdebüt von Campion, das 1989 beim Festival in Cannes in der Sektion \"Un Certain Regard\" reüssierte. Als die gelinde gesagt schwierige, um die Gunst der Eltern konkurrierende Schwester das neue und äußerst wackelige Glück stört, kippt der Film endgültig in eine zauberhafte Mystik, durch die alles ein bisschen verschroben erscheint und man dadurch umso tiefer und empathischer in die psychosexuellen Welten der Protagonistin abtaucht. (P.H.)",
    "imdb": "tt0098725",
    "rating": 6.7,
-   "votes": 5984,
+   "votes": 5989,
    "genres": [
     "Comedy",
     "Drama"
@@ -3642,7 +3572,7 @@
    "synopsis": "Die 14-jährige Celie wächst Anfang des 20. Jahrhunderts im Süden der USA unter Rassismus und patriarchaler Gewalt auf. Nach dem Tod ihrer Mutter wird sie von ihrer geliebten Schwester getrennt und einem Mann überlassen, der sie misshandelt und zur Arbeit zwingt. Erst als sie anderen Frauen, darunter der selbstbewussten Sängerin Shug, begegnet, beginnt Celie, sich aus den Verhältnissen zu lösen, die ihr lange unveränderlich erschienen sind … THE COLOR PURPLE ist ein unbequemer wie eindrucksvoller Film über die verschiedenen Formen der Unterdrückung, denen sich Schwarze Frauen ausgesetzt sahen. Gleichzeitig erzählt er davon, was es bedeutet, seine eigene Stimme zu finden und Räume zu entdecken, in denen Musik, Gesang und Sisterhood ein anderes Leben möglich machen. (Florian Widegger)",
    "imdb": "tt0088939",
    "rating": 7.7,
-   "votes": 106020,
+   "votes": 106086,
    "genres": [
     "Drama"
    ],
@@ -3662,7 +3592,7 @@
    "synopsis": "Sternbergs und Dietrichs letzter gemeinsamer Film wird weder zum Kassenschlager noch gefällt er der spanischen Regierung, die damals sogar seine Vernichtung fordert. Vor der Kulisse eines rauschhaften Karnevals um die Jahrhundertwende entfaltet sich das Drama als bittere Warnung von Mann zu Mann. Im Zentrum steht Concha Pérez, die ihre Liebhaber in Unterwürfigkeit und Ruin treibt. Gut 40 Jahre bevor Buñuel in DAS OBSKURE OBJEKT DER BEGIERDE nach derselben Vorlage das männliche Begehren entlarvt, treibt das Duo Dietrichs Image als sadistische Femme fatale absolut auf die Spitze. Eine lose Moral verhöhnt die klassische Romantik und spannt über Conchas Apathie den Bogen zurück zum gemeinsamen Debüt – hier bis zur Absurdität als Tod des Verlangens zugespitzt. (Lien May Lucas)",
    "imdb": "tt0026276",
    "rating": 6.9,
-   "votes": 4418,
+   "votes": 4424,
    "genres": [
     "Comedy",
     "Drama",
@@ -3683,7 +3613,7 @@
    "synopsis": "Als der kleine Sammy Fabelman zum ersten Mal im Kino sieht, wie ein Zug und ein Auto zusammenstoßen, ist es um ihn geschehen. Zu Hause stellt er die Szene mit seiner Modelleisenbahn nach und nimmt sie mit der Super-8-Kamera seines Vaters auf … THE FABELMANS erzählt von einem Heranwachsenden, der im Filmemachen eine Sprache findet, noch bevor er versteht, was in seiner eigenen Familie vor sich geht. Spielberg verarbeitet deutlich autobiografische Erfahrungen, ohne daraus (s)eine Erfolgsgeschichte zu machen. Sowohl für den jungen Sammy als auch den jung gebliebenen Steven stellt das Kino einen Spielplatz dar, der gleichzeitig auch magischer Rückzugsort ist. Oder, um es mit den Worten von Mutter Fabelman zu sagen: »Filme sind Träume, die man nie mehr vergisst.« (Florian Widegger)",
    "imdb": "tt14208870",
    "rating": 7.5,
-   "votes": 138395,
+   "votes": 138610,
    "genres": [
     "Biography",
     "Drama"
@@ -3704,7 +3634,7 @@
    "synopsis": "Amanda ist enttäuscht von der Liebe und will nichts wie raus aus Los Angeles. Genauso geht es Iris in England. Über das Internet vereinbaren die beiden Frauen einen Häusertausch für die Weihnachtsferien. Eine glückliche Fügung für beide? In England trifft Amanda schon bald auf Iris‘ attraktiven Bruder, und Iris lernt in L.A. einen Arbeitskollegen von Amanda kennen. Die Romanzen nehmen ihren Lauf…",
    "imdb": "tt0457939",
    "rating": 7.0,
-   "votes": 376003,
+   "votes": 378278,
    "genres": [
     "Comedy",
     "Romance"
@@ -3724,7 +3654,7 @@
    "synopsis": "Vierundzwanzig Jahre vor Katniss Everdeen finden in Panem die 50. Hungerspiele statt – ein tückisches „Second Quarter Quell“ mit doppelt so vielen Tributen. Der sechzehnjährige Haymitch Abernathy aus Distrikt 12 wird in eine tödliche, vom Kapitol kontrollierte Arena geworfen. Mit scharfem Instinkt und Trotz meistert Haymitch brutale Verratstaten, um seine Unterdrücker zu überlisten und zu überleben.",
    "imdb": "tt32558705",
    "rating": 7.4,
-   "votes": 64073,
+   "votes": 71698,
    "genres": [
     "Action",
     "Adventure",
@@ -3745,7 +3675,7 @@
    "synopsis": "New Canaan, Connecticut, 1973. In dieser Nacht scheint die Zeit stillzustehen. Denn wenn es friert, erklärt Mikey Carver (Elijah Wood) seinem jüngeren Bruder, bewegen sich die Moleküle nicht mehr. Wenn man im Eissturm atmet, sei nichts in der Luft. Woraufhin sich Mikey seinen roten Anorak anzieht und das Haus verlässt. Es ist Vollmond, und klirrendes Eis hängt von den Zweigen. Die kahlen Bäume sehen aus wie ein Zauberwald. Doch der Eissturm kommt ebenso wenig überraschend wie die Katastrophe, in die die Ehepaare Hood (Kevin Kline, Joan Allen) und Carver (Jamey Sheridan, Sigourney Weaver) in dieser Partynacht zu Thanksgiving sehenden Auges schlittern. Mit The Ice Storm verfilmt Ang Lee zum ersten Mal einen zeitgenössischen US-Autor und verwandelt die semi-autobiografische Erzählung Rick Moodys, angesiedelt vor dem historischen Hintergrund von Vietnam und Watergate, in ein gewaltiges Familiendrama. Ein eisiger Nachtfilm über ramponierte und verschlissene Herzen. Im Vorfilm fängt Marie Menken die weihnachtlichen Lichter der Großstadt ein. (M.P.)",
    "imdb": "tt0119349",
    "rating": 7.3,
-   "votes": 64523,
+   "votes": 64552,
    "genres": [
     "Drama"
    ],
@@ -3764,7 +3694,7 @@
    "synopsis": "Ein unglückliches Ehepaar, das kurz vor einer Krise steht, lädt seine exzentrischen, sexuell freizügigen Nachbarn aus dem Obergeschoss zu einer spontanen Dinnerparty ein. Was als angespannter, unangenehmer Abend mit höflicher Konversation beginnt, gerät schnell ins Chaos, als die Gäste einen unerwarteten, provokanten Vorschlag machen und die zerrütteten Gastgeber dazu zwingen, sich mit ihren tief verdrängten Gefühlen und ihrer festgefahrenen Beziehung auseinanderzusetzen.",
    "imdb": "tt14173636",
    "rating": 7.4,
-   "votes": 116409,
+   "votes": 120567,
    "genres": [
     "Comedy",
     "Drama"
@@ -3784,7 +3714,7 @@
    "synopsis": "Die Welt des Bluesmusikers Al Cook bricht langsam zusammen, doch inmitten der Trümmer taucht plötzlich ein längst vergessener Traum wieder auf. Der Musiker Al Cook lebt alleine in seiner Altbauwohnung und einem kleinen Kellerstudio, umgeben von Erinnerungen: Bücher, Videokassetten und Schallplatten zeugen von einem einst erfüllten Leben. Hier scheint die Zeit still zu stehen, während sich draußen die Welt weiter dreht. Der Blues, die Musik, die ihm alles bedeutet, gerät langsam in Vergessenheit. Seine Heimatstadt fühlt sich nicht mehr wie ein Zuhause an und der Verlust seiner geliebten Frau Silvia lastet schwer auf ihm. Als eine skrupellose Immobilienfirma sein Haus abreißen will, stellt sich die Frage: Wie lebt man weiter, wenn der Raum für die Erinnerungen verloren geht? Gezwungen, alles Vertraute hinter sich zu lassen, wagt er einen radikalen Neuanfang.",
    "imdb": "tt39382808",
    "rating": 7.3,
-   "votes": 277,
+   "votes": 280,
    "genres": [
     "Biography",
     "Comedy",
@@ -3805,7 +3735,7 @@
    "synopsis": "Eine Familie zieht in ein kleines Nest in Kalifornien. Den Gerüchten, dass hier eine Bande Vampire ihr Unwesen treiben sollen, amüsiert die beiden Söhne, Sam und Mike, nur. Mike schließt sich einer Motorradgang an, die von dem charismatischen David angeführt wird. Als Sam erkennt, dass David und seine Bande Vampire sind, versucht er mit allen Gegenmitteln, Mike aus den Klauen der Blutsauger zu befreien. (film.at)",
    "imdb": "tt0093437",
    "rating": 7.2,
-   "votes": 182804,
+   "votes": 182934,
    "genres": [
     "Comedy",
     "Horror"
@@ -3825,7 +3755,7 @@
    "synopsis": "Bukarest, Dezember 1989: Während das kommunistische Regime seinem Ende entgegentaumelt, bestimmen Angst, Überwachung und absurde Bürokratie noch das Leben der sechs Protagonist*innen. Eine Schauspielerin soll bei einer landesweiten Silvestersendung dem Diktator huldigen und sucht verzweifelt einen Ausweg. Der Fernsehproduzent der Show bangt um seinen Sohn, der ins Ausland fliehen will, nachdem er wegen eines regimekritischen Schultheaterstückes ins Visier der Geheimpolizei geraten ist. Einer der Polizisten hat seiner bald delogierten Mutter eine neue Wohnung gesichert, weil ihr Haus abgerissen werden soll. Doch ihr gelingt es, einen Umzugshelfer auf ihre Seite zu holen, der wiederum befürchtet, in einem Brief seines Sohns an den Weihnachtsmann unbeabsichtigt denunziert worden zu sein. In seinem vielfach ausgezeichneten Spielfilmdebüt verwebt der rumänische Regisseur Bogdan Mureșanu sechs Geschichten zu einem spannenden wie schwarzhumorigen Gesellschaftsporträt. Mit Archivaufnahmen und einer beklemmenden Bildsprache fängt er die Atmosphäre eines Landes zwischen Resignation und Aufbruch ein – die letzten Stunden einer Diktatur. Ausgezeichnet mit dem Hauptpreis der Sektion Orizzonti bei den Filmfestspielen von Venedig 2024.",
    "imdb": "tt33030375",
    "rating": 8.0,
-   "votes": 6939,
+   "votes": 6947,
    "genres": [
     "Drama",
     "History"
@@ -3845,7 +3775,7 @@
    "synopsis": "Jack Skellington ist der gefeierte Held von Halloweentown. Er treibt die gespenstischen Bewohner des Städtchens jedes Jahr aufs neue dazu an, sich schauerliche Überraschungen und diabolische Gags für das nächste Halloweenfest auszudenken. Doch der jährliche Trott, der sich immer einzig und allein um das Halloween dreht, wird Jack langsam zu eintönig. Als er zufällig die Tür zur fröhlichen und farbigen Weihnachtswelt findet und hindurchtritt, kommt ihm die Idee, das so andersartige Weihnachtsfest dieses Jahr selbst auszurichten...",
    "imdb": "tt0107688",
    "rating": 7.9,
-   "votes": 422404,
+   "votes": 422979,
    "genres": [
     "Adventure",
     "Animation",
@@ -3866,7 +3796,7 @@
    "synopsis": "Wir zeigen den grandiosen Filmllassiker „The Party (Der Partyschreck)“ mit dem unvergleichlichen Peter Sellers, wie er als liebenswert-chaotischer Hrundi V. Bakshi die feine Abendgesellschaft in den herrlichsten Wahnsinn treibt. Slapstick vom Feinsten, auch wenn man manche Gags heute so nicht mehr machen würde und sie als Kind seiner Zeit sehen muss.",
    "imdb": "tt0063415",
    "rating": 7.4,
-   "votes": 47890,
+   "votes": 47914,
    "genres": [
     "Comedy",
     "Romance"
@@ -3886,7 +3816,7 @@
    "synopsis": "Nach einer langen Reise von Schottland aus werden die Pianistin Ada McGrath und ihre kleine Tochter Flora mit ihrem gesamten Hab und Gut, einschließlich eines Klaviers, an einem neuseeländischen Strand zurückgelassen. Ada, die seit ihrer Kindheit stumm ist, wurde in die Ehe mit einem einheimischen Mann namens Alisdair Stewart verkauft. Ada macht kaum Anstalten, sich mit Alisdair anzufreunden, wird aber bald von seinem Maori-Bekannten George Baines fasziniert, was zu spannungsgeladenen, lebensverändernden Konflikten führt.",
    "imdb": "tt0107822",
    "rating": 7.5,
-   "votes": 103184,
+   "votes": 103231,
    "genres": [
     "Drama",
     "Music",
@@ -3926,7 +3856,7 @@
    "synopsis": "Die wohl populärste Konvergenz von Queer- und Horrorkultur, mustergültig abgefasst in Ultra-Camp-Ästhetik und komplett durchdrungen von Tim Currys Sensationsleistung als Frank-N-Furter, dem „sweet transvestite from Transsexual Transylvania“, der ein in seinem Lustschloss gestrandetes Durchschnittspärchen zu diversen transgressiven Akten verführt. The Rocky Horror Picture Show ist Apotheose des Midnight Movie und Musical-Großtat, zudem eine Eloge auf alle „Creatures of the Night“ mit dem angeschlossenen Aufruf, die Fesseln der bürgerlichen Moral zu sprengen. Oder, in den Worten von Dr. Furter: „Don’t dream it, be it.“",
    "imdb": "tt0073629",
    "rating": 7.4,
-   "votes": 190923,
+   "votes": 191060,
    "genres": [
     "Comedy",
     "Horror",
@@ -3947,7 +3877,7 @@
    "synopsis": "Johnny ist ein erfolgreicher Banker, der mit seiner Verlobten Lisa glücklich in einem Stadthaus in San Francisco lebt. Eines Tages wird sie von ihm gelangweilt und beschließt, Johnnys besten Freund Mark zu verführen. Von da an wird nichts mehr so sein wie vorher..",
    "imdb": "tt0368226",
    "rating": 3.6,
-   "votes": 101592,
+   "votes": 101645,
    "genres": [
     "Drama"
    ],
@@ -3966,7 +3896,7 @@
    "synopsis": "Ein Blick, so vertrauensselig und offen für eine Welt, von der Prinzessin Sophia noch nicht einmal zu träumen wagt: Mit dieser Unberührtheit kommt sie an den kaiserlichen Hof in Moskau. Im Lauf des Films spiegelt sich jedoch in ebendiesen Augen bereits die skrupellose Macht der künftigen Herrscherin Katharina der Großen wider. Sternbergs expressionistischstes Werk verdichtet sich dabei zu einer gotischen Mise-en-scène, in der Eleganz und Groteske einander durchdringen und Katharina zur lebendigen Hüterin einer düster-makabren Ästhetik wird. Der Regisseur nutzt Geschichte als Kulisse seines künstlerischen Willens: Hier regieren die Launen mächtiger Frauen das Land unter einem strengen Matriarchat – allen voran Dietrich. (Lien May Lucas)",
    "imdb": "tt0025746",
    "rating": 7.5,
-   "votes": 8108,
+   "votes": 8117,
    "genres": [
     "Drama",
     "History",
@@ -3987,7 +3917,7 @@
    "synopsis": "Nachdem Lubitsch die mondäne Pariser High-Society-Welt in NINOTCHKA besucht hat, wendet er sich nun den Gefühlswirrungen in einem bodenständigen Budapester Lederwarengeschäft zu und schafft eine der schönsten Liebesgeschichten, die je im Kino erzählt wurden – und nebenbei einen absoluten Weihnachtsklassiker. Aber der Reihe nach: Kurz vor den Feiertagen soll die neue Verkäuferin Klara mit ihrer erfrischenden Art bei Matuschek die Kassen klingeln lassen, legt sich dabei aber mit dem Platzhirschen Alfred an. Doch während sie sich tagsüber keppeln, schwärmen sie in ihrer Freizeit in anonymen Briefen unerkannt vom jeweils anderen … Mit welcher Leichtigkeit Lubitsch seine Figuren zwischen Verzweiflung und Glück, Enttäuschung und Erfüllung balancieren lässt, ist auch heute noch unerreicht. (Florian Widegger)",
    "imdb": "tt0033045",
    "rating": 8.0,
-   "votes": 45606,
+   "votes": 45967,
    "genres": [
     "Comedy",
     "Drama",
@@ -4008,7 +3938,7 @@
    "synopsis": "Cole, ein schüchterner Neunjähriger, lebt zusammen mit seiner alleinerziehenden Mutter in Philadelphia und wird hin und wieder Opfer gemeiner Streiche seiner Mitschüler. Der renommierte Kinderpsychologe Malcolm Crowe nimmt sich des Jungen an, ringt indes selbst mit der Trennung von seiner Frau. Nach einigen Treffen eröffnet ihm Cole, dass er mit einer furchtbaren Gabe geschlagen ist: »Ich sehe tote Menschen.« – Ein Satz, der sofort Eingang in den popkulturellen Zitatenschatz findet, und ein Film, der zum Instant-Hype wird. Die elegant inszenierte Mischung aus übernatürlichem Horror und familiärem Drama um Verlustängste und das Gefühl, nicht dazuzugehören, trifft Ende der 1990er-Jahre auf ein unvorbereitetes Publikum – ihr Schöpfer wird zum Phänomen, der Begriff Plottwist zu seinem Synonym. (Florian Widegger)",
    "imdb": "tt0167404",
    "rating": 8.2,
-   "votes": 1182222,
+   "votes": 1183494,
    "genres": [
     "Drama",
     "Mystery",
@@ -4029,7 +3959,7 @@
    "synopsis": "Als junges Mädchen kommt Lily nach Berlin, wo sie erst von einem Bildhauer verführt wird und schließlich einen Baron heiratet, dessen Lieblosigkeit sie in die Arme fremder Männer treibt … Nach den beiden vorangegangenen Filmen gehen Marlene Dietrich und Josef von Sternberg getrennte Wege – vorübergehend. So liegt es an dem experimentierfreudigen Ästheten Mamoulian, sich mit der skandalträchtigen Story (der Film wurde beinahe verboten) und Dietrichs sorgfältig gepflegtem Starimage zu arrangieren – d. h. die zur Göttin erhobene Schauspielerin auf den Boden zurückzuholen, ohne dabei ihre Aura zu zerstören. Ihre nackte Statue wird zum Sinnbild eines Schönheitsideals, das sich erst im Spannungsverhältnis zwischen Perfektion und Menschlichkeit entfaltet. (Florian Widegger)",
    "imdb": "tt0024598",
    "rating": 6.8,
-   "votes": 1180,
+   "votes": 1183,
    "genres": [
     "Drama",
     "Romance"
@@ -4049,7 +3979,7 @@
    "synopsis": "Vier Monate bleiben Clovis Poplin (William Atherton) noch, bis er aus dem texanischen Staatsgefängnis in die Freiheit spazieren darf. Vier Monate, die seine Frau Lou Jean (Goldie Hawn) nicht mehr warten kann, gilt es doch, das gemeinsame Kind so schnell wie möglich aus dem Gewahrsam der Pflegeeltern zu befreien. Dass die in Sugarland lebende Ersatzfamilie möglicherweise eine gute elterliche Alternative bildet, spielt für die Mutter natürlich keine Rolle und so beschlagnahmen die Flüchtenden ein Polizeiauto inklusive des sich darin befindenden Polizisten und machen sich auf den Weg gen Süden. Während der Gesetze überschreitenden Fahrt sammeln die beiden nicht nur jede Menge Rabattmarkerl als Starthilfe für die familiäre Zukunft, sondern auch die Sympathien der Öffentlichkeit, der Geisel und sogar die der verfolgenden Exekutive. Zumindest den meisten von ihnen. Dem Showdown nahe der mexikanischen Grenze in den schönsten Weitwinkelbildern entgegenfahrend, hofft das Outlaw-Duo auf eine glückliche Zusammenkunft mit dem Nachwuchs, auch wenn die Chance dafür mit jedem Kilometer geringer wird.",
    "imdb": "tt0072226",
    "rating": 6.8,
-   "votes": 22784,
+   "votes": 22850,
    "genres": [
     "Crime",
     "Drama"
@@ -4070,7 +4000,7 @@
    "synopsis": "Wien, 1948: Der amerikanische Schriftsteller Holly Martins will in der besetzten Stadt seinen alten Freund Harry Lime besuchen. Aber am Tag seiner Ankunft wird Lime beerdigt. Von einem britischen Offizier erfährt Martins, dass Lime ein skrupelloser Schwarzhändler gewesen sei. Martins glaubt es nicht und stellt eigene Nachforschungen an. Limes Geliebte Anna hilft ihm dabei. Seine Suche nach der Wahrheit zieht Martins in einen gefährlichen Teufelskreis aus Betrug, Korruption und Mord.",
    "imdb": "tt0041959",
    "rating": 8.1,
-   "votes": 198709,
+   "votes": 198807,
    "genres": [
     "Drama",
     "Film-Noir",
@@ -4091,7 +4021,7 @@
    "synopsis": "Covington ist ein idyllisches kleines Dörfchen im Pennsylvania des 19. Jahrhunderts. Seine Bewohner bilden eine eingeschworene Gemeinschaft, die nichts und niemand erschüttern kann. Besser so – denn in den Wäldern ringsum hausen garstige Gestalten, die sogenannten »Unaussprechlichen«, die tödliche Jagd auf jeden machen, der das Dorf verlassen will. Ausgerechnet Ivy, eine blinde junge Frau, will es wagen – um das Leben ihres schwer verletzten Liebsten zu retten … Ein Ort zwischen Geborgenheit und Bedrohung, dessen fahle Schönheit an die Gemälde Andrew Wyeths erinnert. Was damals selbst eingefleischte Fans rasend machte, gewinnt im Rückblick eine andere Dimension: als Parabel auf das Spiel mit der Angst, mit der politische Entscheidungsträger den Diskurs zu lenken versuchen. (Florian Widegger)",
    "imdb": "tt0368447",
    "rating": 6.6,
-   "votes": 301899,
+   "votes": 302059,
    "genres": [
     "Drama",
     "Mystery",
@@ -4112,7 +4042,7 @@
    "synopsis": "Nach längerer Durststrecke beweist Shyamalan mit seinem für gerade einmal fünf Millionen Dollar produzierten Indie-Hit, dass er es immer noch draufhat: Becca und Tyler, zwei Teenager, verbringen zum ersten Mal eine Woche bei ihren Großeltern in einem abgelegenen Farmhaus. Stets dabei: eine Videokamera, die das Geschehen dokumentieren soll. Die Idylle könnte perfekter nicht sein – bis die Kids dahinterkommen, dass etwas mit dem freundlichen älteren Pärchen nicht stimmt … Mit untrüglichem Gespür für Slapstick (unvergesslich: Tylers peinliche Rap-Einlagen!) und Schrecken (der Ofen!!!) wird der Familienbesuch zum schrulligen wie garstigen Mix aus Found-Footage-Horror und upgedatetem Grimm-Märchen. Somit auch ein perfekter Grusler für die Feiertage! (Florian Widegger)",
    "imdb": "tt3567288",
    "rating": 6.3,
-   "votes": 181436,
+   "votes": 181561,
    "genres": [
     "Horror",
     "Mystery",
@@ -4133,35 +4063,13 @@
    "synopsis": "Oregon 1933: Nach dem Tod seiner Frau wird Samuel Murphy (Ethan Hawke) von seiner Tochter getrennt und landet in einem Arbeitslager. Um das Sorgerecht zurückzuerlangen, lässt Murphy sich auf einen riskanten Deal mit dem skrupellosen Lageraufseher Clancy (Russell Crowe) ein: Man stellt ihm eine vorzeitige Entlassung in Aussicht, wenn er sich im Gegenzug einer Gruppe Schmuggler bei einem Goldtransport durch die unbarmherzige Wildnis anschließt. Doch abgesehen von den Gefahren, die auf dem unwegsamen Terrain lauern, wird das Unterfangen auch durch Misstrauen und Verrat in den eigenen Reihen sabotiert. Je näher die Gruppe ihrem Ziel kommt, desto mehr zweifelt Murphy an dem Preis, den er für seine Freiheit und das Wiedersehen mit seinem Kind zahlen muss.",
    "imdb": "tt10794054",
    "rating": 6.7,
-   "votes": 11949,
+   "votes": 12699,
    "genres": [
     "Action",
     "Adventure",
     "Crime"
    ],
    "score": 16
-  },
-  {
-   "slug": "the-wiz-1978-16mm",
-   "title": "The Wiz (1978) 16mm",
-   "url": "https://nonstopkino.at/movies/the-wiz-1978-16mm/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a4135d3f-388d-40f4-94a7-23cd688d8c9e.jpeg?fit=max&w=120",
-   "director": "Sidney Lumet",
-   "cast": "Diana Ross, Michael Jackson, Nipsey Russell, Ted Ross",
-   "year": 1978,
-   "runtime": 134,
-   "spoken": "Englisch",
-   "synopsis": "Mit The Wiz kommt ein ganz besonderes Stück Film- und Musikgeschichte auf die Leinwand. Eine farbenprächtige, funky Version des Zauberers von Oz - mit Diana Ross als Dorothy, Michael Jackson als unvergesslichem Scarecrow und Musik vom mehrfachen Grammy-Gewinner Quincy Jones. Ein bisschen Magie, jede Menge Soul und Michael Jackson, lange bevor er zum King of Pop wurde. In dem Musicalfilm übernahm Michael Jackson im Alter von 19 Jahren seine erste große Kinorolle. Obwohl die starbesetzte, urbane und von der afroamerikanischen Kultur geprägte Version von Der Zauberer von Oz an den Kinokassen zunächst ein Misserfolg war, gilt er heute als absoluter Kultklassiker. Michael Jacksons schauspielerische und tänzerische Leistung wurde von Kritikern ausdrücklich gelobt. Zudem war das Set von The Wiz der historische Geburtsort einer der erfolgreichsten Partnerschaften der Musikgeschichte: Hier lernte Michael Jackson den musikalischen Leiter des Films, Quincy Jones, kennen. Jones produzierte in den Folgejahren Jacksons legendäre Erfolgsalben Off the Wall, Thriller und Bad.",
-   "imdb": "tt0078504",
-   "rating": 5.7,
-   "votes": 20271,
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "favorite": true,
-   "score": 33
   },
   {
    "slug": "the-wizard-of-oz",
@@ -4176,7 +4084,7 @@
    "synopsis": "Ein unzählige Male zitierter Urtext des amerikanischen Kinos: ein Selbstfindungsmythos, ein Technicolor-Rausch, ein (abseits der offiziellen Credits-Nennung) von mehreren Regisseuren und noch viel mehr Drehbuchautoren bis zur Traumfabrik-Kenntlichkeit entstellter Horrortrip, also: ein Märchen. Judy Garland wird aus dem sepiabraunen Frieden des bäuerlichen Kansas per Wirbelsturm ins Wunderland Oz katapultiert, wo sie neue, furchtsame Freunde, böse und gute Hexen, die ebenso niedlichen wie grauenvollen Munchkins und viele andere Seltsamkeiten findet. In Begleitung von Vogelscheuche, Löwe und Blechmann zieht sie los, dem mächtigen Zauberer von Oz ihre Bitten vorzutragen. Dessen Ruf verdankt sich aber, ganz wie beim Hollywood-Spektakel selbst, bloß Mundpropaganda und Illusionsmaschinerie – das Glück muss man schon selber finden, somewhere over the rainbow. Und sei es nur im Traum. (C.H.)",
    "imdb": "tt0032138",
    "rating": 8.1,
-   "votes": 476060,
+   "votes": 476368,
    "genres": [
     "Adventure",
     "Family",
@@ -4197,7 +4105,7 @@
    "synopsis": "Der 19-jährige Anthony Bourdain reist seiner großen Liebe nach Provincetown auf Cape Cod nach. Dort gerät er in die chaotische Welt einer Restaurantküche – es ist ein Sommer, der den Verlauf seines ganzen Lebens prägen wird. Als väterlicher Chefkoch, der Tony nicht nur das Kochen beibringt, ist Antonia Banderas in einer wunderbaren Rolle zu erleben.",
    "imdb": "tt33095251",
    "rating": 7.2,
-   "votes": 31148,
+   "votes": 32750,
    "genres": [
     "Biography",
     "Comedy",
@@ -4218,7 +4126,7 @@
    "synopsis": "Ein Bombenmord in einer rauen Grenzstadt entzündet den tödlichen Zweikampf zwischen US-Ermittler Quinlan und dem mexikanischen Drogenfahnder Vargas. Mit der albtraumhaften Ästhetik an der Klippe zum Expressionismus treibt Welles das Noiresque in ein Extrem, das nicht nur die geografischen Grenzen sprengt. Bereits die streng choreografierte Plansequenz zu Beginn verdeutlicht, dass er seine Figuren in räumliche wie zeitliche Beziehungen zueinander setzt, um die unheimliche Vielschichtigkeit der Realität offenzulegen: die Kamera als Skalpell düsterer Poesie, die jenes Verborgene unter dem Film freilegt, in dem die gesellschaftlichen Urängste nisten. (Lien May Lucas)",
    "imdb": "tt0052311",
    "rating": 7.9,
-   "votes": 116416,
+   "votes": 116486,
    "genres": [
     "Crime",
     "Drama",
@@ -4239,7 +4147,7 @@
    "synopsis": "Brüssel in einer heißen Sommernacht. Als der Film beginnt, ist bereits die Dunkelheit hereingebrochen. In der Mitte der Nacht, ein Gewitter. Der Film endet in der Morgendämmerung des nächsten Tages. Zu sehen: einzelne Momente und kurze Szenen, manche Figuren nur für einen Moment, nur in einer Szene, andere über die Dauer der Nacht ein paar Male, sodass sich daraus einige wenige kurze Geschichten ergeben. Nur wenige Menschen können schlafen in der Hitze dieser Nacht. Die meisten drängt es hinaus, in die Straßen oder in Bars. Paare finden sich in Wiederbegegnungen oder spontan zum Tanz. Andere Paare trennen sich. Eine Frau verlässt ihren Mann, geht ins Hotel und kehrt doch am Ende der Nacht nach Hause zurück. Ein älterer Mann sitzt bis spät nachts am Schreibtisch und arbeitet, ein anderer sitzt in seiner Einsamkeit am offenen Fenster und lauscht den Geräuschen der schlaflosen Stadt. “Viele der Begegnungen dieser Nacht kommen nur kurz zur Geltung, während bei anderen immer wieder neue Situationen porträtiert werden, wodurch sich ein bunter Reigen der Begegnungen und Trennungen, der Hoffnungen und Enttäuschungen ergibt, ein Reigen, der durch die direkte, aber zugleich auch wieder zarte Annäherung Chantal Akermans an ihre Gestalten Authentizität, ja geradezu dokumentarischen Charakter gewinnt. Ein Spielfilm dennoch, wenn auch einer von sehr eigenwilliger Art, der Spiel ist und Experiment, der nüchtern beobachtet und gelöst interpretiert, der nichts erzählt, und doch zugleich so viele Erlebnisse parat hält.” (Volker Baer «Tagesspiegel», 7. April 1983)",
    "imdb": "tt0084808",
    "rating": 6.8,
-   "votes": 1440,
+   "votes": 1445,
    "genres": [
     "Drama"
    ],
@@ -4258,7 +4166,7 @@
    "synopsis": "Mark (Ewan McGregor in der Rolle, die ihm zum Star machte) ist ein Junkie. Sein grauer Alltag dreht sich von morgens bis abends um den nächsten Schuss. Irgendwann, so glaubt er, wird er einmal davon loskommen, aber mit kaputten Freunden wie Sick Boy (Jonny Lee Miller), Spud (Ewen Bremner) und Begbie (Robert Carlyle) ist daran gar nicht zu denken. Was immer er versucht, er scheitert kläglich, bis sich eines Tages die Chance seines Lebens bietet…",
    "imdb": "tt0117951",
    "rating": 8.1,
-   "votes": 779362,
+   "votes": 779786,
    "genres": [
     "Crime",
     "Drama"
@@ -4279,7 +4187,7 @@
    "synopsis": "Wie es sich für einen Vorzeige-Vater gehört, begleitet auch Cooper seine Tochter zum Konzert ihrer Lieblingssängerin. Doch die Halle gleicht einem Hochsicherheitstrakt. Denn das FBI hat mitbekommen, dass ein gesuchter Serienmörder im Publikum sitzt … Unter der Oberfläche dieses gerissenen Katz-und-Maus-Spiels verbirgt sich eine Auseinandersetzung mit der Frage, warum wir es vermeiden, den unbe- quemen Wahrheiten vor uns ins Auge zu blicken. (Florian Widegger)",
    "imdb": "tt26753003",
    "rating": 5.8,
-   "votes": 176287,
+   "votes": 176542,
    "genres": [
     "Crime",
     "Music",
@@ -4313,7 +4221,7 @@
    "synopsis": "Nach dem Oscar-prämierten „Ida“ und dem vielfach ausgezeichneten Drama „Cold War – Der Breitengrad der Liebe“ (Beste Regie in Cannes, fünf Europäische Filmpreise, darunter für den Besten Film) erzählt Paweł Pawlikowski in überragenden Kinobildern eine große Familiengeschichte im Tumult der Nachkriegszeit. Mit zarter Unerbittlichkeit überblendet VATERLAND den Nullpunkt der deutschen Geschichte mit dem Finale einer Familiensaga. Eine intensive filmische Erfahrung, getragen von einem überragenden Ensemble. Ausgezeichnet für die Beste Regie in Cannes 2026. Nach dem Ende des Zweiten Weltkriegs begeben sich Literaturnobelpreisträger Thomas Mann (Hanns Zischler) und seine Tochter, die Schauspielerin, Autorin und Kabarettistin Erika (Sandra Hüller), auf eine Reise durch ein Deutschland in Trümmern – von Frankfurt in der amerikanischen Besatzungszone bis ins sowjetisch kontrollierte Weimar. Zum Goethe-Jubiläum wünscht man sich auf beiden Seiten der innerdeutschen Grenze Worte des Trostes, der Zustimmung und der Vergebung vom größten aller Erzähler. Zwischen euphorischen Wagner-Erben und literarisch versierten Generälen wird Deutschlands wichtigster Schriftsteller hofiert und manchmal auch beschimpft, während das Drama seiner eigenen Familie leise eskaliert. Es ist das erste Mal seit dem Krieg, dass Thomas Mann in sein Heimatland zurückkehrt, aus dem er einst ins Exil geflohen war. Eine Reise in die verwundete deutsche Seele, die heilen soll – sie wird für Erika und den Zauberer, wie seine Kinder Thomas Mann oft nannten, zu einer Reise ins Innerste.",
    "imdb": "tt37304295",
    "rating": 7.3,
-   "votes": 6835,
+   "votes": 7607,
    "genres": [
     "Biography",
     "Drama",
@@ -4334,7 +4242,7 @@
    "synopsis": "Ein Wochenende lang soll Hafenarbeiter Ray auf seine ihm inzwischen etwas fremd gewordenen Kinder aufpassen, damit seine Ex-Frau mit ihrem Neuen Urlaub machen kann. Da ziehen hinterm Haus bedrohliche Gewitterwolken auf … Was könnte eine amerikanische Familie besser zusammenschweißen als eine Alien-Invasion? Anders als in früheren Spielberg-Werken kommt diesmal das Gute nicht von oben, und statt für verzaubertes Staunen sorgen die Außerirdischen mit ihren langen Tentakeln und ihren tödlichen Strahlen für blanken Terror: Man sieht und spürt die Nachwirkungen von 9/11. Folgerichtig findet der Film seine eindringlichsten Momente weniger im Spektakel als in den erschreckend gegenwärtigen Bildern von Menschenmassen auf der Flucht vor Chaos und Zerstörung. (Florian Widegger)",
    "imdb": "tt0407304",
    "rating": 6.6,
-   "votes": 518433,
+   "votes": 518792,
    "genres": [
     "Action",
     "Adventure",
@@ -4386,7 +4294,7 @@
    "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 29 Jonas Mekas Scenes From the Life of Andy Warhol 1963–90, 16mm, 36 min Reminiscences of a Journey to Lithuania 1971, 16mm, 81 min. Englisch ☼ Foto: Österreichisches Filmmuseum",
    "imdb": "tt0069172",
    "rating": 7.6,
-   "votes": 1420,
+   "votes": 1421,
    "genres": [
     "Documentary"
    ],
@@ -4418,7 +4326,7 @@
    "synopsis": "Vor allem der Osten atmet auf, als sich Stan und Ollie in den Westen aufmachen. Sie sollen der Tochter eines verstorbenen Freundes die Besitzurkunde einer Goldmine überbringen, doch kommt ihnen ein Saloon-Besitzer in die Quere … Wie man einen Hut verspeisen oder als Anhalter durch das Exponieren des nackten Unterschenkels eine Kutsche stoppen kann, gibt es unter anderem hier zu lernen. Als einer der besten Langfilme des Duos – auch angeblich dessen Lieblingsfilm – nimmt WAY OUT WEST zurecht Kultstatus ein, was sich fast 40 Jahre nach Erscheinen sogar in den Musikcharts niederschlägt, als der Song »The Trail of the Lonesome Pine« auf Platz zwei in England landet (B-Side: »Honolulu Baby«). Wohl verdient, meistert Stan neben allerhand herausfordernden Situationen schließlich auch erstaunliche Stimmlagen.",
    "imdb": "tt0029747",
    "rating": 7.6,
-   "votes": 9729,
+   "votes": 9733,
    "genres": [
     "Comedy",
     "Family",
@@ -4439,7 +4347,7 @@
    "synopsis": "Trotz der großen Vorfreude hält die Zeit vor Weihnachten auch einige Aufregungen bereit: Die Hütte des Weihnachtsmanns treibt auf einer Eisscholle davon, im Wald lässt sich kein einziger Nadelbaum mehr finden und just vor dem Heiligabend wird der Gockelhahn im Stall krank. Fünf verschneite Abenteuer fangen die Magie dieses Festes, das so viele Menschen und Tiere in Liebe verbindet, auf ganz unterschiedliche Art und Weise ein. Die außergewöhnlich liebevoll gestalteten Kurzfilme rund um das Thema Weihnachten bedienen sich verschiedenster Animations­ techniken. Sie sind voller Charme, Humor und Weisheit und lassen sich als leises Plädoyer für mehr Achtsamkeit lesen – für sich selbst, die anderen und die Natur.",
    "imdb": "tt33077003",
    "rating": 6.7,
-   "votes": 135,
+   "votes": 138,
    "genres": [
     "Animation",
     "Family"
@@ -4479,7 +4387,7 @@
    "synopsis": "Shakespeares \"Romeo und Julia\" – als Musical im New York der 1950er Jahre: Zwischen zwei rivalisierenden Gangs, den amerikanischen Jets und den puertoricanischen Sharks, tobt ein Bandenkrieg. Und der ohnehin siedende Konflikt wird noch verschärft, als Tony (Richard Beymer), früherer Anführer und Mitbegründer der Jets, und Maria (Natalie Wood), die Schwester des Sharks-Bosses, sich bei einem Discobesuch auf den ersten Blick ineinander verlieben. Doch auf ihre Gefühle nehmen die Gangs keine Rücksicht – auf Messerstechereien und Morde folgen Flucht, Vergewaltigung und Polizeirazzien, bis Tony schließlich bei einem Kampf niedergeschossen wird... Dank Robert Wises umwerfender Regie, Leonard Bernsteins Filmmusik und Stephen Sondheims Texten bleibt WEST SIDE STORY die vielleicht kultigste aller Shakespeare-Verfilmungen, die jemals auf die Leinwand kam.",
    "imdb": "tt0055614",
    "rating": 7.6,
-   "votes": 129426,
+   "votes": 129481,
    "genres": [
     "Crime",
     "Drama",
@@ -4500,11 +4408,11 @@
    "synopsis": "Kurz vor dem Putsch in Chile im Jahr 1973 werden die CIA-Agenten Chris und Lee von ihrem Büroleiter MJ von Santiago auf die Osterinsel entsandt. Inmitten der berühmten Statuen der Insel und während die langjährigen Partner mit ihrer dunklen Vergangenheit und aktuellen Verschwörungen zu kämpfen haben, droht Chris’ neu geknüpfte Freundschaft zu zwei rebellischen Studenten, den Aufenthalt aller in diesem abgelegenen Paradies aus der Bahn zu werfen.",
    "imdb": "tt15799564",
    "rating": 8.1,
-   "votes": 35118,
+   "votes": 37242,
    "genres": [
-    "Action",
     "Comedy",
-    "Crime"
+    "Crime",
+    "Drama"
    ],
    "score": 74
   },
@@ -4520,14 +4428,14 @@
    "spoken": "Englisch",
    "synopsis": "Weit vor der Stadtgrenze von Portland City im US-Bundesstaat Oregon liegt ein verwunschener Wald namens Wildwood. Eigentlich ist es tabu dort hinzugehen, doch das Schicksal führt die zwölfjährige Prue McKeel trotzdem an diesen Ort. Denn ein Schwarm Krähen hat ihren Bruder Mac, der noch ein kleines Baby ist, in die Tiefen des Waldes verschleppt. Prue stellt sich der Gefahr und betritt gemeinsam mit ihrem Klassenkameraden und Freund Curtis den sagenumwobenen Wildwood. Bisher hatte sie nie an Märchen geglaubt, doch plötzlich steckt sie selbst mittendrin in einem. Ein episches Abenteuer voller sprechender Tiere, fieser Banditen und mächtiger Wesen mit undurchsichtigen Absichten erwartet sie. Prue und Curtis müssen ihre Ängste überwinden, um die Reise heil zu überstehen...",
    "imdb": "tt2056785",
-   "rating": 8.5,
-   "votes": 40197,
+   "rating": 8.4,
+   "votes": 46579,
    "genres": [
     "Adventure",
     "Animation",
     "Fantasy"
    ],
-   "score": 56
+   "score": 57
   },
   {
    "slug": "william-shakespeares-romeo-juliet",
@@ -4542,7 +4450,7 @@
    "synopsis": "Das von Angst, Gewalt und Verbrechen geprägte Verona Beach wird beherrscht von zwei rivalisierenden Familien, den Montagues und den Capulets. Inmitten dieser gnadenlosen, haßerfüllten Welt entfacht die grenzenlose Liebe zwischen Romeo und Julia, den einzigen beiden Kindern der verfeindeten Patriarchen. Die Situation eskaliert, als Romeo im Affekt den kaltblütigen Mörder seines besten Freundes, den Capulet-Neffen Tybalt, erschießt. Er muß fliehen. Verzweifelt schmiedet Julia einen fatalen Plan, der sie für immer mit Romeo zusammenbringen soll…",
    "imdb": "tt0117509",
    "rating": 6.7,
-   "votes": 265553,
+   "votes": 265701,
    "genres": [
     "Drama",
     "Romance"
@@ -4562,7 +4470,7 @@
    "synopsis": "Wie können Menschen als Einheit zusammenwirken? Wie kann man zu etwas beitragen, das größer ist als man selbst? Wie kann eine Gruppe jahrzehntelang zusammenleben, ohne auseinanderzufallen? Und welche Rolle spielt der Dirigent eigentlich? Zum ersten Mal tauchen Kameras und Mikrofone mitten unter die 120 Musiker des Orchestre de Paris, unter der Leitung ihres jungen Wunderkind-Dirigenten Klaus Mäkelä. Ein umfassendes Eintauchen, um ihre Erfahrungen, Emotionen und die Schönheit der Musik mitzuerleben – mitten im Entstehungsprozess der Musik.",
    "imdb": "tt39183481",
    "rating": 7.2,
-   "votes": 101,
+   "votes": 103,
    "genres": [
     "Documentary",
     "Music"
@@ -4582,7 +4490,7 @@
    "synopsis": "London, Nachkriegszeit. Der greise Strafverteidiger Sir Wilfrid Robarts nimmt trotz Herzleidens einen letzten Fall an: Leonard Vole, charmant und undurchsichtig, wird des Mordes an einer wohlhabenden Witwe beschuldigt. Doch die eigentliche Sprengkraft liegt in seiner kühlen, widersprüchlichen Frau Christine. Wilder verwandelt Agatha Christies Bühnenstück (das wiederum auf ihrer Kurzgeschichte »Traitor’s Hands« aus dem Jahr 1925 basiert) in ein komplexes wie komisches Spiel aus Spiegeln und Rollen, in dem jede Wahrheit eine Bühne braucht und jede Bühne zur Falle wird. Kein reiner Krimi, sondern eine Studie über Glauben, Beweis und die Lust am Schauspiel – vor Gericht wie im Leben. Wenn am Ende die Masken fallen, bleibt das Gefühl, dass das Kino selbst der größte Zeuge der Täuschung ist. (Florian Widegger)",
    "imdb": "tt0051201",
    "rating": 8.4,
-   "votes": 166495,
+   "votes": 166635,
    "genres": [
     "Crime",
     "Drama",
@@ -4604,7 +4512,7 @@
    "synopsis": "Eines der berühmtesten Kinderbücher der Weltliteratur, kongenial verfilmt von Independent-Regisseur Spike Jonze. Es ist die Geschichte des ebenso unbändigen wie sensiblen Jungen Max, der sich zu Hause missverstanden fühlt und dorthin flieht, wo die wilden Kerle wohnen. Max erreicht eine Insel, auf der er geheimnisvollen Wesen begegnet, deren ungestüme Taten absolut unvorhersehbar sind. Max wird ihr König – was aber bei solchen Untertanen oft ganz schön schwierig ist.",
    "imdb": "tt0386117",
    "rating": 6.7,
-   "votes": 113050,
+   "votes": 113070,
    "genres": [
     "Adventure",
     "Drama",
@@ -4625,7 +4533,7 @@
    "synopsis": "Im Mexiko der Barockzeit war sie bekannt als die \"Zehnte Muse\", Schwester Juana Inés de la Cruz, die sich mit 20 Jahren in ein Kloster zurückzog, um ihren Studien der Astronomie, der Poesie, der Philosophie und Theologie nachgehen zu können. Der Film erzählt die Geschichte und das bittere Ende der gelehrten Ordensfrau. Mexiko wird in der Kolonialzeit von zwei konfligierenden Mächten beherrscht: der spanischen Krone und der katholischen Kirche. Schwester Juana steht unter dem Schutz der Vizekönigin. Trotz der räumlich streng getrennten Welten entwickelt sich zwischen den beiden Frauen ein inniges und sinnliches Verhältnis, eine leidenschaftliche Zuneigung, bei aller Gegensätzlichkeit ihrer Lebensentwürfe. In einer Schlüsselszene kommen diese nicht nur im Dialog zur Sprache, sondern werden auch in der Körpersprache von Dominique Sanda und Assumpta Serna in ihrer radikalen Unterschiedlichkeit sichtbar. (K.G.)",
    "imdb": "tt0100990",
    "rating": 7.1,
-   "votes": 789,
+   "votes": 793,
    "genres": [
     "Biography",
     "Drama",
@@ -4645,14 +4553,14 @@
    "spoken": "Englisch",
    "synopsis": "Vierunddreißig Tage, bevor sie ihre Haftstrafe antreten muss, lädt die berüchtigte Silicon-Valley-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt einer rätselhaften Straftäterin beginnt, entwickelt sich zu einer dreijährigen Reise in den Abgrund, die alle bisherigen Vorstellungen ins Wanken bringt.",
    "imdb": "tt45368240",
-   "rating": 8.7,
-   "votes": 85233,
+   "rating": 8.6,
+   "votes": 95916,
    "genres": [
     "Biography",
     "Comedy",
     "Crime"
    ],
-   "score": 55
+   "score": 57
   },
   {
    "slug": "your-name",
@@ -4667,7 +4575,7 @@
    "synopsis": "Einer der erfolgreichsten japanischen Animationsfilme! YOUR NAME beginnt als Gender Bender Teenager-Romanze mit Body Switch Twist, bewegt sich aber bald in noch viel größere Universen. YOUR NAME ist nicht nur einer der schönsten und bewegendsten Filme des Jahres 2016, sondern auch einer der intelligentesten. Die Schülerin Mitsuha lebt gemeinsam mit ihrer kleinen Schwester bei ihrer Großmutter in einer japanischen Kleinstadt. Das Provinzleben langweilt sie. Viel lieber hätte sie ein aufregendes Großstadt-Leben. Genau das hat der Junge Taki in der Millionen-Metropole Tokyo. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokyo wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
    "imdb": "tt5311514",
    "rating": 8.4,
-   "votes": 412294,
+   "votes": 412955,
    "genres": [
     "Animation",
     "Drama",
@@ -4677,812 +4585,6 @@
   }
  ],
  "screenings": [
-  {
-   "film": "mary-poppins",
-   "start": "2026-12-19T12:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "your-name",
-   "start": "2026-12-19T13:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-19T13:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-19T13:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "der-regenbogenfisch",
-   "start": "2026-12-19T14:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "auf-der-suche-nach-der-weihnachtswerkstatt",
-   "start": "2026-12-19T14:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-19T14:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-19T14:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-19T14:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-19T14:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-19T14:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-19T14:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-12-19T14:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-19T15:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-19T15:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "charlie-und-die-schokoladenfabrik-3",
-   "start": "2026-12-19T15:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-19T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-19T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-19T15:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-19T15:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-19T15:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-19T15:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-19T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-19T16:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-19T16:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "aufregung-um-weihnachten",
-   "start": "2026-12-19T16:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-19T16:15:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-19T16:15:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ein-tag-ohne-frauen",
-   "start": "2026-12-19T16:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-19T16:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-19T16:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-19T16:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "love-actually",
-   "start": "2026-12-19T16:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-19T16:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-19T16:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-19T17:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-19T17:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2026-12-19T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-19T17:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-19T17:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-sixth-sense",
-   "start": "2026-12-19T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-19T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-19T17:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-19T17:45:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-19T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-19T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "alien",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "a-chump-at-oxford",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-perra",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eia-joulud-tondikakul-weihnachten-im-zaubereulenwald",
-   "start": "2026-12-19T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-19T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-19T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-19T18:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "naza",
-   "start": "2026-12-19T18:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-19T18:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-devil-is-a-woman",
-   "start": "2026-12-19T18:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-19T18:45:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-19T19:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-19T19:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minority-report",
-   "start": "2026-12-19T19:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-19T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lincoln",
-   "start": "2026-12-19T19:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-weight-im-goldrausch",
-   "start": "2026-12-19T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-19T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-19T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-19T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-19T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-new-year-that-never-came-anul-nou-care-n-a-fost",
-   "start": "2026-12-19T20:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-19T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-wiz-1978-16mm",
-   "start": "2026-12-19T20:10:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-invite",
-   "start": "2026-12-19T20:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-19T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-19T20:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-19T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "eyes-wide-shut",
-   "start": "2026-12-19T20:15:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-19T20:15:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-19T20:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-lieben-eltern",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "after-hours",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-19T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "learning-by-doing",
-   "start": "2026-12-19T20:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-19T20:50:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-19T22:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "rocky",
-   "start": "2026-12-19T22:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-19T22:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "american-psycho-35mm",
-   "start": "2026-12-19T22:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "breitscheidplatz-19-12",
-   "start": "2026-12-20T10:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [
-    "Q&A"
-   ],
-   "booking": ""
-  },
   {
    "film": "kino-fuer-die-kleinsten-verkehrte-welt",
    "start": "2026-12-20T11:00:00+01:00",
@@ -10958,6 +10060,14 @@
    "start": "2027-02-14T11:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "erinnerungen-eines-waldes",
+   "start": "2027-02-18T20:15:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   }
