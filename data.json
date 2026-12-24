@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:36+01:00",
+ "updated": "2026-12-24T11:45+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -396,25 +396,6 @@
    "score": 32
   },
   {
-   "slug": "aufputzt-is",
-   "title": "Aufputzt is‘",
-   "url": "https://nonstopkino.at/movies/aufputzt-is/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/810f2ea7-7673-4289-80ef-ff0f7e4d7e4d.jpeg?fit=max&w=120",
-   "director": "Claudia Jüptner-Jonstorff",
-   "cast": "Gery Seidl, Marlene Morreis, Thomas Mraz",
-   "year": 2025,
-   "runtime": 100,
-   "spoken": "Deutsch",
-   "synopsis": "Der gestresste Bauleiter Andi verspricht seiner Frau und seiner Tochter, die Weihnachtsorganisation in diesem Jahr zu übernehmen. Trotz einer detaillierten To-Do-Liste scheitert er jedoch auf ganzer Linie, da er seine Fähigkeiten maßlos überschätzt. Von der Beschaffung des Christbaums über die Zubereitung des Weihnachtsbratens bis hin zur Reparatur der eigenen Sicherheitstür - nichts läuft wie geplant. Und während die Zeit verrinnt, rieselt der Schmäh keineswegs leise, sondern macht Andis Situation nur noch komplizierter!",
-   "imdb": "tt36472166",
-   "rating": 6.6,
-   "votes": 119,
-   "genres": [
-    "Comedy"
-   ],
-   "score": 1
-  },
-  {
    "slug": "aufregung-um-weihnachten",
    "title": "Aufregung um Weihnachten",
    "url": "https://nonstopkino.at/movies/aufregung-um-weihnachten/",
@@ -496,6 +477,25 @@
     "Music"
    ],
    "score": 44
+  },
+  {
+   "slug": "bellissima",
+   "title": "Bellissima",
+   "url": "https://nonstopkino.at/movies/bellissima/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/b0797ad3-0ecd-4d21-9f97-3dbf280c1e00.jpg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Anna Magnani, Tina Apicella, Walter Chiari, Alessandro Blasetti, Gastone Renzelli",
+   "year": 1951,
+   "runtime": 114,
+   "spoken": "Italienisch",
+   "synopsis": "Eine römische Arbeiterfrau versucht mit allen Mitteln und allem (überreich vorhandenen) Temperament, ihre kleine Tochter ins Kinogeschäft zu bringen. Der Anlass: Regisseur Alessandro Blasetti (gespielt von diesem selbst) sucht für ein Filmprojekt das schönste Kind Roms, la bellissima di Roma. Dokumentarischer Touch plus melodramma. Visconti verbindet eine nahezu gravitätische Präzision der Alltagsbeobachtung mit dem Funkenschlag der Satire. Eine Reise durch die Milieus von Rom und die Lächerlichkeiten der Filmbranche – geleitet vom Stern der Chimäre und der beträchtlichen Energie der donna del popolo Anna Magnani. Viscontis Einübung in die Gangart einer neorealistischen Satire und die Kunst der Plansequenz. Mit einem Gemisch aus Galle und observatorischer Lust kommentiert Bellissima, wie sich das Kino zum Leben verhält und umgekehrt. (H.T.)",
+   "imdb": "tt0043332",
+   "rating": 7.7,
+   "votes": 6235,
+   "genres": [
+    "Drama"
+   ],
+   "score": 21
   },
   {
    "slug": "biermann",
@@ -649,24 +649,45 @@
    "score": 0
   },
   {
-   "slug": "carol-of-the-bells-shchedryk",
-   "title": "Carol of the Bells (Shchedryk)",
-   "url": "https://nonstopkino.at/movies/carol-of-the-bells-shchedryk/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a2aa1471-5c39-4831-82bc-2fa4c544d120.jpeg?fit=max&w=120",
-   "director": "Olesia Morhunets-Isaienko",
-   "cast": "Miroslaw Haniszewski, Alla Bineeva, Volodymyr Kravchuk, Joanna Opozda",
-   "year": 2022,
-   "runtime": 122,
+   "slug": "caravaggio",
+   "title": "Caravaggio",
+   "url": "https://nonstopkino.at/movies/caravaggio/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/4b2f2eb4-443d-4446-823d-1786350e9c02.jpeg?fit=max&w=120",
+   "director": "Derek Jarman",
+   "cast": "Nigel Terry, Sean Bean, Tilda Swinton, Spencer Leigh",
+   "year": 1986,
+   "runtime": 93,
    "spoken": "",
-   "synopsis": "In der westukrainischen Stadt ehemals bekannt als Stanislaviv leben ukrainische, polnische und jüdische Familien friedlich Tür an Tür. Ihre Kinder wachsen gemeinsam auf, ihre Eltern teilen musikalische Abende und die Freude an gemeinsamen Weihnachtstraditionen. Doch mit der sowjetischen Besatzung 1939 und dem Einmarsch der Nationalsozialisten zerbricht diese Welt. Verfolgung, Deportation und Gewalt reißen die Familien auseinander. Die ukrainische Gesangslehrerin Sofia versucht, die bedrohten Kinder der Nachbarschaft zu retten und ihnen ein Zuhause zu geben. Doch auch nach dem Ende der NS-Herrschaft bringt die Rückkehr der sowjetischen Macht neues Leid. Die ukrainische Regisseurin Olesia Morhunets-Isaienko erzählt in diesem bewegenden Historiendrama von Freundschaft, Menschlichkeit und dem Überleben in Zeiten zweier totalitärer Regime. Im Zentrum steht das ukrainische Weihnachtslied „Shchedryk“, das als „Carol of the Bells“ weltberühmt wurde. Seine Melodie verbindet die Schicksale der Kinder über Krieg, Verlust und politische Grenzen hinweg. Ein eindringlicher Film über die zerstörerische Kraft von Hass und Unterdrückung und über die Hoffnung, dass Musik und Zusammenhalt selbst in dunkelsten Zeiten weiterleben.",
-   "imdb": "tt8332658",
-   "rating": 7.9,
-   "votes": 1460,
+   "synopsis": "Derek Jarmans Klassiker des europäischen Kinos ist die Verfilmung des wilden Lebens des Renaissance-Malers Caravaggio (Nigel Terry). Berühmt als Schöpfer düsterer und erotischer Werke, die seinen reichen und mächtigen Auftraggebern und Gönnern nicht selten unheimlich waren – beargwöhnt wegen seines Umgangs mit Strichern und Tagelöhnern. Er lebt in einer Dreierbeziehung mit dem schönen Dieb Ranucchio (Sean Bean) und dessen Frau, der Prostituierten Lena (Tilda Swinton), zusammen, die auch für seine berühmtesten Bilder Modell stehen. Die Menage-à-trois endet mit dem tragischen Tod Lenas und Caravaggio muss sein restliches Leben auf der Flucht verbringen. Derek Jarman (1942-1994) verfilmt kongenial das Leben des Malers und überträgt dessen Bildsprache in ein aufregendes Filmporträt, das mittlerweile zu den großen Klassikern des europäischen Kinos gehört. „Caravaggio“, 1986 auf der Berlinale uraufgeführt und preisgekrönt, ist bis heute ein Meilenstein der schwulen Filmgeschichte und einer der wenigen wirklich adäquaten Filme über Kunst und Malerei. – Salzgeber",
+   "imdb": "tt0090798",
+   "rating": 6.5,
+   "votes": 8014,
    "genres": [
+    "Biography",
     "Drama",
     "History"
    ],
-   "score": 3
+   "score": 9
+  },
+  {
+   "slug": "caro-michele-lieber-michele",
+   "title": "Caro Michele (Lieber Michele)",
+   "url": "https://nonstopkino.at/movies/caro-michele-lieber-michele/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/b2da866c-9dbf-4956-b7e8-7511a1d9d9c7.jpeg?fit=max&w=120",
+   "director": "Mario Monicelli",
+   "cast": "Mariangela Melato, Delphine Seyrig, Aurore Clément, Lou Castel, Alfonso Gatto.",
+   "year": 1976,
+   "runtime": 108,
+   "spoken": "Italienisch",
+   "synopsis": "Die radikalisierte, bewaffnete Linke war zu einem nicht geringen Teil im Bürgertum – der Mittel- und Oberschicht – verwurzelt (man erinnere sich an Pasolinis Worte zu den demonstrierenden Studenten und den Polizisten). Natalia Ginzburgs 1973 erstveröffentlichter Briefroman (mit konventionellen narrativen Einschüben) Caro Michele gilt als das erste bedeutende Werk der italienischen Literatur, das sich mit diesem Phänomen beschäftigte und auch zu einer Art Modell für spätere Versuche zum Thema wurde. Interessant ist dabei, dass der Roman einen Blick nach innen wirft, in das Drama einer Familie, die um den Zusammenhalt ringt, mit ebenjenem Michele als abwesendem, in der Fremde sterbenden Ansprechpartner für alle – während Ginzburg selbst sich zu einer der exponiertesten politischen Persönlichkeiten der Epoche entwickelte. Monicelli scheint eine starke Nähe zu ihr gespürt zu haben – zumindest wurde Caro Michele zu einem der einfühlsamsten wie zerbrechlichsten Werke seines Schaffens. (O.M.)",
+   "imdb": "tt0074284",
+   "rating": 6.3,
+   "votes": 276,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "score": 2
   },
   {
    "slug": "casablanca",
@@ -811,27 +832,6 @@
     "Music"
    ],
    "score": 0
-  },
-  {
-   "slug": "chungking-express",
-   "title": "Chungking Express",
-   "url": "https://nonstopkino.at/movies/chungking-express/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/de1bc94a-c0de-49c9-8731-d83da78971a9.jpg?fit=max&w=120",
-   "director": "Wong Kar-wai",
-   "cast": "Takeshi Kaneshiro, Brigitte Lin, Tony Leung, Faye Wong, Valerie Chow u.a.",
-   "year": 1994,
-   "runtime": 102,
-   "spoken": "Chinesisch",
-   "synopsis": "Eine traumhaft-stylische Auseinandersetzung mit Liebe und Einsamkeit im nie schlafenden Hongkong. Mein liebster Wong Kar-Wai Film.",
-   "imdb": "tt0109424",
-   "rating": 7.9,
-   "votes": 115810,
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "score": 58
   },
   {
    "slug": "classic-sneak",
@@ -1300,26 +1300,6 @@
    "score": 1
   },
   {
-   "slug": "die-hard-stirb-langsam",
-   "title": "Die Hard – Stirb langsam",
-   "url": "https://nonstopkino.at/movies/die-hard-stirb-langsam/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/ed2dcd5d-6d5a-45a4-b84a-29fa23d68492.jpg?fit=max&w=120",
-   "director": "JOHN MCTIERNAN",
-   "cast": "BRUCE WILLIS, ALAN RICKMAN UVM.",
-   "year": 1988,
-   "runtime": 132,
-   "spoken": "Englisch",
-   "synopsis": "Der toughe New Yorker Polizist John McClane (Bruce Willis in der Rolle seines Lebens) fährt zum Weihnachtsfest nach Kalifornien, um sich dort mit seiner Frau, die bei einem japanischen Konzern Karriere gemacht hat, zu versöhnen. Als er in dem riesigen Bürohaus ankommt und sich gerade im Waschraum frischmacht, stürmen dreißig schwerbewaffnete Gangster, die es auf die Wertpapiere des Konzerns abgesehen haben, das Gebäude und riegeln es hermetisch ab.",
-   "imdb": "tt0095016",
-   "rating": 8.2,
-   "votes": 1049894,
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "score": 98
-  },
-  {
    "slug": "die-lieben-eltern",
    "title": "Die lieben Eltern",
    "url": "https://nonstopkino.at/movies/die-lieben-eltern/",
@@ -1434,25 +1414,36 @@
    "score": 81
   },
   {
-   "slug": "dishonored",
-   "title": "Dishonored",
-   "url": "https://nonstopkino.at/movies/dishonored/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/c1839d1b-843f-486f-8dc8-e6e110c71124.jpeg?fit=max&w=120",
-   "director": "Josef von Sternbergn",
-   "cast": "Marlene Dietrich, Victor McLaglen, Gustav von Seyffertitz, Warner Oland, Lew Cody, Barry Norton",
-   "year": 1931,
-   "runtime": 91,
-   "spoken": "Englisch",
-   "synopsis": "Eine in Leder gekleidete, am Flügel rhapsodierende einstige Sexarbeiterin findet als Geheimagentin eine neue Leidenschaft. Ihre Mission führt sie an die russische Front und in eine Amour fou voll Trugzauber und Taktieren. Dabei dient die Handlung rein dem Zweck, die Szenerie zu einem traumhaften Delirium zu verdichten. Die Kamera malt Figuren über persönliche Abstraktionen und begreift sie als Teil ihres Umfelds, während nur ihre Schatten romantische Exzesse erleben. Hier befreit sich Dietrich aus der Befangenheit des Objekts, das sie noch als Lola Lola war, und wird zur emanzipierten Wächterin über die Blicke der Voyeure. Suspense liegt in den Duellen von Angesicht zu Angesicht – zwischen Staatsräson und Leidenschaft wird jeder Blick zum riskanten Spiel auf Leben und Tod. (ll)",
-   "imdb": "tt0021800",
-   "rating": 7.1,
-   "votes": 3684,
+   "slug": "dimmi-che-fai-tutto-per-me-sag-mir-du-machst-alles-fuer-mich",
+   "title": "Dimmi che fai tutto per me (Sag mir, du machst alles für mich)",
+   "url": "https://nonstopkino.at/movies/dimmi-che-fai-tutto-per-me-sag-mir-du-machst-alles-fuer-mich/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/ccc1529f-e0b6-4a52-8d69-d1929c4632a0.png?fit=max&w=120",
+   "director": "Pasquale Festa Campanile",
+   "cast": "Johnny Dorelli, Pamela Villoresi, Jacques Dufilho, Maria Grazia Spina, Andréa Ferréol",
+   "year": 1976,
+   "runtime": 101,
+   "spoken": "Italienisch",
+   "synopsis": "Francesco Salmarani (Johnny Dorelli) ist ein angesehener Arzt in Treviso. Doch mit der Ankunft seines mafiösen Schwiegervaters (Jacques Dufilho) aus Amerika gerät sein Leben schlagartig aus den Fugen. Das Geld geht für eine Villa drauf, Annäherungsversuche bei Mary (Pamela Villoresi), der Haushälterin und Geliebten des Schwiegerpapas, führen zur Entdeckung von versteckten Milliarden. Francescos Plan, seine Probleme durch einen kühnen Raubzug zu lösen, geht spektakulär schief. Autor-Regisseur Pasquale Festa Campanile hat einige der originellsten Komödien des italienischen Kinos inszeniert, sein Genie wurde aber nur in der Heimat und Frankreich richtig gewürdigt. Mit Suso Cecchi D'Amico schrieb er Visconti-Meisterwerke, bevor er sie für eigene Regiearbeiten engagierte – darunter diese Rarität, eine Krimi-Farce, in der Johnny Dorelli bei seinen Missgeschicken erstaunliche Leidensfähigkeit beweist. (C.H.)",
+   "imdb": "tt0157541",
+   "rating": 5.7,
+   "votes": 52,
    "genres": [
-    "Drama",
-    "Romance",
-    "War"
+    "Comedy"
    ],
-   "score": 16
+   "score": 1
+  },
+  {
+   "slug": "domovine-homelands",
+   "title": "Domovine (Homelands)",
+   "url": "https://nonstopkino.at/movies/domovine-homelands/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/a2bf6947-4cc1-4029-b712-f11ae88db9bd.jpeg?fit=max&w=120",
+   "director": "Jelena Maksimović",
+   "cast": "Jelena Angelovski, Trifonas Siapalinis",
+   "year": 2020,
+   "runtime": 63,
+   "spoken": "Serbisch",
+   "synopsis": "Popmusik erklingt in einem Auto – so beginnt Domovine. Lenka, eine junge Frau, kehrt in das Bergdorf ihrer Großmutter zurück – ein Ort, aus dem diese während des Griechischen Bürgerkriegs geflohen war und der der Enkelin nach wie vor fremd ist. Ausgehend von dieser Prämisse entfaltet sich Domovine als Roadmovie und Landschaftsfilm, der Lenkas Rückkehr durch ihre ungewöhnliche Rolle als Touristin einrahmt und mit trockenem Humor beobachtet. Die Straße führt zu einem Skigebiet in einer Region, in der einst Massenmorde verübt wurden. Zwischen Schweigen und Zeugnis lässt Maksimović die idyllisch verschneiten Bergdörfer das Ausmaß der dort verübten Gewalt verschleiern und zeigt, dass unter der alltäglichen Gegenwart die vererbte Gewalt der Vergangenheit liegt. Domovine bedeutet Heimat und bezeichnet den Ort, an dem wir uns zu Hause fühlen, unabhängig von den Gesetzen und Regeln eines Staates. Die Ironie dieses Wortes durchzieht jedes Stück Land und jeden Straßenabschnitt. (T.S.)",
+   "score": null
   },
   {
    "slug": "donnie-darko",
@@ -1595,26 +1586,6 @@
    "score": 77
   },
   {
-   "slug": "eia-joulud-tondikakul-weihnachten-im-zaubereulenwald",
-   "title": "Weihnachten im Zaubereulenwald (Eia jõulud Tondikakul)",
-   "url": "https://nonstopkino.at/movies/eia-joulud-tondikakul-weihnachten-im-zaubereulenwald/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/aec6d28c-41c8-4169-9c49-5fd52182b4fb.jpeg?fit=max&w=120",
-   "director": "Anu Aun",
-   "cast": "Paula Rits, Siim Oskar Ots, Jaan Rekkor u.a.",
-   "year": 2018,
-   "runtime": 95,
-   "spoken": "Estnisch",
-   "synopsis": "In den Weihnachtsferien wird Eia von ihrer Mutter auf einen Hof in den Wäldern Estlands gebracht, wo sie von zwei benachbarten Familien liebevoll aufgenommen wird. Schnell gewöhnt sich das Mädchen an die neue Umgebung, in der die Menschen noch Menschen und Bäume lebendig sind. Nur langsam entdeckt Eia das Familiengeheimnis, das sie an diesen Ort bindet. Dann trifft die Nachricht ein, dass der Wald um den Hof herum abgeholzt werden soll. Die Tiere und Pflanzen, die dort leben, würden verschwinden und das Glück seiner Bewohner zerstört. Das Blatt wendet sich, als Eia die Feder einer großen Graueule findet. Ein herzerwärmendes Märchen über Menschen aus drei Generationen, die sich in Liebe, Freundschaft und dem gemeinsamen Ziel, die Natur um sich herum zu retten, verbunden fühlen.",
-   "imdb": "tt9261284",
-   "rating": 7.3,
-   "votes": 671,
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "score": 0
-  },
-  {
    "slug": "ein-tag-ohne-frauen",
    "title": "Ein Tag ohne Frauen",
    "url": "https://nonstopkino.at/movies/ein-tag-ohne-frauen/",
@@ -1725,6 +1696,27 @@
     "Drama"
    ],
    "score": 0
+  },
+  {
+   "slug": "estate-violenta-wilder-sommer",
+   "title": "Estate violenta (Wilder Sommer)",
+   "url": "https://nonstopkino.at/movies/estate-violenta-wilder-sommer/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/c1b5c7b7-eb22-4542-b734-201e0936c44f.jpeg?fit=max&w=120",
+   "director": "Valerio Zurlini",
+   "cast": "Eleonora Rossi Drago, Jean-Louis Trintignant, Jacqueline Sassard, Lilla Brignone, Raf Mattioli",
+   "year": 1959,
+   "runtime": 97,
+   "spoken": "Italienisch",
+   "synopsis": "Riccione, der lange Sommer von 1943. Carlo Caremoli, der Sohn eines Altvorderen der faschistischen Bewegung, verliebt sich in Roberta Parmesan, die Witwe eines Kriegshelden. Die Tage vergehen unter ständig gleißender Sonne. Roberta weiß mit den Avancen des so viel jüngeren Mannes zunächst nichts anzufangen, fühlt sich aber dennoch zu ihm hingezogen, vielleicht, weil seine Liebe ihr einen Weg eröffnet: raus aus der stickigen Enge eines Daseins, das sich allein um die Erinnerung an den vaterländischen Opfertod des Gatten zu drehen scheint. Der Zusammenbruch des Faschismus könnte zu ihrem Aufbruch werden in ein neues Leben. Die heißen Strandtage mit ihrem Weiß, das alle Konturen in Schemen verwandelt. Das opake Schwarz der Abende, hier und da vom Leuchten der Lampions punktiert. Schattenparanoia in der Nacht des 25. Juli, der Absetzung Mussolinis. Über all dem: die muffige Leichtigkeit der Adria-Badeorte zwischen Rimini und Pesaro, eine Landschaft, die viele Protagonisten Zurlinis schlucken wird. (O.M.)",
+   "imdb": "tt0052786",
+   "rating": 7.3,
+   "votes": 2246,
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "score": 5
   },
   {
    "slug": "eternity",
@@ -1912,6 +1904,84 @@
    "score": 30
   },
   {
+   "slug": "filme-von-linda-christanell-1978-95",
+   "title": "Filme von Linda Christanell – Programm 4",
+   "url": "https://nonstopkino.at/movies/filme-von-linda-christanell-1978-95/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/87e55f88-cdc6-443b-8c96-2797a5ceb3f0.jpeg?fit=max&w=120",
+   "director": "Linda Christanell",
+   "cast": "",
+   "year": null,
+   "runtime": 71,
+   "spoken": "",
+   "synopsis": "Programm 4 Change Linda Christanell, AT 1978. DCP (von Super 8), sw, 1 min Überlagerungen Linda Christanell, AT 1978. DCP (von Super 8), sw, 1 min Anna Linda Christanell, AT 1981. Buch, Kamera, Schnitt: Linda Christanell; Darstellerin, Stimme: Anna Rheinsberg; Mitarbeit: Doris Lötsch. 16mm, Farbe, 40 min Home Linda Christanell, AT 1984. 16mm, Farbe, 8 min Moving Picture Linda Christanell, AT 1995. 16mm, Farbe, 11 min Rouge et noir Linda Christanell, AT 1993. Buch, Kamera, Schnitt: Linda Christanell; Mitarbeit: Gabriele Szekatsch. 16mm, Farbe, 10 min In ihren frühen Kurzfilmen untersucht Linda Christanell ein von ihr gefertigtes Textilobjekt, eine zweigeteilte Leinenkugel, poetisch mit der Kamera. Anna emanzipiert seine Protagonistin aus althergebrachten Rollenklischees, indem diese ironisch gebrochen und von den faszinierenden Objektarrangements der Künstlerin ad absurdum geführt werden. In Home ist die Filmemacherin auf Reisen, Bilder aus dem Zugfenster zeigen die Landschaft wie auf einer Leinwand, in Bewegung und teils bis zur Unkenntlichkeit abstrahiert. Moving Picture verschmilzt Stadtansichten auf der Filmemulsion zu unwirklichen Orten, der Schnee fällt nach oben und das Gesicht der jungen Barbara Stanwyck flackert überlebensgroß über Hauswände: Kino als Übergangsraum. Ein mit rätselhaften Gegenständen gedeckter Tisch samt umgestürztem Rotweinglas lässt in Rouge et noir ein Fest vermuten. Oder ist es doch ein geheimnisvolles Ritual? Eine Frau, der einzige Gast, widmet sich mit vollem Körpereinsatz einem üppigen Dessert: \"Ah, that's me – good bye\". (A.P.)",
+   "score": null
+  },
+  {
+   "slug": "filme-von-linda-christanell-1979-2002",
+   "title": "Filme von Linda Christanell – Programm 1",
+   "url": "https://nonstopkino.at/movies/filme-von-linda-christanell-1979-2002/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/a038588a-9edd-45b8-abe3-7003d7354cd8.jpeg?fit=max&w=120",
+   "director": "Linda Christanell",
+   "cast": "",
+   "year": null,
+   "runtime": 72,
+   "spoken": "",
+   "synopsis": "Programm 1 Es war ein merkwürdiger Tag Linda Christanell, AT 1979. 16mm, sw, 8 min Meomsa Linda Christanell, AT 1988; Drehbuch, Kamera, Schnitt: Linda Christanell Texte: Friederike Mayröcker; Musik: Anestis Logothetis; Darsteller*innen: Martina Schmidt; Stimme: Libgart Schwarz. 16mm, Farbe, 42 min Picture Again Linda Christanell, AT 2002. 16mm, Farbe, 10 min Carrousel deux Linda Christanell, AT 2000; Musik: Dietmar Schipek. 16mm, Farbe, 7 min Zu Beginn des Programms eine spielerische Versuchsanordnung mit dem eigenen Porträt. Meomsa assoziiert Bilder zu Texten von Friederike Mayröcker, gesprochen von Libgart Schwarz. In einer nächtlichen Stadtszenerie sind die Worte \"Kino\" und \"Sex\" in Neonschrift zu lesen, sie stehen emblematisch für den erotischen Raum, der sich zwischen den Kompositionen fetischartiger Gegenstände und der Protagonistin aufspannt. In Picture Again schreibt sich Barbara Stanwyck (wie schon in Moving Picture, diesmal mit einer Szene aus Billy Wilders Double Indemnity) in den filmischen Raum ein, den Christanell aus irisierenden Mehrfachbelichtungen zusammensetzt und damit die Magie des Kinos mehrfach reflektiert. Carrousel deux schließlich arbeitet mit künstlerischen Zersetzungsmethoden und stellt mit Jacques Prévert die Frage nach der (Un-)Möglichkeit der Liebe. (A.P.)",
+   "score": null
+  },
+  {
+   "slug": "filme-von-linda-christanell-programm-2",
+   "title": "Filme von Linda Christanell – Programm 2",
+   "url": "https://nonstopkino.at/movies/filme-von-linda-christanell-programm-2/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/1f4f64af-c46e-46d9-a54f-5d06e4c0a513.jpeg?fit=max&w=120",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": 48,
+   "spoken": "",
+   "synopsis": "Programm 2 Licht- und Schattenberührungen Linda Christanell, AT 1978. DCP (von Super 8), sw, 3 min Federgesteck Linda Christanell, AT 1984. 16mm, Farbe, 3 min Zum Geburtstag Linda Christanell, AT 1985. 16mm, Farbe, 5 min Fingerhäute Linda Christanell, AT 1975. DCP (von Super 8), Farbe, 9 min Der Schlüsselbund Linda Christanell, AT 1984. DCP (von Super 8), Farbe, 16 min Film Nr. 5 Linda Christanell, AT 1985. 16mm, Farbe, 10 min Schatten Linda Christanell, AT 1978. DCP (von Super 8), sw, 2 min Zwei frühe Kurzfilme rahmen dieses Programm, in denen Linda Christanell mit dem Hell-Dunkel-Prinzip des Kinoapparates spielerisch experimentiert. Im Fokus: textile Objekte, deren Haptik sie ins Visuelle übersetzt. Das Taktile spielt auch in den anderen Filmen eine Rolle: von der Fetischisierung der Schmuckgegenstände in Federgesteck, die die Kamera förmlich abtastet, über die collageartige Verknüpfung von Schmerz und Erotik in Zum Geburtstag oder die in Fächer gekleideten Finger in Fingerhäute bis zur Hand, die den Schlüsselbund fasst, und zur rosa Spitze in Film Nr. 5, die den Hintergrund für ein weiteres Christanell'sches Fetischarrangement bildet, das man gern berühren möchte. (A.P.)",
+   "score": null
+  },
+  {
+   "slug": "filme-von-linda-christanell-programm-3",
+   "title": "Filme von Linda Christanell – Programm 3",
+   "url": "https://nonstopkino.at/movies/filme-von-linda-christanell-programm-3/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/4d6b106b-669c-4a4a-b5be-6bf633ace588.jpeg?fit=max&w=120",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": 55,
+   "spoken": "",
+   "synopsis": "Programm 3 Carrousel Linda Christanell, AT 1998. 16mm, Farbe, 7 min For You Linda Christanell, AT 1984. 16mm, Farbe und sw, 9 min Fingerfächer Linda Christanell, AT 1975/1982. 16mm, sw, 11 min Ende – Film (NS-Trilogie I) Linda Christanell, AT 1996. 16mm, Farbe und sw, 5 min Gefühl Kazet (NS-Trilogie II) Linda Christanell, AT 1997. 16mm, Farbe, 14 min Wunschkonzert (NS-Trilogie III) Linda Christanell, AT 1998. 16mm, Farbe und sw, 9 min Ein sich umarmendes Paar auf einer alten Fotografie dreht sich in Carrousel wie eine Schallplatte, Überblendungen irrlichtern übers vermeintliche Glück. In For You und Fingerfächer sorgen Hutnadeln für Irritationsmomente: Schmuck oder Waffe? In der NS-Trilogie begibt sich die Filmemacherin auf Spurensuche, indem sie Ton- und Bildfundstücke sowie Artefakte aus dem eigenen Familienfundus künstlerisch bearbeitet und Symbole sowie Duktus des nationalsozialistischen Vernichtungsregimes seziert. Ende – Film zerhackt dabei die Sprache der Nationalsozialisten, sodass die Essenz des Terrors schmerzhaft hervortritt. Mit Gefühl Kazet und Wunschkonzert öffnet Christanell ein Assoziationsfeld, das die politische Lage in Österreich um das Jahr 2000 antizipiert. (A.P.)",
+   "score": null
+  },
+  {
+   "slug": "filme-von-linda-christanell-programm-5",
+   "title": "Filme von Linda Christanell – Programm 5",
+   "url": "https://nonstopkino.at/movies/filme-von-linda-christanell-programm-5/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/f2139973-2127-46df-b50a-551fd4f0a771.jpeg?fit=max&w=120",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": 47,
+   "spoken": "",
+   "synopsis": "Programm 5 Objektassoziationen Renate Bertlmann, Linda Christanell / BC–Kollektiv, AT 1976. DCP (von Super 8), Farbe, 49 min Double 8 Christiana Perschon, AT 2016. DCP (von 8mm), sw, 3 min In Linda Christanells Arbeitsbiografie hat die Zusammenarbeit mit anderen Künstlerinnen einen festen Platz. Dieses Programm vereint eine frühe und eine späte filmische Kooperation. Renate Bertlmann und Christanell gründeten 1975 das BC-Kollektiv, nachdem sie sich bei Protesten von Künstlerinnen gegen ihre Diskriminierung kennengelernt hatten. Ihr filmisches Experiment Objektassoziationen entstand mit zwei Super-8-Kameras, mit denen sie Kunstobjekte (wie Fingerfächer, Textil- und Schnullerobjekte) und ihre eigenen Körper miteinander in Filmaktion bringen. Für Double 8 lud die Filmemacherin Christiana Perschon Linda Christanell zu einem gemeinsamen Filmprojekt ein: \"Die Form dieses Zusammenspiels wird durch das analoge Filmformat Doppel 8 bestimmt, indem Filmrollen und Kameras getauscht werden. In der Geste des gegenseitigen Filmens entstehen Bilder im Blick der Anderen.\" Die zwei Filmrollen werden nebeneinander als Split Screen projiziert und variieren Christanells und Perschons Leitthema der Blickverhältnisse im Kino. (A.P.)",
+   "score": null
+  },
+  {
+   "slug": "filme-von-linda-christanell-programm-6",
+   "title": "Filme von Linda Christanell – Programm 6",
+   "url": "https://nonstopkino.at/movies/filme-von-linda-christanell-programm-6/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/0cc7d1a3-32cd-480d-9ae7-12a184633f09.jpeg?fit=max&w=120",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": 47,
+   "spoken": "",
+   "synopsis": "Programm 6 Durchblicke Linda Christanell, AT 1978. DCP (von Super 8), Farbe, 6 min Bewegung Linda Christanell, AT 1976. DCP (von Super 8), Farbe, 3 min All Can Become a Rose Linda Christanell, AT 1992. 16mm, Farbe, 7 min My Moviestar Linda Christanell, AT 1993; Drehbuch, Kamera, Schnitt: Linda Christanell; Mitarbeit: Gabriele Szekatsch. 16mm, Farbe, 11 min Movement In the Inside of My Left Hand Linda Christanell, AT 1978. DCP (von Super 8), sw, 7 min Aline Carola Linda Christanell, AT 1990. 16mm, Farbe, 7 min A Rose Is a Rose Linda Christanell, AT 2002; Texte: Friederike Mayröcker; Musik: Anestis Logothetis; Darsteller*innen: Martina Schmidt; Stimme: Libgart Schwarz. 16mm, Farbe, 6 min Durchblicke dokumentiert eine feministisch-künstlerische Aktion der Frauenbewegung der 1970er Jahre, die den Kampf um Gleichberechtigung auch mit den Mitteln der Kunst ausgefochten hat. Christanell überträgt ihre Performance- und Objektkunst in den filmischen Raum (Bewegung, Movement In the Inside of My Left Hand) und dekonstruiert Rollenzuschreibungen mit Humor und Lust an der Umdeutung, wenn etwa eine Pistole auf das Wort \"sexy\" zielt (All Can Become a Rose), eine Frau ein Messer zwischen den Zähnen hält (My Moviestar), High Heels ein Eigenleben entwickeln (Aline Carola) oder die Blume der Liebe mit rohem Fleisch verschmilzt (A Rose Is a Rose). (A.P.)",
+   "score": null
+  },
+  {
    "slug": "fjord",
    "title": "Fjord",
    "url": "https://nonstopkino.at/movies/fjord/",
@@ -2092,6 +2162,27 @@
    "score": 61
   },
   {
+   "slug": "hamnet",
+   "title": "Hamnet",
+   "url": "https://nonstopkino.at/movies/hamnet/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/3c1c2c08-1b36-4499-81b0-d9c7843fb0ea.jpg?fit=max&w=120",
+   "director": "Chloé Zhao",
+   "cast": "Jessie Buckley, Paul Mescal, Emily Watson, Joe Alwyn, Jacobi Jupe, Olivia Lynes u.a.",
+   "year": 2025,
+   "runtime": 125,
+   "spoken": "Englisch",
+   "synopsis": "Mit HAMNET kehrt Oscar®-Gewinnerin Chloé Zhao auf die große Leinwand zurück. In der Verfilmung des gefeierten Romans von Maggie O’Farrell, die gemeinsam mit Zhao auch das Drehbuch verfasste, wird die Geschichte von William Shakespeares Familie erzählt. Aus Sicht seiner empfindsamen Frau Agnes erlebt man, wie sie sich in den großen Barden verliebt und die beiden ein gemeinsames Leben planen. Als ihr einziger Sohn Hamnet im Alter von elf Jahren durch die Pest ums Leben kommt, droht ihre große Liebe zu ersticken. Mitten in dieser furchtbaren persönlichen Tragödie beginnt Shakespeare in tiefer Verzweiflung und Trauer, „Hamlet“ zu schreiben, eines der großen Dramen der Literaturgeschichte. Der titelgebende Roman von Maggie O’Farrell wurde 2020 veröffentlicht, erhielt euphorischen Kritiken und gewann den britischen Women’s Prize for Fiction sowie den amerikanischen National Book Critics Circle Award. Produziert wurde HAMNET von Liza Marshall, Pippa Harris und Nicolas Gonda sowie von den beiden legendären Oscar®-Gewinnern Sam Mendes und Steven Spielberg. Chloé Zhao konnte ein fantastisches Ensemble für ihren Film gewinnen, der in Telluride Weltpremiere feierte und auf dem Toronto International Film Festival 2025 mit dem renommierten Publikumspreis ausgezeichnet wurde. In den Hauptrollen von HAMNET spielen die eindrucksvolle Jessie Buckley (Frau im Dunkel, Die Aussprache) und Gladiator-Star Paul Mescal (All of Us Strangers). An ihrer Seite sieht man unter anderem Emily Watson (Breaking the Waves, Dune: Prophecy) und Joe Alwyn (The Favourite – Intrigen und Irrsinn, Der Brutalist).",
+   "imdb": "tt14905854",
+   "rating": 7.8,
+   "votes": 145426,
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "score": 65
+  },
+  {
    "slug": "hard-boiled",
    "title": "Hard Boiled",
    "url": "https://nonstopkino.at/movies/hard-boiled/",
@@ -2133,6 +2224,38 @@
    "score": 8
   },
   {
+   "slug": "heiyiren-man-in-black",
+   "title": "Hēiyīrén (Man in Black)",
+   "url": "https://nonstopkino.at/movies/heiyiren-man-in-black/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/3772da48-9779-4ec2-bff1-723edaa10f22.jpeg?fit=max&w=120",
+   "director": "Wang Bing",
+   "cast": "Wang Xilin",
+   "year": 2023,
+   "runtime": 60,
+   "spoken": "Chinesisch",
+   "synopsis": "Laut Freud wiederholt sich das, woran man sich nicht erinnern kann – eine Wunde, die unbewusst auf andere Weise nachgestellt wird: der Mechanismus des libidinösen Triebs, der eine Rückkehr an den Ort des eigenen Untergangs vorantreibt. Die Kulturrevolution in China war eine solche Wiederholung, die die Grausamkeit des chinesischen Bürgerkriegs mit anderen Mitteln unter dem Deckmantel einer scheinbar gerechten Ideologie massenhaft reproduzierte. Wang Bings Man in Black ist ein bis auf sein kahles Gerüst dekonstruiertes Roadmovie: ein Fahrer ohne Straße. Ein individuelles Zeugnis, inszeniert als bloßer Monolog, trägt den gesamten Film. Die Reise ist auf eine Stimme und einen Körper verdichtet: Der 86-jährige Komponist Wang Xilin spielt die Partitur seines offengelegten Lebens, nackt auf der Bühne des Théâtre des Bouffes du Nord in Paris, vor dem Hintergrund der anhaltenden Verzerrungen dieser Geschichte. Der \"Fahrer\" lebt hier in einem Akt der Parrhesia weiter, sein Körper wird zu einem Ort der Rückkehr, der sich an das erinnert, was der Staat wiederholt, und dessen Geschichte des Vergessens anklagt. (T.S.)",
+   "imdb": "tt27502265",
+   "rating": 7.0,
+   "votes": 209,
+   "genres": [
+    "Documentary"
+   ],
+   "score": 0
+  },
+  {
+   "slug": "herr-schmidt-von-der-gestapo-filmische-dokumentation-einer-beamtenkarriere",
+   "title": "Herr Schmidt von der Gestapo – Filmische Dokumentation einer Beamtenkarriere",
+   "url": "https://nonstopkino.at/movies/herr-schmidt-von-der-gestapo-filmische-dokumentation-einer-beamtenkarriere/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/ed6cc69b-beac-40f9-b718-3335834d8793.jpeg?fit=max&w=120",
+   "director": "Róża Berger-Fiedler",
+   "cast": "[object Object]",
+   "year": 1989,
+   "runtime": 107,
+   "spoken": "Deutsch",
+   "synopsis": "\"Ein erschreckendes, unerhörtes Dokument über die 'Aktivitäten' eines nie identifizierten Gestapomannes anhand seines Fotoalbums, das auf dem Rückzug in Warschau zurückgelassen wurde\", schreibt Amos Vogel 1974 in seinem Buch Film als subversive Kunst über den polnischen Kurzfilm Der Alltag des Gestapomannes Schmidt. Erst 1986 wird er entdeckt und verhaftet: Henry Schmidt war mit Weltkriegsende untergetaucht und lebte jahrzehntelang unentdeckt in der DDR, wo er sogar als Aktivist der sozialistischen Arbeit ausgezeichnet wurde. Die anschließende Gerichtsverhandlung gegen den \"Eichmann von Dresden\" kann die jüdische Filmemacherin Róża Berger-Fiedler mitfilmen, weil Schmidt seine Erlaubnis gibt. Es entsteht ein einzigartiges und erschreckendes Dokument über den Strafprozess gegen einen berüchtigten Schreibtischtäter. Der beflissene Kleinbürger als williger Bürokrat eines mörderischen Regimes. (C.H.)",
+   "score": null
+  },
+  {
    "slug": "histoires-paralleles-parallele-leben",
    "title": "Parallele Leben (Histoires paralléles)",
    "url": "https://nonstopkino.at/movies/histoires-paralleles-parallele-leben/",
@@ -2152,27 +2275,6 @@
     "Thriller"
    ],
    "score": 27
-  },
-  {
-   "slug": "holiday-inn",
-   "title": "Holiday Inn",
-   "url": "https://nonstopkino.at/movies/holiday-inn/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/57c30624-52c9-4358-ac15-ae5c365845fa.jpeg?fit=max&w=120",
-   "director": "Mark Sandrich",
-   "cast": "Bing Crosby, Fred Astaire, Marjorie Reynolds, Virginia Dale, Walter Abel",
-   "year": 1942,
-   "runtime": 100,
-   "spoken": "Englisch",
-   "synopsis": "Jim Hardy (Bing Crosby) hat genug vom Showgeschäft. Statt auf den Bühnen des Landes aufzutreten, möchte er seine Tage lieber fernab des Großstadttrubels auf einer Farm verbringen. Der Plan geht ungefähr so gut auf wie die meisten Neujahrsvorsätze. Gemeinsam mit seiner neuen Partnerin Linda Mason (Marjorie Reynolds) eröffnet er als Kompromisslösung das Holiday Inn, einen Nachtclub, der ausschließlich an Feiertagen seine Türen öffnet. Von Weihnachten über Silvester bis zum Independence Day hangelt sich die Geschichte durch den amerikanischen Festkalender und liefert den perfekten Vorwand für Musiknummern, Tanzszenen und romantische Verwicklungen. Zusätzliche Unruhe (und Swing) bringt Jim Hardys ehemaliger Bühnenpartner Ted Hanover (Fred Astaire) ins Geschehen, der nicht nur geschäftliche Interessen verfolgt, sondern auch ein Auge auf Linda geworfen hat. Weihnachten mag das Fest der (Nächsten-)Liebe sein, Konkurrenz belebt aber bekanntlich das Geschäft.",
-   "imdb": "tt0034862",
-   "rating": 7.3,
-   "votes": 20122,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music"
-   ],
-   "score": 29
   },
   {
    "slug": "holy-smoke",
@@ -2278,6 +2380,124 @@
    "score": 29
   },
   {
+   "slug": "i-magliari-auf-st-pauli-ist-der-teufel-los",
+   "title": "I magliari (Auf St. Pauli ist der Teufel los)",
+   "url": "https://nonstopkino.at/movies/i-magliari-auf-st-pauli-ist-der-teufel-los/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/4bbe4cc5-dcb6-4e9d-9cda-8fbbab933c4c.jpeg?fit=max&w=120",
+   "director": "Francesco Rosi",
+   "cast": "Alberto Sordi, Renato Salvatori, Belinda Lee, Jacqueline Vandal, Nino Vingelli, Aldo Giuffrè",
+   "year": 1959,
+   "runtime": 121,
+   "spoken": "Italienisch",
+   "synopsis": "Der Lockruf des westdeutschen Wirtschaftswunders hat den arbeitslosen Toskaner Mario Balducci (Renato Salvatori) nach Hannover gebracht, wo er vergeblich nach Arbeit sucht. Zufällig lernt er einen Römer mit dem Spitznamen \"Totonno\" (Alberto Sordi) kennen, der Wortführer einer neapolitanischen Hausiererbande ist: Die sogenannten \"Magliari\" drehen Deutschen minderwertige Stoffe um überteuertes Geld an. In Hamburg will Totonno absahnen, doch Mario verliebt sich in Paula (Belinda Lee), die Frau des deutschen Geschäftspartners ... Eine großartige Milieustudie, bei der Francesco Rosi satirische Funken aus dem Kontrast zwischen tristem Gastarbeiterdasein und dem ausgelassenen Nachtleben um Hamburgs Rotlichtviertel schlägt, wobei Sordis brillante Interpretation der humoristischen wie dramatischen Aspekte einer Betrügerexistenz herausragt. Der komödiantische Tonfall verwirrte damals die Kritik, erst später erkannte man in I magliari Rosis erstes Hauptwerk. (C.H.)",
+   "imdb": "tt0053032",
+   "rating": 6.7,
+   "votes": 672,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "score": 0
+  },
+  {
+   "slug": "i-soliti-ignoti",
+   "title": "I Soliti Ignoti",
+   "url": "https://nonstopkino.at/movies/i-soliti-ignoti/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/d378599a-f09b-4ffa-91af-149b175cd531.jpg?fit=max&w=120",
+   "director": "Mario Monicelli",
+   "cast": "VITTORIO GASSMAN, MARCELLO MASTROIANNI, TOTÒ, RENATO SALVATORI, CLAUDIA CARDINALE",
+   "year": 1958,
+   "runtime": 107,
+   "spoken": "",
+   "synopsis": "Fünf Möchtegern-Kleinkriminelle haben einen Plan: Um endlich ihre finanziellen Sorgen loszuwerden, wollen sie den Geldschrank in einer Pfandleihe knacken. Doch das ist leichter gesagt als getan – denn von Einbruch hat das Quintett so gar keine Ahnung. Richten soll’s ein erfahrener Safe-Knacker, doch da ist ja auch noch eine Handvoll hübscher Damen, die sie immer wieder von ihrer Aufgabe ablenkt. Kurzum: Es geht schief, was schief gehen kann … Ein Hauch von Neorealismus trifft auf commedia all’italiana (als deren Grund- und Meilenstein der Film gilt) – und in Mario Monicellis burleskem Kinospaß Komikerlegende Totò auf eine ganze Reihe zukünftiger Schauspielstars: Filmgeschichte in the making also, und zwar von der vergnüglich-lehrreichen Sorte. (Florian Widegger)",
+   "imdb": "tt0052216",
+   "rating": 7.9,
+   "votes": 13243,
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "score": 24
+  },
+  {
+   "slug": "i-vinti-kinder-unserer-zeit",
+   "title": "I vinti (Kinder unserer Zeit)",
+   "url": "https://nonstopkino.at/movies/i-vinti-kinder-unserer-zeit/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/aea8697f-e2c7-43c0-959c-faafb1f99868.jpeg?fit=max&w=120",
+   "director": "Michelangelo Antonioni",
+   "cast": "Patrick Barr, Fay Compton, Franco Interlenghi, Anna Maria Ferrero, Jean-Pierre Mocky, Etchika Choureau",
+   "year": 1953,
+   "runtime": 110,
+   "spoken": "Italienisch, Englisch, Französisch",
+   "synopsis": "Antonionis zweiter Film wird wegen Zensurproblemen geändert. Dennoch ist I vinti ein eindrucksvolles zeitgenössisches Dokument des Existenzialismus, die Absurdität seiner Bluttaten derjenigen von Camus' Der Fremde verwandt. Drei getrennte Episoden schildern sinnlose Morde in Europa, in der englischen sind schon Spurenelemente von Blow Up zu entdecken. Ein italienischer Bürgersohn wird beim Schmuggeln ertappt und erschießt einen Brückenwächter, ein Ausflug französischer Schüler endet im Mord an einem Klassenkameraden, ein junger Engländer tötet eine Frau, um die Geschichte exklusiv an eine Zeitung zu verkaufen. Zu den Handelnden geht Antonioni hier auf noch größere Distanz als sonst: Das verdankt sich vor allem seiner später zur Vollendung gebrachten prägnanten Methodik, sie zu Landschaften in Beziehung zu setzen, ohne zu psychologisieren. (C.H.)",
+   "imdb": "tt0045294",
+   "rating": 6.5,
+   "votes": 1272,
+   "genres": [
+    "Drama"
+   ],
+   "score": 16
+  },
+  {
+   "slug": "il-gattopardo-der-leopard",
+   "title": "Il gattopardo (Der Leopard)",
+   "url": "https://nonstopkino.at/movies/il-gattopardo-der-leopard/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/8f9deea9-7d3f-4ffd-918a-f3bcd965423f.jpeg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Burt Lancaster, Claudia Cardinale, Alain Delon, Paolo Stoppa, Serge Reggiani",
+   "year": 1963,
+   "runtime": 184,
+   "spoken": "Italienisch",
+   "synopsis": "Luchino Visconti am Zenit. Der Abgesang einer Klasse, einer Ära, die weichen muss. In getragener Ruhe und mit sublimer Scharfsicht entwirft Viscontis beherrschte Sprache des Realismus ein episches Gemälde des Adels zur Zeit des Risorgimento, seiner Pracht und Brüchigkeit, Ermattung und Korruption beim Versuch des Überlebens. Schwebende Langsamkeit der Kamerafahrten und Tiefenschärfe auf Räume in farbigen Schatten. Aus tausend Details und prächtigen Nichtigkeiten entsteht das Fresko, die Wiedergeburt und Vision einer Epoche. Abtritt des Adels, Mesalliance mit dem Neuen, das keinen Fortschritt bringen wird – dem vor Vulgarität strotzenden, heuchlerisch liberalen Besitzbürgertum. Die Welt gesehen mit den Augen eines so stolzen wie müden Mannes. Die glorreiche finale Ballsequenz ist ein Vanitas-Rausch, ein Todestanz in nicht enden wollender Schönheit. Der ganze Film, so das Alter Ego des Fürsten Salina, der \"rote Herzog\" Visconti, werde von der Atmosphäre des Todes überlagert. (H.T.)",
+   "imdb": "tt0057091",
+   "rating": 7.9,
+   "votes": 35410,
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "score": 34
+  },
+  {
+   "slug": "il-mio-viaggio-in-italia-my-voyage-to-italy",
+   "title": "Il mio viaggio in Italia / My Voyage to Italy",
+   "url": "https://nonstopkino.at/movies/il-mio-viaggio-in-italia-my-voyage-to-italy/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/5d5de902-c973-4a6d-94cd-58e93694716b.jpeg?fit=max&w=120",
+   "director": "Martin Scorsese",
+   "cast": "[object Object]",
+   "year": 1999,
+   "runtime": 245,
+   "spoken": "Italienisch, Englisch",
+   "synopsis": "Ein Pendant zur epischen Personal Journey with Martin Scorsese through American Movies. Erst im Lauf der Jahre sei ihm klar geworden, dass ihn das italienische Kino mindestens so sehr geprägt habe wie das amerikanische, so der Meister, bevor er anhebt, Autobiografie und Filmgeschichte parallel zu führen: zuerst Homemovies seiner Eltern, seiner Heimat, dann eine Bestandsaufnahme des italienischen Kinos von den dreißiger bis zu den sechziger Jahren, mit Schwerpunkt auf Rossellini, De Sica, Visconti, Fellini und Antonioni. Suso Cecchi D'Amico hat viele der Filme mitgeschrieben und auch den Bogen für Scorsese entworfen, der sich anhand prächtiger Ausschnitte den Geschichten und der Ästhetik widmet, die aus dem Neorealismus entstanden und die er als emotionale Bewältigung der Traumata des Kriegs begreift. Zwischendurch leuchten seine persönlichen Anknüpfungspunkte auf: \"Die letzten sieben Minuten von L'eclisse zeigten uns, dass im Kino alles möglich war.\" (C.H.)",
+   "imdb": "tt0173772",
+   "rating": 8.1,
+   "votes": 3737,
+   "genres": [
+    "Documentary"
+   ],
+   "favorite": true,
+   "score": 62
+  },
+  {
+   "slug": "il-sole-negli-occhi-sonne-in-den-augen",
+   "title": "Il sole negli occhi (Sonne in den Augen)",
+   "url": "https://nonstopkino.at/movies/il-sole-negli-occhi-sonne-in-den-augen/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/35788a30-f072-4f1f-9f0b-9217c4a4f1ac.jpeg?fit=max&w=120",
+   "director": "Antonio Pietrangeli",
+   "cast": "Gabriele Ferzetti, Irene Galter, Scilla Vannucci, Paolo Stoppa",
+   "year": 1953,
+   "runtime": 100,
+   "spoken": "Italienisch",
+   "synopsis": "Celestina zieht in die Stadt, um eine Anstellung zu finden, und arbeitet fortan als Hausmädchen bei einer bessergestellten Familie. Die Größe und Verwinkeltheit der Stadt überfordern Celestina – beim Einkaufen verläuft sie sich, erst mithilfe eines jungen Mannes findet sie ihren Weg. Er heißt Fernando und gefällt ihr immer besser, je häufiger sie ihn trifft. Pietrangeli zeigte gleich in seinem Debüt, was ihn am meisten interessierte, ja faszinierte: Frauen und ihre gesellschaftliche Stellung, soziale Probleme und die damit einhergehenden Vertracktheiten der Gefühle. Dieses Streben nach geerdeter, differenzierter Glaubwürdigkeit war anders, sehr anders als das restliche italienische Kino jener Jahre. Il sole negli occhi hat gestalterisch mit seinen Zeitgenossen noch einiges gemeinsam, doch bei aller Verspieltheit ist er frei von wohlfeilem Pathos: ein ernster, erwachsener Film. (O.M.)",
+   "imdb": "tt0046341",
+   "rating": 7.1,
+   "votes": 274,
+   "genres": [
+    "Drama"
+   ],
+   "score": 0
+  },
+  {
    "slug": "im-schatten-der-traeume",
    "title": "Im Schatten der Träume",
    "url": "https://nonstopkino.at/movies/im-schatten-der-traeume/",
@@ -2297,6 +2517,27 @@
     "Music"
    ],
    "score": 0
+  },
+  {
+   "slug": "infanzia-vocazione-e-prime-esperienze-di-giacomo-casanova-veneziano-kindheit-berufung-und-erste-erlebnisse-des-venezianers-giacomo-casanova",
+   "title": "Infanzia, vocazione e prime esperienze di Giacomo Casanova, veneziano (Kindheit, Berufung und erste Erlebnisse des Venezianers Giacomo Casanova)",
+   "url": "https://nonstopkino.at/movies/infanzia-vocazione-e-prime-esperienze-di-giacomo-casanova-veneziano-kindheit-berufung-und-erste-erlebnisse-des-venezianers-giacomo-casanova/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/10fa9be2-5dab-4838-89ca-e4c915b7adf2.jpeg?fit=max&w=120",
+   "director": "Luigi Comencini",
+   "cast": "Leonard Whiting, Maria Grazia Buccella, Lionel Stander, Raoul Grassilli, Cristina Comencini",
+   "year": 1969,
+   "runtime": 122,
+   "spoken": "Italienisch",
+   "synopsis": "Der Titel sagt schon alles: Zu sehen sind eineinhalb Dekaden aus dem turbulenten Leben eines noch jungen Mannes und einer rasch alternden Stadt, Venedig (mit einem Zwischenspiel in Padua). Eine Zeit, in der Casanova seinen Weg findet, schließlich erkennt, dass nicht die Güter der Herren und ihre Himmel das Seine sind, sondern das Fleisch und die Erde. Wobei Luigi Comencini weniger von als vielmehr durch Casanova erzählt, denn: \"Das wahre Thema des Films sind die Lebensbedingungen, die Sitten, die sozialen Verhältnisse im Venedig des 18. Jahrhunderts. Wir sind Spätromantiker und sehen die Geschichte wie durch einen Nebelschleier, der die frühere Wirklichkeit verdeckt.\" Natürlich ist der Film in all dem auch ein bittersüßer Kommentar zu den Verhältnissen der späten 1960er Jahre, und Comencini findet sich, eigentlich ganz selbstverständlich, auf der Seite der Jugend und der Lust, des Aufbruchs. (O.M.)",
+   "imdb": "tt0064485",
+   "rating": 7.0,
+   "votes": 540,
+   "genres": [
+    "Biography",
+    "Comedy",
+    "History"
+   ],
+   "score": 1
   },
   {
    "slug": "iron-winter",
@@ -2502,6 +2743,19 @@
    "score": null
   },
   {
+   "slug": "kino-fuer-die-kleinsten-verkehrte-welt",
+   "title": "Kino für die Kleinsten: Verkehrte Welt",
+   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-verkehrte-welt/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/39bea736-9bd3-49b9-b3d3-8d106f49fd68.jpg?fit=max&w=120",
+   "director": "Diverse",
+   "cast": "",
+   "year": null,
+   "runtime": 60,
+   "spoken": "Deutsch",
+   "synopsis": "In diesem Programm steht alles Kopf: Klebeband macht sich selbständig, Kinder und Erwachsene tauschen Rollen, ein Mädchen wird zum Pferd. Und wer sagt, Schwimmbäder seien nur für Menschen da? „Verkehrte Welt“ zeigt, wie spannend es ist, wenn Schwerkraft und Ordnung einfach mal Urlaub machen – und das Vertraute im Ungewöhnlichen sichtbar wird. Überraschend, verspielt und voller Bewegung! (Kim Lange)",
+   "score": null
+  },
+  {
    "slug": "kino-fuer-die-kleinsten-vom-huepfem-schlittern-und-hinfallen",
    "title": "Kino für die Kleinsten: Vom Hüpfen, Schlittern und Hinfallen",
    "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-vom-huepfem-schlittern-und-hinfallen/",
@@ -2654,6 +2908,25 @@
    "score": 0
   },
   {
+   "slug": "la-signora-senza-camelie-die-dame-ohne-kamelien",
+   "title": "La signora senza camelie (Die Dame ohne Kamelien)",
+   "url": "https://nonstopkino.at/movies/la-signora-senza-camelie-die-dame-ohne-kamelien/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/b1b8dfc3-231d-43df-9c3f-76bbcb42955a.jpeg?fit=max&w=120",
+   "director": "Michelangelo Antonioni",
+   "cast": "Lucia Bosè, Ivan Desny, Gino Cervi, Andrea Checchi, Alain Cuny.",
+   "year": 1953,
+   "runtime": 102,
+   "spoken": "Italienisch",
+   "synopsis": "Eine Stoffverkäuferin verliert sich zwischen den Stoffen, aus denen die Träume sind: Am Ladentisch entdeckt, steigt sie über Nacht zum Filmsternchen auf. Aber zur Schauspielerin ist sie nicht bestimmt, nur zur signora: Ihr Versuch, im Kunstfach zu reüssieren, scheitert; das Recht auf Selbstbestimmung hat sie durch den Pakt mit der Filmindustrie verwirkt. Als sie am Schluss eine Entscheidung fällt, ist es das endgültige Eingeständnis ihrer Niederlage, der Tausch ihrer Träume gegen ein diffuses \"besseres\" Leben. Aus Publicity-Gründen ein Lächeln auf ihrem Gesicht, die Tränen in den Augen: Lucia Bosès undurchdringliches Antlitz in der Schlusseinstellung als Quintessenz von Antonionis exaktem, satirischem, abwechselnd melodramatischem und distanziertem Blick aufs Filmgeschäft. Er erzählt, auch formal, vom Schachern mit nicht gegeneinander abzuwägenden Werten: Geld gegen Gefühle, Ehrlichkeit gegen Erfolgsbilanz, die Wirklichkeit gegen ihr Wunschbild. (C.H.)",
+   "imdb": "tt0046313",
+   "rating": 7.1,
+   "votes": 2612,
+   "genres": [
+    "Drama"
+   ],
+   "score": 16
+  },
+  {
    "slug": "labyrinth-40th-anniversary",
    "title": "Labyrinth (1986)",
    "url": "https://nonstopkino.at/movies/labyrinth-40th-anniversary/",
@@ -2673,6 +2946,25 @@
     "Fantasy"
    ],
    "score": 42
+  },
+  {
+   "slug": "ladri-di-biciclette",
+   "title": "Bicycle Thieves (Ladri di Biciclette)",
+   "url": "https://nonstopkino.at/movies/ladri-di-biciclette/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/7a464814-0580-42de-a338-ad8348258fed.png?fit=max&w=120",
+   "director": "Vittorio De Sica",
+   "cast": "Lamberto Maggiorani, Enzo Staiola, Lianella Carell, Elena Altieri, Gino Saltamerenda, Giulio Chiari, Vittorio Antonucci, Michele Sakara, Carlo Jachino",
+   "year": 1948,
+   "runtime": 89,
+   "spoken": "Italienisch",
+   "synopsis": "Der arbeitslose Antonio ist überglücklich, als er endlich Arbeit findet, indem er im kriegsgebeutelten Rom Plakate aufhängt. Doch gleich am ersten Tag wird ihm sein Fahrrad gestohlen, das für seine Arbeit unerlässlich ist. Sein Job ist verloren, wenn er den Dieb nicht finden kann. Mit der Hilfe seines Sohnes durchkämmt Antonio die Stadt und sucht verzweifelt nach Gerechtigkeit.",
+   "imdb": "tt0040522",
+   "rating": 8.2,
+   "votes": 194784,
+   "genres": [
+    "Drama"
+   ],
+   "score": 63
   },
   {
    "slug": "lady-in-the-water",
@@ -2714,6 +3006,46 @@
     "Romance"
    ],
    "score": 2
+  },
+  {
+   "slug": "le-amiche-die-freundinnen",
+   "title": "Le amiche (Die Freundinnen)",
+   "url": "https://nonstopkino.at/movies/le-amiche-die-freundinnen/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/64c6c8c8-feef-4153-b624-ea68426f608a.jpeg?fit=max&w=120",
+   "director": "Michelangelo Antonioni",
+   "cast": "Eleonora Rossi Drago, Ettore Manni, Gabriele Ferzetti, Valentina Cortese, Madeleine Fischer",
+   "year": 1955,
+   "runtime": 104,
+   "spoken": "Italienisch",
+   "synopsis": "Ein Suizidversuch zieht die Modistin Clelia in eine Clique der Turiner Gesellschaft. Sie versucht, den Grund der Tat herauszufinden, doch im Wechselspiel von Melancholie und Ennui wird die Ermittlung belanglos: ein klammer Fetzen Mitgefühl in der Eiszeit der Moderne. Mit Le amiche nähert sich Antonioni der ästhetischen Vollendung seines kinematografischen Entwurfs: ein Totentanz von ungemütlich, aber doch beharrlich Lebenden, arrangiert weniger über den Dialog als durch die Choreografie der mise en scène. Acht Hauptfiguren tauchen, quasi gleichberechtigt, durch goldene Käfige und falsche Versprechen von Trost, die von Antonionis erdrückend präziser Kadrierung in eine kalte, schöne Collage unbehauster (Seelen-)Landschaften verwandelt werden. (C.H.)",
+   "imdb": "tt0047821",
+   "rating": 7.1,
+   "votes": 3864,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "score": 18
+  },
+  {
+   "slug": "le-notti-bianche-weisse-naechte",
+   "title": "Le notti bianche (Weiße Nächte)",
+   "url": "https://nonstopkino.at/movies/le-notti-bianche-weisse-naechte/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/7833cad2-ee16-4f2b-a897-3d0452e33f16.jpg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Maria Schell, Marcello Mastroianni, Jean Marais, Clara Calamai, Dick Sanders",
+   "year": 1957,
+   "runtime": 97,
+   "spoken": "Italienisch",
+   "synopsis": "Künstlich, wie geträumt der Raum. Unbestimmt die Zeit. Stilisiert die Gebärden, als wäre das Melodram in ein onirisches Ritual verwandelt. Ein Sonderfall, eine Ausnahme in Viscontis Werk. Der Regisseur von Ossessione als metteur en scène des Artifiziellen. Kunst, so Visconti, wäre nie Kopie der Realität, sie sei eine Neuerfindung der Wirklichkeit. Was in Le notti bianche erfunden wird, ist die Randzone zwischen Traum und Wachsein, ein Bereich des Bekannten mit dem leisen und doch heftigen Atem des Irrealen. Livorno hat Visconti im Atelier erbaut, ein hermetisch umzirkeltes Niemandsland aus Brücken, Kanälen mit Lichtreflexen, Schatten, Lampen und Neonlettern im Nebel. Dieses Nocturno kulminiert in nächtlichem Studio-Schneefall, in dessen Weiß-in-Schwarz der Zauber des Gewesenen, die Träume der Liebenden, die Flucht aus der Welt endgültig den Sieg davontragen. (H.T.)",
+   "imdb": "tt0050782",
+   "rating": 7.7,
+   "votes": 10672,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "score": 24
   },
   {
    "slug": "lebewohl-meine-konkubine",
@@ -2811,6 +3143,45 @@
    "score": 84
   },
   {
+   "slug": "linnocente-die-unschuld",
+   "title": "L’innocente (Die Unschuld)",
+   "url": "https://nonstopkino.at/movies/linnocente-die-unschuld/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/14dcfef5-ae13-48f1-ac71-93af0693f8e8.jpeg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Giancarlo Giannini, Laura Antonelli, Jennifer O'Neill, Massimo Girotti",
+   "year": 1976,
+   "runtime": 130,
+   "spoken": "Italienisch",
+   "synopsis": "Vom Rollstuhl aus inszeniert und doch alles andere als ein Testament. L'innocente kehrt zur meisterlichen Beherrschung des kühl epischen und unerbittlich genauen Realismus zurück. Ein Libertin stellt seine Verachtung der Moral zur Schau, indem er vor den Augen der Welt seine Frau betrügt. Als diese eine Liaison eingeht, sonnt er sich in der Pose des fasziniert Gewährenden, bis die alten Machismo-Muster in ihm erwachen. Visconti verändert das Finale gegenüber der Romanvorlage. Von der Scham verletzter Männlichkeit geplagt, wählt der ernannte Übermensch den Freitod. Der Dünkel seiner Klasse, so Viscontis Kritik am D'Annunzionismus (und dem faschistischen Motto des \"gefährlichen Lebens\", das sich daraus speist), trägt den Sieg davon. Eine zum Absterben verurteilte Gesellschaft: hinter ihrer Freiheit Dekadenz, hinter ihrer Dekadenz Egoismus, hinter dem Egoismus Lüge, Anmaßung und Selbstmitleid. Kein Abschied. Ein präziser Film voll Grimm und Verachtung. (H.T.)",
+   "imdb": "tt0074686",
+   "rating": 7.4,
+   "votes": 4972,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "score": 17
+  },
+  {
+   "slug": "lo-straniero",
+   "title": "Lo Straniero",
+   "url": "https://nonstopkino.at/movies/lo-straniero/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/55e90d34-68bf-46ff-bd74-cf2418eafe0c.jpg?fit=max&w=120",
+   "director": "LUCHINO VISCONTI",
+   "cast": "MARCELLO MASTROIANNI, ANNA KARINA, PIERRE BERTIN u.a.",
+   "year": 1967,
+   "runtime": 104,
+   "spoken": "",
+   "synopsis": "Die große Unbekannte im Schaffen Viscontis, vom Meister selbst im Nachhinein als der existenzialistischen Vorlage gegenüber zu wenig kühl und distanziert abgetan. Unauffällig und antriebslos verbringt Arthur im französisch besetzten Algerien 1935 seine Tage, nichts geht ihm nahe, nichts rührt ihn an. Auch dann nicht, als er in die kriminellen Machenschaften seines Nachbarn gerät und nach einer Schießerei zum Tode verurteilt wird: Die Geschichte einer Entfremdung … Ursprünglich wollte Visconti Alain Delon für die Hauptrolle, dessen Gagenforderungen waren wiederum Produzent Dino de Laurentiis zu hoch. So kam Mastroianni an die Reihe, dem der Regisseur zum Teil die Schuld am (angeblichen) Scheitern seines Filmes gab, weil dieser mit seinem südländischen Temperament die geforderte Gefühlskälte vermissen lasse. (Florian Widegger)",
+   "imdb": "tt0062310",
+   "rating": 7.1,
+   "votes": 3842,
+   "genres": [
+    "Drama"
+   ],
+   "score": 14
+  },
+  {
    "slug": "london",
    "title": "London",
    "url": "https://nonstopkino.at/movies/london/",
@@ -2888,6 +3259,48 @@
     "Drama"
    ],
    "score": 6
+  },
+  {
+   "slug": "ludwig",
+   "title": "Ludwig",
+   "url": "https://nonstopkino.at/movies/ludwig/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/69e99186-4cd8-40ab-842b-6d21de22596e.jpg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Helmut Berger, Romy Schneider, Trevor Howard, Silvana Mangano",
+   "year": 1971,
+   "runtime": 246,
+   "spoken": "Italienisch",
+   "synopsis": "Langsamer Tod. Über vier Stunden hinweg der Schiffbruch eines Traums, qualvoll getragen, Zug um Zug. Er habe, so Visconti über den zweiten, bayerischen Ludwig, die exzeptionelle Fähigkeit besessen, außerhalb der Realität zu leben, gleichfalls die ebenso exzeptionelle Unfähigkeit, sich in ihr zurecht zu finden. Requiem für Europas letzten Monarchen mit absolutem Gebaren, der sich der Politik verweigert, in seiner Sehnsucht lieber mit Künstlern als mit Ministern regiert, in der Realität hingegen die Utopie des Schönen mit dem Mittel der Macht als Privatgemach seiner selbst hervorbringen lässt. Hypnotisiert wendet sich Luchino Visconti der Ästhetik des 19. Jahrhunderts zu. Zum Amorphen gesellt sich Nähe zum diffusen Schönheitskult des Helden. Als Meister des Widerspruchs lässt Visconti Romy Schneider angesichts des Herrenchiemsee-Kitsches in berstendes Gelächter ausbrechen. Der Rest ist Ohnmacht und Untergang. (H.T.)",
+   "imdb": "tt0068883",
+   "rating": 7.5,
+   "votes": 6766,
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "score": 20
+  },
+  {
+   "slug": "luomo-lorgoglio-la-vendetta-mit-django-kam-der-tod",
+   "title": "L’uomo, l’orgoglio, la vendetta (Mit Django kam der Tod)",
+   "url": "https://nonstopkino.at/movies/luomo-lorgoglio-la-vendetta-mit-django-kam-der-tod/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/5d307be4-1807-48a5-ab84-873ef2db3304.jpeg?fit=max&w=120",
+   "director": "Luigi Bazzoni",
+   "cast": "Franco Nero, Tina Aumont, Klaus Kinski, Franco Ressel, Karl Schönböck.",
+   "year": 1967,
+   "runtime": 91,
+   "spoken": "Italienisch",
+   "synopsis": "Der spanische Unteroffizier Don José (Franco Nero) verfällt der geheimnisvollen Schönheit Carmen (Tina Aumont). Als er erkennt, dass sie mit seinem Vorgesetzten geschlafen hat, tötet er diesen und schließt sich einer Gruppe von Banditen an, deren Anführer (Klaus Kinski) sich als Carmens Ehemann entpuppt. Suso Cecchi D'Amico wurde wohl wegen ihrer literarischen Bildung als Koautorin für diese freie Carmen-Adaption engagiert, die einer der ungewöhnlichsten Beiträge zur Italowestern-Welle bleibt. Die Handlung spielt nicht im Westen, sondern im Spanien des 19. Jahrhunderts, und Luigi Bazzoni – Regisseur weniger, ungewöhnlicher Genrefilme – nutzt den Rahmen für eine klassische Tragödie von bemerkenswerter Wucht. In Westdeutschland wurde der Film zum Django-Abenteuer umsynchronisiert, die (weniger gekürzte) DDR-Fassung bewahrte Intentionen und Titel des Originals: Der Mann, der Stolz, die Rache. (C.H.)",
+   "imdb": "tt0062424",
+   "rating": 5.9,
+   "votes": 888,
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ],
+   "score": 0
   },
   {
    "slug": "madagascar",
@@ -3007,6 +3420,26 @@
    "score": 31
   },
   {
+   "slug": "metello",
+   "title": "Metello",
+   "url": "https://nonstopkino.at/movies/metello/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/9ce2169a-b8aa-4847-b694-0358639fdc7e.jpg?fit=max&w=120",
+   "director": "Mauro Bolognini",
+   "cast": "Massimo Ranieri, Ottavia Piccolo, Frank Wolff, Tina Aumont, Lucia Bosè",
+   "year": 1970,
+   "runtime": 107,
+   "spoken": "Italienisch",
+   "synopsis": "Ende des 19. Jahrhunderts kehrt der verwaiste Metello (Massimo Ranieri) in seine Heimatstadt Florenz zurück, wo er als Maurer unterkommt. Die vorherrschenden Ausbeutungsverhältnisse führen zum Klassenkampf: Metello lernt durch einen Anarchisten (Frank Wolff) lesen und Zusammenhänge begreifen, was ihn erstmals ins Gefängnis bringt. Er heiratet die Tochter eines bei Auseinandersetzungen mit der Polizei verstorbenen Kollegen und wird zum Anführer der Arbeiterschaft, als der Generalstreik ausgerufen wird ... Mauro Bolognini zählt zu den unterschätzten Meistern des italienischen Kinos: Er ist klar und unversöhnlich in seiner sozialen Analyse von links, beschreibt mit größtem Einfühlungsvermögen die Überlappung des Politischen und des Privaten. Ein großes Historienstück über Solidarität. (C.H.)",
+   "imdb": "tt0066075",
+   "rating": 7.0,
+   "votes": 462,
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "score": 0
+  },
+  {
    "slug": "mila-marija",
    "title": "Mila / Marija",
    "url": "https://nonstopkino.at/movies/mila-marija/",
@@ -3040,17 +3473,25 @@
    "score": null
   },
   {
-   "slug": "mission-maeusejagd-chaos-unterm-weihnachtsbaum",
-   "title": "Mission Mäusejagd: Chaos unterm Weihnachtsbaum",
-   "url": "https://nonstopkino.at/movies/mission-maeusejagd-chaos-unterm-weihnachtsbaum/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/bdca48f7-0dd6-4801-98e4-ae841e8a5654.jpg?fit=max&w=120",
-   "director": "Henrik M. Dahlsbakken",
-   "cast": "Pål Sverre Hagen, Jakob Oftebro, Sara Khorami, Flo Fagerli u.a.",
-   "year": 2025,
-   "runtime": 77,
-   "spoken": "Norwegisch (Nynorsk)",
-   "synopsis": "Von den Machern des norwegischen Publikumshits „Ein Weihnachtsfest für Teddy“ kommt heuer eine neue tierische Charme-Offensive, die das Zeug zum Weihnachtsklassiker hat. Eine Mäusefamilie freut sich auf das Weihnachtsfest in ihrem Ferienhaus. Während sie sich auf die Feiertage vorbereitet, wird die Freude jäh gestoppt, als Gestalten mit viel größerem Weihnachtsschmuck auftauchen: Menschen. Auch sie sind wegen des gemütlichen Landsitzes hier, aber die sturen Mäuse weigern sich, so einfach aufzugeben. Ein epischer Machtkampf zwischen Mäusen und Menschen beginnt – mit viel Action und Humor!",
-   "score": null
+   "slug": "miracolo-a-milano-das-wunder-von-mailand",
+   "title": "Miracolo a Milano (Das Wunder von Mailand)",
+   "url": "https://nonstopkino.at/movies/miracolo-a-milano-das-wunder-von-mailand/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/87bd945f-fc6b-4589-90ea-8303c24b49c9.jpg?fit=max&w=120",
+   "director": "Vittorio De Sica",
+   "cast": "Emma Gramatica, Francesco Golisano, Paolo Stoppa, Guglielmo Barnabò, Brunella Bovo",
+   "year": 1951,
+   "runtime": 97,
+   "spoken": "Italienisch",
+   "synopsis": "Der Surrealismus ist so etwas wie die weitgehend ignorierte andere Seite der Neorealismus-Medaille. Allein: Wenn man die Welt so konzentriert anschaut, wie es Vittorio De Sica zu diesem Zeitpunkt tat, dann stellt sie sich einem manchmal als äußerst befremdlich dar. Und wenn man einmal damit lebt, wie bizarr die Wirklichkeit doch sein kann, dann beginnt man auch zu träumen. Und dann kommt man vielleicht auf Gestalten wie Totò, den in einem Kohlbeet Geborenen, der mit seinem Organisationsgeschick den in einer Barackensiedlung lebenden Menschen jene Art von Mut macht, an die niemand mehr zu glauben wagte. Und daraus wiederum ward Miracolo a Milano geboren, mitsamt Geistererscheinungen und magischen Tauben. (O.M.)",
+   "imdb": "tt0043809",
+   "rating": 7.6,
+   "votes": 9629,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "score": 35
   },
   {
    "slug": "mit-einem-tiger-schlafen",
@@ -3286,6 +3727,27 @@
    "score": 48
   },
   {
+   "slug": "oci-ciornie",
+   "title": "Oci Ciornie",
+   "url": "https://nonstopkino.at/movies/oci-ciornie/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/f7125796-09d2-4ad1-9c94-1ee5f6a2782a.jpg?fit=max&w=120",
+   "director": "Nikita Michalkow",
+   "cast": "Marcello Mastroianni, Jelena Safonowa, Marthe Keller, Silvana Manganon",
+   "year": 1987,
+   "runtime": 118,
+   "spoken": "",
+   "synopsis": "Anfang des 20. Jahrhunderts: Herzensbrecher Romano kann seine Augen nicht von den schönen Frauen lassen. Nur bei seiner eigenen macht er eine Ausnahme, schließlich heiratete er sie des Geldes, nicht des Aussehens wegen. Auf einer Kur lernt er die aparte Anna aus Russland kennen, die ihm so sehr den Kopf verdreht, dass er ihr in ihre Heimat nachreist … Für die Darstellung des Lebemanns und charmanten Schwindlers, der sich mit jeder kleinen Lüge tiefer in eine andere hineinmanövriert, erhält Mastroianni seine dritte Oscar-Nominierung und die grandios in Szene gesetzte Tragikomödie zahlreiche Preise. Heute steht der Regisseur, der mit diesem Film seinen ersten im Westen realisieren konnte, wegen seiner unverhohlenen Putin-Nähe auf diversen Sanktionslisten. Man kann sagen: beides zurecht. (Florian Widegger)",
+   "imdb": "tt0093664",
+   "rating": 7.3,
+   "votes": 3902,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "score": 12
+  },
+  {
    "slug": "oh-wie-schoen-ist-panama",
    "title": "Oh, wie schön ist Panama",
    "url": "https://nonstopkino.at/movies/oh-wie-schoen-ist-panama/",
@@ -3348,6 +3810,23 @@
    "score": 15
   },
   {
+   "slug": "overt-listening",
+   "title": "Overt Listening",
+   "url": "https://nonstopkino.at/movies/overt-listening/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/4b527f37-d5d5-4071-97fe-d59a2d702418.jpeg?fit=max&w=120",
+   "director": "Tiffany Sia",
+   "cast": "",
+   "year": 2026,
+   "runtime": 85,
+   "spoken": "Englisch, Chinesisch",
+   "synopsis": "Kinmen ist eine Inselgruppe vor Taiwan, wenige Kilometer von der chinesischen Küste entfernt. Overt Listening (2026), Tiffany Sias erster Langfilm, ist ein Essay, der durch Kinmens unberührte Küsten, Bunkerattraktionen, Militärstollen und Kreisverkehre mit Statuen von Chiang Kai-shek und Sun Yat-sen führt – Stätten, die von Taiwans Nationalparkbehörde erhalten werden und die Kinmens Geschichte des Kalten Kriegs zum Spektakel und Gedenkort erstarren lassen. Statt gesprochener Sprache nutzt Tiffany Sia, in Anlehnung an den Stummfilm, Zwischentitel als Zwischenstimme: historische Aufzeichnung, unterdrücktes Zeugnis und das Verschwiegene der Landschaft zugleich. Während die Jahre von 1989 bis 1991 gemeinhin als Phase der Entspannung des Kalten Kriegs gelten, erkennt der Film ein andauerndes, schwer fassbares Paradigma. Er stützt sich auf akustische Erscheinungsformen – Stille, Signal, Geräusch, Gesang –, wobei militärische Aktivität in der Ferne hörbar, aber unsichtbar bleibt, und Stille unfriedlich ist. (C.B.)",
+   "imdb": "tt44121917",
+   "rating": null,
+   "votes": 0,
+   "genres": [],
+   "score": 6
+  },
+  {
    "slug": "paper-tiger",
    "title": "Paper Tiger",
    "url": "https://nonstopkino.at/movies/paper-tiger/",
@@ -3369,23 +3848,24 @@
    "score": 45
   },
   {
-   "slug": "pardon-us",
-   "title": "Pardon Us",
-   "url": "https://nonstopkino.at/movies/pardon-us/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a0344e62-e46e-4cd1-94b4-49120ce0c567.png?fit=max&w=120",
-   "director": "JAMES PARROTT",
-   "cast": "STAN LAUREL, OLIVER HARDY, JUNE MARLOWE, WILFRED LUCAS, JAMES FINLAYSON, WALTER LONG, TINY SANDFORD,",
-   "year": 1931,
-   "runtime": 68,
-   "spoken": "",
-   "synopsis": "»They’ll never recognize us in a 100 years … For once in your life, you’ve hit upon a good idea!« Sich das Gesicht – wenn hier auch aus der Not heraus – schwarz anzumalen, wäre heute aus guten Gründen wohl kein probates Mittel mehr. Für Stan und Ollie, nach einer illegalen Brauaktion im Gefängnis gelandet und dank eines ruchlosen Zellengenossen aus selbigem wieder entwischt, ist es jedoch die praktikable Möglichkeit, bei den Arbeitern einer Baumwollplantage in den Südstaaten »unterzutauchen«. Gerade die unverstellte, fast unschuldige Darstellung der entsprechenden Szenen macht den ersten Langfilm des Duos auch zu einem faszinierenden historischen Zeitdokument. Hardys gefühlvolle Interpretation von »Lazy Moon« und Laurels folgenreiche Tanzeinlage – in vielerlei Hinsicht denkwürdig!",
-   "imdb": "tt0022251",
+   "slug": "peccato-che-sia-una-canaglia-schade-dass-du-eine-kanaille-bist",
+   "title": "Peccato che sia una canaglia (Schade, dass du eine Kanaille bist)",
+   "url": "https://nonstopkino.at/movies/peccato-che-sia-una-canaglia-schade-dass-du-eine-kanaille-bist/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/6cf39686-a1f5-48f1-88e1-6a854c00aabd.jpeg?fit=max&w=120",
+   "director": "Alessandro Blasetti",
+   "cast": "Vittorio De Sica, Marcello Mastroianni, Sophia Loren, Giorgio Sanna, Margherita Bagni",
+   "year": 1955,
+   "runtime": 95,
+   "spoken": "Italienisch",
+   "synopsis": "Paolo, ein Taxifahrer, kann den Diebstahl seines Autos gerade noch verhindern. Und einen der Täter hat er sogar am Schlafittchen: die schöne Lina. Die wird ihm auf dem Weg zur Polizei zwar entwischen, geht ihm danach aber nicht mehr aus dem Kopf. So ist er denn auch froh, als er sie erneut trifft. Da auch ihr Paolo gefällt, stellt sie ihn ihrer Familie vor, einem Clan, dessen Mitglieder alle von Gaunereien leben, was dem gutherzigen Burschen zuerst nicht so recht klar werden will. Vittorio De Sica feierte Regie-Erfolge mit Filmen um das Traumpaar Loren–Mastroianni. Gefunden haben sich die drei hier als Besetzung einer Moravia-Adaption unter der Regie von Alessandro Blasetti, einem eigensinnigen Genie zwischen Konfektion und Innovation. Das Resultat: ein Humorfilm-Prachtstück, das den Kinogeschmack einer ganzen Generation prägte. (O.M.)",
+   "imdb": "tt0048475",
    "rating": 6.8,
-   "votes": 3154,
+   "votes": 1395,
    "genres": [
-    "Comedy"
+    "Comedy",
+    "Romance"
    ],
-   "score": 6
+   "score": 3
   },
   {
    "slug": "peter-alexander-alles-nur-aus-liebe",
@@ -3519,6 +3999,27 @@
    "score": 80
   },
   {
+   "slug": "processo-alla-citta-das-lied-vom-verrat",
+   "title": "Processo alla città (Das Lied vom Verrat)",
+   "url": "https://nonstopkino.at/movies/processo-alla-citta-das-lied-vom-verrat/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/bef16d99-20cd-492b-a710-66991c42ad51.jpg?fit=max&w=120",
+   "director": "Luigi Zampa",
+   "cast": "Amedeo Nazzari, Mariella Lotti, Silvana Pampanini, Paolo Stoppa, Dante Maggio, Franco Interlenghi, Irene Galter",
+   "year": 1952,
+   "runtime": 110,
+   "spoken": "",
+   "synopsis": "Der Doppelmord am Ehepaar Cuocolo 1906 führte zu einem der größten Gerichtsfälle in der italienischen Geschichte: Siebzehn Monate dauerte der Prozess, der die Machenschaften der neapolitanischen Camorra an die Öffentlichkeit brachte. Luigi Zampas Verfilmung schildert den historischen Feldzug eines engagierten Richters (Amadeo Nazzari) gegen Machtmissbrauch und alle Widerstände als packendes Drama mit gegenwärtiger Aktualität. Die systemische Kritik im Krimigewand an einer mafiös korrumpierten Gesellschaft war zentraler Vorläufer von Leonardo Sciascias Romanen und Italiens Politthriller-Kino. Co-Autorin Suso Cecchi D’Amico, die wohl wichtigste Drehbuchautorin Italiens, hielt Processo alla città für ihre beste Arbeit und Zampa für einen der unterschätztesten Filmemacher ihres Landes: „Er hatte eine besondere Gabe, die Relevanz unserer Geschichten herauszuarbeiten.“ (Christoph Huber) Foto: Österreichisches Filmmuseum",
+   "imdb": "tt0045054",
+   "rating": 7.3,
+   "votes": 209,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "score": 7
+  },
+  {
    "slug": "raiders-of-the-lost-ark",
    "title": "Raiders of the Lost Ark",
    "url": "https://nonstopkino.at/movies/raiders-of-the-lost-ark/",
@@ -3539,6 +4040,68 @@
    "score": 118
   },
   {
+   "slug": "ran",
+   "title": "RAN",
+   "url": "https://nonstopkino.at/movies/ran/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/e689e571-14a2-4a0b-ab1d-a40881cc2985.jpg?fit=max&w=120",
+   "director": "Kurosawa Akira",
+   "cast": "Tatsuya Nakadai, Mieko Harada, Takashi Watanabe, Daisuke Ryu, Akira Terao,",
+   "year": 1985,
+   "runtime": 160,
+   "spoken": "Japanisch",
+   "synopsis": "Der alternde Kriegsherr Hidetora teilt sein Königreich unter seinen drei Söhnen auf und leitet damit seinen eigenen Untergang ein. Kurosawas Spätwerk verlegt Shakespeares King Lear in das feudale Japan. Gedreht in leuchtenden Farben – lange nach den Schwarz-Weiß-Samuraifilmen, die das Genrekino über Japan hinaus vom Western bis zum Action-Ensemblefilm geprägt haben –, ist Ran sowohl ein Historien- als auch ein Abenteuerfilm, der Kriegsszenen in realer Landschaft inszeniert. Hier entwickelt sich ein Roadmovie der anderen Art: Berge, Nebel und weite Ebenen werden zur Kulisse der Schlacht, die offene Straße zum Feldzug um die Thronfolge. Hidetora wird durch die Gewalt seines eigenen Aufstiegs zu Fall gebracht – eine Gewalt, die durch seine Söhne und die von ihm zerstörten Familien auf ihn zurückfällt –, und er versinkt im Wahnsinn. Die Geschichte wiederholt sich, wie das Klischee besagt, doch hier verfestigt sie sich lediglich zur Tragödie. Der Film inszeniert den Weg einer mächtigen Familie in den Untergang – vollständig und ohne Trost. (T.S.)",
+   "imdb": "tt0089881",
+   "rating": 8.2,
+   "votes": 156694,
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "score": 67
+  },
+  {
+   "slug": "risate-di-gioia-dieb-aus-leidenschaft",
+   "title": "Risate di gioia (Dieb aus Leidenschaft)",
+   "url": "https://nonstopkino.at/movies/risate-di-gioia-dieb-aus-leidenschaft/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/dace4db6-32d9-4c58-87e9-9481b14c4acf.jpeg?fit=max&w=120",
+   "director": "Mario Monicelli",
+   "cast": "Anna Magnani, Totò, Ben Gazzara, Fred Clark, Gina Rovere",
+   "year": 1960,
+   "runtime": 105,
+   "spoken": "Italienisch",
+   "synopsis": "Die beiden Unterhaltungskünstler Umberto (Totò) und Tortorella (Anna Magnani) haben schon bessere Zeiten gesehen: Sie schlägt sich als Statistin in Cinecittà durch, er mit Versicherungsbetrug. Als sie sich am Silvesterabend zufällig wiedersehen, ahnt Tortorella nicht, dass Umberto als Handlanger für den Dieb Lello (Ben Gazzara) unterwegs ist. Der Weg quer durch Rom (und alle sozialen Schichten) von einer Feier zur nächsten sollte viele räuberische Gelegenheiten bieten … es wird eine unvergessliche Nacht. Die letzte Zusammenarbeit von Regisseur Mario Monicelli und Jahrhundertkomiker Totò ist ein Höhepunkt beider Filmografien: eine bewegende Sittenkomödie voller subtiler Beobachtungen und hochkomischer Wendungen, in der sich das ganze Spektrum von Totòs Persona exemplarisch entfaltet, während er in der gegensätzlich agierenden Magnani ein kongeniales Gegenüber findet – Duell der Giganten. (C.H.)",
+   "imdb": "tt0054242",
+   "rating": 7.3,
+   "votes": 1057,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "score": 3
+  },
+  {
+   "slug": "rocco-e-i-suoi-fratelli-rocco-und-seine-brueder",
+   "title": "Rocco e i suoi fratelli (Rocco und seine Brüder)",
+   "url": "https://nonstopkino.at/movies/rocco-e-i-suoi-fratelli-rocco-und-seine-brueder/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/71208f30-4d85-4e27-a96c-f67a18208842.jpg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Alain Delon, Renato Salvatori, Annie Girardot, Paolo Stoppa, Claudia Cardinale",
+   "year": 1960,
+   "runtime": 176,
+   "spoken": "Italienisch",
+   "synopsis": "Visconti als filmischer Meister einer zutiefst pessimistischen Geschichtsschreibung der Gegenwart. Die Zeit: 1960 oder der Zusammenprall einer bäuerlich-feudalen Ära mit der Epoche des fortgeschrittenen mitleidlosen Kapitalismus. Der Ort: Lukanien verfrachtet in die Lombardei, der Süden im Norden, der ländliche Mezzogiorno in Milano, kaltgraues El Dorado von Industrie und Big Business. Das Subjekt: der matriarchale Familienverband als Zelle des süditalienischen Lebens. Die Erzählart: episches Drama, hundertfach, je nach Bedarf, ins Melodram hinüberspielend – und vice versa. Zum einen die präzise soziale Versuchsanordnung, zum anderen das Kino großer Gefühle und Gegensätze, die aneinandergeraten, verkörpert in Brüdern, die zum Scheitern verurteilt sind. Visconti geht vom Neorealismo seiner früheren Arbeiten zu einem vielfigurigen, opernhaften Realismus über, der das Schicksal eines Landes und einer Zeit an der Tragik Einzelner darzustellen weiß. (H.T.)",
+   "imdb": "tt0054248",
+   "rating": 8.2,
+   "votes": 26418,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Sport"
+   ],
+   "score": 38
+  },
+  {
    "slug": "rocky",
    "title": "Rocky",
    "url": "https://nonstopkino.at/movies/rocky/",
@@ -3557,6 +4120,27 @@
     "Sport"
    ],
    "score": 81
+  },
+  {
+   "slug": "roman-holiday",
+   "title": "Roman Holiday",
+   "url": "https://nonstopkino.at/movies/roman-holiday/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/251be258-9b0f-4716-8294-b1d4eb99f7d1.png?fit=max&w=120",
+   "director": "William Wyler",
+   "cast": "Gregory Peck, Audrey Hepburn, Eddie Albert",
+   "year": 1953,
+   "runtime": 118,
+   "spoken": "",
+   "synopsis": "Prinzessin Ann (Audrey Hepburn) hat genug von den steifen Protokollen und den endlosen Verpflichtungen des königlichen Lebens. Auf einer offiziellen Europareise bricht sie eines Nachts aus ihrem goldenen Käfig aus und findet sich allein in den Straßen Roms wieder. Dort trifft sie auf den amerikanischen Reporter Joe Bradley (Gregory Peck), der schnell erkennt, wer die junge Frau wirklich ist, und die Chance wittert, die Story seines Lebens zu schreiben. ROMAN HOLIDAY ist mehr als nur eine romantische Komödie – es ist eine liebevolle Ode an die Freiheit und die Selbstentfaltung. Wyler fängt die bezaubernden Gassen, die geschichtsträchtigen Monumente und das lebendige Treiben der italienischen Hauptstadt mit einer Leichtigkeit und Eleganz ein, die den Film zu einem zeitlosen Klassiker machen. Hepburn, in ihrer ersten Hauptrolle, verleiht Prinzessin Ann eine Mischung aus kindlicher Unschuld und erwachender Rebellion, die sie sofort in die Herzen der Zuschauer katapultiert.",
+   "imdb": "tt0046250",
+   "rating": 8.0,
+   "votes": 160030,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "score": 62
   },
   {
    "slug": "romcom-bingo",
@@ -3614,6 +4198,27 @@
    "score": 4
   },
   {
+   "slug": "salvatore-giuliano-wer-erschoss-salvatore-g",
+   "title": "Salvatore Giuliano (Wer erschoss Salvatore G.?)",
+   "url": "https://nonstopkino.at/movies/salvatore-giuliano-wer-erschoss-salvatore-g/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/e77ea35f-0e03-4408-b056-3ac5c3de5b03.jpeg?fit=max&w=120",
+   "director": "Francesco Rosi",
+   "cast": "Salvo Randone, Frank Wolff, Pietro Cammarata",
+   "year": 1962,
+   "runtime": 123,
+   "spoken": "Italienisch",
+   "synopsis": "Am 5. Juli 1950 wird Salvatore Giuliano in einem Hinterhof in Castelvetrano von Kugeln zerfetzt aufgefunden. Wer erschoss Siziliens seinerzeit berühmtesten Briganten? Sein Vertrauter Gaspare Pisciotta könnte es wissen, doch er stirbt 1954 unter mysteriösen Umständen in Palermos Ucciardone-Gefängnis. Sieben Jahre später sind Zeugen verstummt, Akten verschwunden und Aussagen widerrufen worden. Die Züge der Kabale, in die Giuliano verwickelt war, kennt man mittlerweile – dabei wird's vorerst auch bleiben. Salvatore Giuliano ist ein Versuch darüber, was sich noch von der Geschichte erzählen lässt. Interviews, Medienberichte verdeutlichen, wie viel von dem, was man so zu hören bekommt, reine Meinungsmache ist. Gedreht hat Rosi vor Ort. Die Landschaft, die Gesichter der Menschen, die darin ihr Dasein fristen, deren Lebensbedingungen werden im Laufe des Films immer wichtiger – am Ende sind sie die Wahrheiten, die man mitnimmt. (O.M.)",
+   "imdb": "tt0055399",
+   "rating": 7.3,
+   "votes": 6086,
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "score": 13
+  },
+  {
    "slug": "saving-private-ryan",
    "title": "Saving Private Ryan",
    "url": "https://nonstopkino.at/movies/saving-private-ryan/",
@@ -3635,6 +4240,39 @@
    "score": 118
   },
   {
+   "slug": "saxophon-susi",
+   "title": "Saxophon-Susi",
+   "url": "https://nonstopkino.at/movies/saxophon-susi/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/895b4346-c773-442d-bf8d-4a9569ad72e2.jpg?fit=max&w=120",
+   "director": "Carl Lamač",
+   "cast": "Anny Ondra, Mary Parker, Gaston Jacquet, Olga Limburg, Hans Albers",
+   "year": 1928,
+   "runtime": 83,
+   "spoken": "",
+   "synopsis": "Berlin in den 1920er-Jahren: Aus Amerika schwappt der Jazz herüber in die alte Welt und hält Einzug in die Theater, Revuen, Kaffeehäuser und Konzertsäle. Auch Annie, eine verwöhnte Tochter aus gutem Hause, ist von diesem neuen Virus infiziert und möchte unbedingt Tänzerin werden, so wie ihre beste Freundin Susi. Kurzerhand tauschen die beiden ihre Identität – und machen von nun an zusammen das Nachtleben unsicher … Unverkennbar im Jahrzehnt der Flapper und It-Girls entstanden, feiert der Film die Lebensfreude und das neu entdeckte Selbstbewusstsein junger Frauen ebenso wie die Begeisterung für Jazz und Tanz. Flottes Tempo, gute Laune und mittendrin, als aufstrebender Star auf dem Parkett: die hinreißende Anny Ondra! (Florian Widegger) Live-Musik: Heidi Fial, Chris Janka & Chris Pruckner",
+   "imdb": "tt0019354",
+   "rating": 7.7,
+   "votes": 66,
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "score": 1
+  },
+  {
+   "slug": "saxophon-susi-und-der-tanz-der-filmischen-signifikanten-vortrag-von-maya-garcia",
+   "title": "Saxophon-Susi und der Tanz der filmischen Signifikanten – Vortrag von Maya Garcia",
+   "url": "https://nonstopkino.at/movies/saxophon-susi-und-der-tanz-der-filmischen-signifikanten-vortrag-von-maya-garcia/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/7c7d25b3-51f7-4a2d-ba0b-f48647105d92.jpeg?fit=max&w=120",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": 60,
+   "spoken": "Englisch",
+   "synopsis": "Die 2023 restaurierte Stummfilmkomödie Saxophon-Susi (1928, Karel Lamač) findet fast ein Jahrhundert nach ihrer Entstehung ein neues Publikum. Die lebenslustige Wiener Flapperin, die Varietétänzerin werden will, erschließt sich uns heute anders. Doch schon damals waren die Bedeutungen der \"modernen\" Tänze instabil. Die Massenkultur der Zwischenkriegszeit ließ Bilder und Ideen global zirkulieren, die lokal sehr unterschiedlich aufgenommen wurden. Der Vortrag im Rahmen des Symposiums Nervöse Systeme verortet den Film im globalen Kontext und vergleicht Jazz und modernen Tanz in deutschen, amerikanischen und sowjetischen Filmen der späten 1920er. Im Zentrum stehen Widersprüche: Die Tänze verkörpern Modernität und archaische Impulse, sind Vergnügen der Großbourgeoisie wie der Massen. Sie versprechen Befreiung von Geschlechternormen und ermöglichen zugleich die Objektivierung und Vermarktung der \"befreiten Frau\". (M.G.)",
+   "score": null
+  },
+  {
    "slug": "sense-and-sensibility-2026",
    "title": "Sense and Sensibility",
    "url": "https://nonstopkino.at/movies/sense-and-sensibility-2026/",
@@ -3653,6 +4291,27 @@
     "Romance"
    ],
    "score": 17
+  },
+  {
+   "slug": "senso-sehnsucht",
+   "title": "Senso (Sehnsucht)",
+   "url": "https://nonstopkino.at/movies/senso-sehnsucht/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/7487109a-bdb9-42a7-8881-b192f897ff33.jpg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Alida Valli, Farley Granger, Massimo Girotti, Heinz Moog, Rina Morelli",
+   "year": 1954,
+   "runtime": 126,
+   "spoken": "Italienisch",
+   "synopsis": "Einer der großen Entwürfe des Erzählkinos. Luchino Visconti öffnet die Pforten einer Leidenschaft, die ihn und sein Werk in Bann halten wird: Risorgimento und ottocento, Aufbruch und Niedergang einer Epoche, die ihre Widersprüche hinter einem Panzer aus Schönheit kaschiert. In glühenden Farbkompositionen kreist Senso um die Geschehnisse der Schlacht von Custozza und verwebt dabei souverän private Tragödie, gesellschaftliche Studie, nationales Epos und historische Substanz zu völliger Durchdringung. Chaos des Kriegs, Chaos der Gefühle – die Wirren der Befreiungsbewegung, die amour fou der Contessa Serpieri zum österreichischen Leutnant Franz Mahler. Umbruch und Entscheidung, geschichtliches und persönliches Scheitern. Il trovatore, eingangs auf der Bühne gespielt, nimmt nicht nur Einfluss auf die politische Realität des Films; auch in der Ästhetik von Senso flackert das verzehrende und rauschhafte Fieber einer großen tragischen Oper. (H.T.)",
+   "imdb": "tt0047469",
+   "rating": 7.4,
+   "votes": 10276,
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "score": 22
   },
   {
    "slug": "shanghai-express",
@@ -3798,6 +4457,26 @@
    "score": null
   },
   {
+   "slug": "speriamo-che-sia-femmina-hoffen-wir-dass-es-ein-maedchen-wird",
+   "title": "Speriamo che sia femmina (Hoffen wir, dass es ein Mädchen wird)",
+   "url": "https://nonstopkino.at/movies/speriamo-che-sia-femmina-hoffen-wir-dass-es-ein-maedchen-wird/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/a99dbf11-250b-47ea-9799-ae3ec555cfc5.jpeg?fit=max&w=120",
+   "director": "Mario Monicelli",
+   "cast": "Liv Ullmann, Catherine Deneuve, Philippe Noiret, Stefania Sandrelli, Bernard Blier",
+   "year": 1986,
+   "runtime": 119,
+   "spoken": "Italienisch",
+   "synopsis": "Nach der Trennung von ihrem Gatten Leonardo hat sich Elena mit der Familie aufs Land zurückgezogen. Eines Tages steht der Ex unerwartet vor der Tür: Sie möge ihm doch eine gewaltige Geldsumme leihen, um seine Schulden zu tilgen. Elena sagt Nein – Leonardo stirbt auf dem Rückweg bei einem Autounfall. Die Hinterbliebenen beginnen, sich gegenseitig zu zerfleischen ... Ähnlich Caro Michele ist auch Speriamo che sia femmina ein intimes Familienporträt, in dem die großen gesellschaftlichen Umwälzungen sich im Miteinander der Generationen, den Details ihrer Lebenswelten, den Alltagsriten widerspiegeln – ein Stück Kino grau in grau, dabei strahlend, licht und leicht, vor allem aber altersheiter und der Zukunft zugewandt. (O.M.)",
+   "imdb": "tt0090055",
+   "rating": 6.6,
+   "votes": 936,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "score": 2
+  },
+  {
    "slug": "sterben-fuer-anfaenger",
    "title": "Sterben für Anfänger",
    "url": "https://nonstopkino.at/movies/sterben-fuer-anfaenger/",
@@ -3855,6 +4534,19 @@
     "Drama"
    ],
    "score": 30
+  },
+  {
+   "slug": "tagung-nervoese-systeme",
+   "title": "Tagung „Nervöse Systeme“",
+   "url": "https://nonstopkino.at/movies/tagung-nervoese-systeme/",
+   "poster": "",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": null,
+   "spoken": "",
+   "synopsis": "",
+   "score": null
   },
   {
    "slug": "tangles",
@@ -4453,6 +5145,27 @@
    "score": 71
   },
   {
+   "slug": "the-yearling",
+   "title": "The Yearling",
+   "url": "https://nonstopkino.at/movies/the-yearling/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/46f70639-4f2e-4d39-89f3-ce0bb68af567.jpeg?fit=max&w=120",
+   "director": "Clarence Brown",
+   "cast": "Gregory Peck, Jane Wyman, Claude Jarman Jr., Chill Wills, Clem Bevans, Margaret Wycherly",
+   "year": 1946,
+   "runtime": 135,
+   "spoken": "Englisch",
+   "synopsis": "Nach dem Amerikanischen Bürgerkrieg wächst der junge Jody als einzig überlebendes Kind einer Farmersfamilie in der Wildnis Floridas auf. Als er ein verwaistes Rehkitz bei sich aufnimmt, entwickelt sich zwischen den beiden eine enge Freundschaft. Doch das heranwachsende Tier wird zunehmend zur Belastung für die Familie, deren Alltag von harter Arbeit und wirtschaftlicher Unsicherheit geprägt ist. Basierend auf dem mit dem Pulitzer-Preis ausgezeichneten Roman von Marjorie Kinnan Rawlings, inszeniert Clarence Brown den Prozess des Erwachsenwerdens aus der Perspektive eines Kindes. Strahlende Technicolor-Bilder verleihen der Landschaft eine trügerische Idylle, vor der die inneren Konflikte umso schärfer hervortreten. Fernab von Tierfilm-Klischees entsteht ein unsentimentales Porträt einer Familie, die nach schwerem Verlust wieder zueinanderfinden muss. (A.E.)",
+   "imdb": "tt0039111",
+   "rating": 7.1,
+   "votes": 7203,
+   "genres": [
+    "Drama",
+    "Family",
+    "Western"
+   ],
+   "score": 7
+  },
+  {
    "slug": "tony",
    "title": "Tony",
    "url": "https://nonstopkino.at/movies/tony/",
@@ -4556,17 +5269,56 @@
    "score": 41
   },
   {
-   "slug": "tschitti-tschitti-baeng-baeng-35mm",
-   "title": "Tschitti Tschitti Bäng Bäng (35mm)",
-   "url": "https://nonstopkino.at/movies/tschitti-tschitti-baeng-baeng-35mm/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/2561a1d8-2eb8-40a6-bb1e-16a38d43132b.jpeg?fit=max&w=120",
-   "director": "Ken Hughes",
-   "cast": "Dick Van Dyke, Sally Ann Howes, Gert Fröbe, Lionel Jeffries, Anna Quayle",
-   "year": 1968,
-   "runtime": 142,
+   "slug": "two-lane-blacktop",
+   "title": "Two-Lane Blacktop",
+   "url": "https://nonstopkino.at/movies/two-lane-blacktop/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/f20d2873-51a8-4dc4-9eef-e4f86bb4e653.jpeg?fit=max&w=120",
+   "director": "Monte Hellman",
+   "cast": "Warren Oates, James Taylor, Dennis Wilson, Laurie Bird, Harry Dean Stanton",
+   "year": 1971,
+   "runtime": 103,
    "spoken": "Englisch",
-   "synopsis": "Der exzentrische, aber chronisch erfolglose Erfinder Caractacus Potts bringt die Augen seiner Kinder Jeremy und Jemima zum Leuchten, als er einen schrottreifen Grand-Prix-Rennwagen vor der Schrottpresse rettet. Mit unendlich viel Liebe, Kreativität und einer gehörigen Portion Genie verwandelt er das Wrack in ein absolutes Wunderwerk. Dieses farbenfrohe Filmjuwel begeistert seit Generationen Kinder und Erwachsene gleichermaßen. Herzstück der Geschichte ist das titelgebende, ausrangierte Rennauto, das dank Caractacus' Erfindergeist plötzlich schwimmen und sogar fliegen kann! Die abenteuerliche Reise führt die Familie schließlich in das bizarre Königreich Vulgaria. Dort müssen sie sich – getragen von den weltbekannten, absoluten Ohrwurm-Melodien – durch turbulente, spannende und hochgradig fantasievolle Gefahren manövrieren. Ein magisches Filmvergnügen für Groß und Klein, das perfekt für die gemütlichste Zeit des Jahres geeignet ist. Geeignet ab 6 Jahren",
+   "synopsis": "Two-Lane Blacktop ist sowohl der Inbegriff des amerikanischen Roadmovies in seiner puristischsten Form als auch ein Film, der sein Genre ebenso radikal destilliert wie er es demontiert. Ein elegisches Werk, das in der Dämmerung der 1960er Jahre entstand und desillusioniert auf das vergangene Jahrzehnt zurückblickt. Zwei Männer fahren in einem 55er-Chevy quer durch Amerika und liefern sich mit einem Fremden in einem Pontiac GTO ein Rennen; Wetteinsatz ist das jeweils andere Auto. Während eine ganze Generation seit Kerouac die Straße als Sinnsuche romantisierte, bietet der Film nichts dergleichen, sondern nur eine Wette nach der anderen in einem Spiel, das sich endlos wiederholt. Ohne Hintergrundgeschichte, ohne Innenleben und ohne Ambitionen, die über das nächste Rennen hinausgehen, sind die Fahrer süchtig nach der Straße und dem Wettkampf; ihr Auto ist zugleich der Einsatz und das letzte Objekt von Wert. Das Autofenster rahmt die Straße als endloses Bild ein – ein unersättlicher libidinöser Trieb, der als Fahrt umgesetzt wird. Das Schlussbild ist ikonisch: Das Zelluloid verschmort und verschlingt Fenster wie Rahmen. (T.S.)",
+   "imdb": "tt0067893",
+   "rating": 7.2,
+   "votes": 14716,
+   "genres": [
+    "Drama"
+   ],
+   "score": 23
+  },
+  {
+   "slug": "un-cinema-qui-panse-vortrag-von-brigitta-kuster",
+   "title": "Un cinéma qui panse – Vortrag von Brigitta Kuster",
+   "url": "https://nonstopkino.at/movies/un-cinema-qui-panse-vortrag-von-brigitta-kuster/",
+   "poster": "",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": 60,
+   "spoken": "Deutsch",
+   "synopsis": "Im psychiatrischen Krankenhaus von Blida-Joinville in Algerien, dem heutigen Hôpital Frantz Fanon, arbeitete Fanon von 1953 bis 1956 als Abteilungsarzt. Dem Ansatz der institutionellen Psychotherapie folgend, nahmen die Patient*innen an sozialen und kulturellen Aktivitäten teil, um Bindungen neu zu knüpfen und gesellschaftliche Teilhabe zu ermöglichen. Eine zentrale Rolle spielte dabei der ciné-club, eine aus der Résistance hervorgegangene Praxis. Brigitta Kuster (HU Berlin, derzeit Fellow am ifk) liest dieses Kino mit dem Begriff des pansement (des Verbands) und verortet es in den gegenwärtigen Debatten über Sorge und Care sowie über das Verhältnis von Kritik und Klinik. Im Anschluss zeigen wir einen der Filme, die damals in diesem Rahmen zu sehen waren: The Yearling (1946, Clarence Brown). (K.M.)",
    "score": null
+  },
+  {
+   "slug": "vaghe-stelle-dellorsa-sandra",
+   "title": "Vaghe stelle dell’orsa (Sandra)",
+   "url": "https://nonstopkino.at/movies/vaghe-stelle-dellorsa-sandra/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/76f977ed-01f0-419e-9623-e4b3e0a01326.jpeg?fit=max&w=120",
+   "director": "Luchino Visconti",
+   "cast": "Claudia Cardinale, Jean Sorel, Michael Craig, Marie Bell, Renato Moretti, Fred Williams",
+   "year": 1965,
+   "runtime": 105,
+   "spoken": "Italienisch",
+   "synopsis": "Mit ihrem Ehemann kehrt die schöne Sandra (Claudia Cardinale) ins heimatliche Volterra zurück, wo ihr Vater – ein jüdischer Wissenschaftler, der im Konzentrationslager starb – geehrt werden soll. Das Wiedersehen mit der Mutter ist eisig, das mit dem Bruder zärtlicher als es der Anstand erlaubt. Familientragödie und Verzweiflung in der zerbröckelnden Oberschicht: Visconti-Leitthemen in einem eleganten, opaken Arrangement. Wegen der Zutaten Verrat und Inzest gern als \"moderne Elektra\" ausgelegt, vom Schöpfer selbst als Krimi charakterisiert, \"der anders als ein normaler Krimi\" ist: am Anfang alles klar, am Ende alles dunkel. Der visuelle Virtuose Visconti übertrifft sich selbst im Spiel mit Spiegelbildern und Verschleierung, dem Lockruf der Dunkelheit – dieweil der Originaltitel die funkelnden Sterne mit einer Gedichtzeile von Giacomo Leopardi beschwört. (C.H.)",
+   "imdb": "tt0059856",
+   "rating": 7.1,
+   "votes": 2636,
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "score": 16
   },
   {
    "slug": "vaterland",
@@ -4722,6 +5474,146 @@
    "spoken": "",
    "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. **Programm 30** Cinématographe Lumière Démolition d’un mur (à l’envers) 1896, 35mm, 2 min (16 B/Sek) Charles Ridley Germany Calling 1941, 35mm, 2 min Stan Brakhage & Joseph Cornell Wonder Ring 1955, 16mm, 5 min Joseph Cornell & Stan Brakhage Gnir Rednow 1955, 16mm, 5 min Ernie Gehr Eureka 1974, 16mm, 30 min Martin Arnold pièce touchée 1989, 16mm, 16 min Michael Snow See You Later / Au revoir 1990, 16mm, 16 min 32 sek. Mit: Michael Snow und Peggy Gale Foto: Österreichisches Filmmuseum",
    "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-31",
+   "title": "Was ist Film – Programm 31",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-31/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/1e39f6de-b37c-413e-9a34-493c7a860d1c.jpg?fit=max&w=120",
+   "director": "Diverse",
+   "cast": "",
+   "year": 1964,
+   "runtime": 73,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 31. Filme von Kren, Schmidt jr., Stenzel, Export mit Brus, Export, Mühl, Weibel, Wiener Kurt Kren 6/64 Mama und Papa [Materialaktion von Otto Mühl] 1964, 16mm, 4 min 7/64 Leda mit dem Schwan [Materialaktion von Otto Mühl] 1964, 16mm, 3 min 8/64 Ana [Aktion von Günter Brus] 1964, 16mm, 3 min 9/64 O Tannenbaum [Materialaktion von Otto Mühl] 1964, 16mm, 3 min 10/65 Selbstverstümmelung [Aktion von Günter Brus] 1965, 16mm, 5 min 10c/65 Brus wünscht euch seine Weihnachten 1965, 16mm, 5 min (16 B/Sek) 2/66 Cosinus Alpha [Materialaktion von Otto Mühl] 1966, 16mm, 9 min 16/67 20. September 1967, 16mm, 7 min Ernst Schmidt jr. Bodybuilding 1965–66, 16mm, 9 min Einszweidrei 1965–68, 16mm, 8 min Kunst & Revolution 1968, 16mm, 2 min Hans-Christof & Rosemarie Stenzel Strangulation 1968, 16mm, 5 min VALIE EXPORT …Remote…Remote… 1973, 16mm, 10 min",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-32",
+   "title": "Was ist Film – Programm 32",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-32/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/e5f9c021-f658-479b-93c0-fabca8deea1a.jpeg?fit=max&w=120",
+   "director": "Carl Theodor Dreyer",
+   "cast": "Henrik Malberg, Emil Hass Christensen, Preben Lerdorff Rye, Cay Kristiansen, Brigitte Federspiel",
+   "year": 1955,
+   "runtime": 125,
+   "spoken": "Dänisch",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Österreichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Carl Theodor Dreyer Ordet (Das Wort) 1954–55, 35mm, 125 min. Dänisch/Synopsis liegt auf Drehbuch: Carl Theodor Dreyer nach dem Theaterstück von Kaj Munk; Kamera: Henning Gendtsen Bauten: Erik Aaës; Schnitt: Edith Schüssel; Darsteller*innen: Henrik Malberg, Emil Hass Christensen, Preben Lerdorff Rye, Cay Kristiansen, Brigitte Federspiel Foto: Österreichisches Filmmuseum",
+   "imdb": "tt0048452",
+   "rating": 8.2,
+   "votes": 19380,
+   "genres": [
+    "Drama"
+   ],
+   "score": 37
+  },
+  {
+   "slug": "was-ist-film-programm-33",
+   "title": "Was ist Film – Programm 33",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-33/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/3b6cf19b-1baf-4d47-9ee1-daef45805850.jpeg?fit=max&w=120",
+   "director": "Pat O’Neill",
+   "cast": "",
+   "year": 1996,
+   "runtime": 87,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 33 Pat O’Neill 7362 1965–67, 16mm, 10 min Easyout 1971, 16mm, 9 min Down Wind 1972, 16mm, 15 min Sidewinder’s Delta 1976, 16mm, 21 min Foregrounds 1978, 16mm, 13 min Let’s Make a Sandwich 1982, 16mm, 19 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-34",
+   "title": "Was ist Film – Programm 34",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-34/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/13d8180f-e65d-457b-9f01-740919d029d0.jpeg?fit=max&w=120",
+   "director": "Rainer Werner Fassbinder / Peter Tscherkassky",
+   "cast": "",
+   "year": 1969,
+   "runtime": 89,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. *Programm 34* Rainer Werner Fassbinder Katzelmacher 1969, 35mm, 88 min. Deutsch. Drehbuch: Rainer Werner Fassbinder nach seinem Bühnenstück; Kamera: Dietrich Lohmann; Musik: Peer Raben; Darsteller*innen: Hanna Schygulla, Lilith Ungerer, Rainer Werner Fassbinder, Harry Baer, Irm Hermann Peter Tscherkassky Outer Space 1999, 35mm, 10 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-35",
+   "title": "Was ist Film – Programm 35",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-35/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/d1dd79b7-935a-4d31-99b1-daf894a4ce6f.jpeg?fit=max&w=120",
+   "director": "Karl Kels",
+   "cast": "",
+   "year": 1993,
+   "runtime": 61,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 35 Karl Kels Heuballen 1981, 16mm, 2 min Kondensstreifen 1982, 16mm, 4 min Schleuse 1983, 16mm, 5 min Nashörner 1987, 16mm, 9 min Stare 1991, 16mm, 6 min Flusspferde 1993, 35mm, 35 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-36",
+   "title": "Was ist Film – Programm 36",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-36/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/8afd1399-b024-4452-9b90-e18f1e280823.jpeg?fit=max&w=120",
+   "director": "Andy Warhol",
+   "cast": "",
+   "year": 1963,
+   "runtime": 104,
+   "spoken": "Englisch",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. *Programm 36* Andy Warhol Sleep (Essential Version) 1963, 16mm, 42 min (16 B/Sek) Haircut (No. 1) 1963, 16mm, 27 min (16 B/Sek) Eat 1964, 16mm, 35 min (18 B/Sek) Foto: Austrian Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-37",
+   "title": "Was ist Film – Programm 37",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-37/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/89827e11-e5d7-497a-9b85-9235f52205b8.jpeg?fit=max&w=120",
+   "director": "Stan Brakhage / Aleksandr Dovženko",
+   "cast": "",
+   "year": 1996,
+   "runtime": 91,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 37 Stan Brakhage Blue Moses 1962, 16mm, 10 min Aleksandr Dovženko Aėrograd 1935, 35mm, 81 min. Russisch/Synopsis liegt auf. Drehbuch: Dovženko; Kamera: Ėduard Tissé, Michail Gindin, Nikolaj Smirnov; Musik: Stepan Šagajda, Sergej Stoljarov, Evgenija Mel’nikova Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-38",
+   "title": "Was ist Film – Programm 38",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-38/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/83f1a83d-8490-4ba5-a6db-949e0e2754c1.jpeg?fit=max&w=120",
+   "director": "Stan Brakhage",
+   "cast": "",
+   "year": 1967,
+   "runtime": 64,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Öster reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 38 Stan Brakhage Song 23: 23rd Psalm Branch (Part 1, Part 2, Coda) 1966/67, 16mm, 64 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-39",
+   "title": "Was ist Film – Programm 39",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-39/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/3d6891d9-8953-4bb8-9cdc-d2396898f2c9.jpeg?fit=max&w=120",
+   "director": "Aleksandr Dovženko",
+   "cast": "Nikolaj Nademskij, Semen Svašenko, Les Podorožnij",
+   "year": 1927,
+   "runtime": 106,
+   "spoken": "Russisch",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film aus-einandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Ös-ter reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 39 Aleksandr Dovženko Zvenigora 1927, 35mm, 106 min (16 B/Sek). Russische ZT/Übersetzung liegt auf. Drehbuch: Michail Johansson, Jurij Tjutjunik; Kamera: Boris Zavelev; Darsteller*innen: Nikolaj Nademskij, Semen Svašenko, Les Podorožnij Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-40",
+   "title": "Was ist Film – Programm 40",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-40/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/cecd95e3-4062-4997-87ec-9d339cef8c05.jpeg?fit=max&w=120",
+   "director": "Stan Brakhage",
+   "cast": "",
+   "year": 1970,
+   "runtime": 136,
+   "spoken": "Englisch",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film aus-einandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Ös-ter reichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 40 Stan Brakhage Scenes From Under Childhood 1967–70, 16mm, 136 min Foto: Österreichisches Filmmuseum",
+   "imdb": "tt0278015",
+   "rating": 6.5,
+   "votes": 94,
+   "genres": [],
+   "score": 6
   },
   {
    "slug": "way-out-west",
@@ -4976,712 +5868,10 @@
  "screenings": [
   {
    "film": "dune-part-three",
-   "start": "2026-12-23T14:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-23T14:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "weihnachten-der-tiere",
-   "start": "2026-12-23T15:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "holiday-inn",
-   "start": "2026-12-23T15:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-23T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-23T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-23T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-23T15:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-23T16:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-23T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-23T16:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-23T16:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-23T16:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-23T16:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-23T16:45:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-23T16:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-23T16:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-23T17:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-23T17:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-23T17:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-23T17:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "love-actually",
-   "start": "2026-12-23T17:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-23T17:10:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-23T17:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-23T17:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-23T17:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-scarlet-empress",
-   "start": "2026-12-23T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-weight-im-goldrausch",
-   "start": "2026-12-23T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-23T17:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "aufputzt-is",
-   "start": "2026-12-23T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-23T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-23T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-23T18:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-23T18:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "near-dark",
-   "start": "2026-12-23T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "pardon-us",
-   "start": "2026-12-23T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-23T18:00:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eia-joulud-tondikakul-weihnachten-im-zaubereulenwald",
-   "start": "2026-12-23T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-23T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-23T18:15:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-23T18:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-23T18:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-23T18:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "marie-antoinette",
-   "start": "2026-12-23T18:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-23T19:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-23T19:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-23T19:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-23T19:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-23T19:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-23T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "blow-up",
-   "start": "2026-12-23T19:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-23T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "carol-of-the-bells-shchedryk",
-   "start": "2026-12-23T19:45:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ein-wiener-sport-club",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "love-actually",
-   "start": "2026-12-23T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-23T20:10:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-23T20:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-hard-stirb-langsam",
-   "start": "2026-12-23T20:15:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-23T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dishonored",
-   "start": "2026-12-23T20:15:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "la-perra",
-   "start": "2026-12-23T20:15:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-23T20:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-23T20:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-23T20:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-23T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "chungking-express",
-   "start": "2026-12-23T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-23T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-23T20:35:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-sugarland-express",
-   "start": "2026-12-23T21:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-23T21:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lesbian-space-princess",
-   "start": "2026-12-23T21:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-23T22:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "tschitti-tschitti-baeng-baeng-35mm",
-   "start": "2026-12-24T10:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "auf-der-suche-nach-der-weihnachtswerkstatt",
-   "start": "2026-12-24T11:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "mission-maeusejagd-chaos-unterm-weihnachtsbaum",
-   "start": "2026-12-24T11:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "weihnachten-der-tiere",
-   "start": "2026-12-24T11:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-12-24T11:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-nightmare-before-christmas",
-   "start": "2026-12-24T11:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
    "start": "2026-12-24T12:00:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -5793,9 +5983,7 @@
    "start": "2026-12-24T15:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -5829,9 +6017,7 @@
    "start": "2026-12-25T13:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -5863,8 +6049,16 @@
    "start": "2026-12-25T14:30:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "morgen-findus-wirds-was-geben",
+   "start": "2026-12-25T14:30:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "DF",
    "tags": [
-    "Film der Woche"
+    "Retrospektive"
    ],
    "booking": ""
   },
@@ -5930,16 +6124,6 @@
    "cinema": "Votiv Kino",
    "lang": "OV",
    "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "morgen-findus-wirds-was-geben",
-   "start": "2026-12-25T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
    "booking": ""
   },
   {
@@ -6053,9 +6237,7 @@
    "start": "2026-12-25T16:40:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -6145,6 +6327,14 @@
    "booking": ""
   },
   {
+   "film": "behemoth",
+   "start": "2026-12-25T17:30:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "kochschule-schwarz",
    "start": "2026-12-25T17:45:00+01:00",
    "cinema": "CineCenter",
@@ -6189,9 +6379,7 @@
    "start": "2026-12-25T18:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6445,9 +6633,7 @@
    "start": "2026-12-25T20:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -6473,9 +6659,7 @@
    "start": "2026-12-25T20:30:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6563,9 +6747,7 @@
    "start": "2026-12-26T12:20:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6621,9 +6803,7 @@
    "start": "2026-12-26T13:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -6747,9 +6927,7 @@
    "start": "2026-12-26T15:10:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -6887,9 +7065,7 @@
    "start": "2026-12-26T16:40:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -7011,9 +7187,7 @@
    "start": "2026-12-26T18:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7245,9 +7419,7 @@
    "start": "2026-12-26T20:00:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -7295,9 +7467,7 @@
    "start": "2026-12-26T20:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -7329,9 +7499,7 @@
    "start": "2026-12-26T20:30:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7481,9 +7649,7 @@
    "start": "2026-12-27T12:20:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7498,6 +7664,14 @@
    "film": "wild-horse-nine",
    "start": "2026-12-27T12:30:00+01:00",
    "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "comedie-francaise",
+   "start": "2026-12-27T12:30:00+01:00",
+   "cinema": "Votiv Kino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -7571,9 +7745,7 @@
    "start": "2026-12-27T13:50:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -7641,6 +7813,14 @@
    "booking": ""
   },
   {
+   "film": "die-unendliche-geschichte",
+   "start": "2026-12-27T14:45:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "sterben-fuer-anfaenger",
    "start": "2026-12-27T15:00:00+01:00",
    "cinema": "Actors Studio",
@@ -7665,21 +7845,11 @@
    "booking": ""
   },
   {
-   "film": "die-unendliche-geschichte",
-   "start": "2026-12-27T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
    "film": "dune-part-three",
    "start": "2026-12-27T15:10:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -7829,9 +7999,7 @@
    "start": "2026-12-27T16:40:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -7855,9 +8023,7 @@
    "start": "2026-12-27T17:10:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8143,9 +8309,7 @@
    "start": "2026-12-27T19:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -8201,9 +8365,7 @@
    "start": "2026-12-27T20:00:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -8269,9 +8431,7 @@
    "start": "2026-12-27T20:30:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8373,9 +8533,7 @@
    "start": "2026-12-28T13:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -8403,6 +8561,14 @@
    "booking": ""
   },
   {
+   "film": "oh-wie-schoen-ist-panama",
+   "start": "2026-12-28T14:30:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "behemoth",
    "start": "2026-12-28T14:45:00+01:00",
    "cinema": "Haydn Kino",
@@ -8425,9 +8591,7 @@
    "start": "2026-12-28T14:55:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8463,10 +8627,10 @@
    "booking": ""
   },
   {
-   "film": "oh-wie-schoen-ist-panama",
+   "film": "behemoth",
    "start": "2026-12-28T15:00:00+01:00",
    "cinema": "Votiv Kino",
-   "lang": "DF",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -8555,9 +8719,7 @@
    "start": "2026-12-28T16:40:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -8637,9 +8799,7 @@
    "start": "2026-12-28T17:25:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -8989,9 +9149,7 @@
    "start": "2026-12-28T20:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OmdU",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -9065,9 +9223,7 @@
    "start": "2026-12-28T20:55:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9123,9 +9279,7 @@
    "start": "2026-12-29T13:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -9161,6 +9315,24 @@
    "booking": ""
   },
   {
+   "film": "ronja-raeubertochter",
+   "start": "2026-12-29T14:30:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "DF",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "heimsuchung-eine-jahrhundergeschichte",
+   "start": "2026-12-29T14:45:00+01:00",
+   "cinema": "De France",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "der-regenbogenfisch",
    "start": "2026-12-29T15:00:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
@@ -9185,16 +9357,6 @@
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
-   "film": "ronja-raeubertochter",
-   "start": "2026-12-29T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
    "film": "the-loneliest-man-in-town",
    "start": "2026-12-29T15:00:00+01:00",
    "cinema": "Votiv Kino",
@@ -9207,9 +9369,7 @@
    "start": "2026-12-29T15:10:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9331,9 +9491,7 @@
    "start": "2026-12-29T16:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -9487,9 +9645,7 @@
    "start": "2026-12-29T18:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9697,9 +9853,7 @@
    "start": "2026-12-29T20:00:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -9763,9 +9917,7 @@
    "start": "2026-12-29T20:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -9773,9 +9925,7 @@
    "start": "2026-12-29T20:30:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -9927,9 +10077,7 @@
    "start": "2026-12-30T13:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -9945,9 +10093,7 @@
    "start": "2026-12-30T14:30:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10093,9 +10239,7 @@
    "start": "2026-12-30T16:40:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -10275,9 +10419,7 @@
    "start": "2026-12-30T18:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10517,9 +10659,7 @@
    "start": "2026-12-30T20:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -10561,9 +10701,7 @@
    "start": "2026-12-30T20:30:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10689,9 +10827,7 @@
    "start": "2026-12-31T13:35:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -10707,9 +10843,7 @@
    "start": "2026-12-31T13:50:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10788,7 +10922,7 @@
   },
   {
    "film": "pippi-langstrumpf",
-   "start": "2026-12-31T15:00:00+01:00",
+   "start": "2026-12-31T15:45:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "DF",
    "tags": [
@@ -10857,9 +10991,7 @@
    "start": "2026-12-31T16:40:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -10867,9 +10999,7 @@
    "start": "2026-12-31T16:40:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -11004,7 +11134,7 @@
    "film": "glennkill-ein-schafskrimi",
    "start": "2026-12-31T18:45:00+01:00",
    "cinema": "CineCenter",
-   "lang": "DF",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11020,7 +11150,7 @@
    "film": "the-rocky-horror-picture-show-3",
    "start": "2026-12-31T19:00:00+01:00",
    "cinema": "Bellaria Kino",
-   "lang": "OmeU",
+   "lang": "OV",
    "tags": [
     "Retrospektive"
    ],
@@ -11111,9 +11241,7 @@
    "start": "2026-12-31T19:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -11129,9 +11257,7 @@
    "start": "2026-12-31T20:00:00+01:00",
    "cinema": "Burg Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": ""
   },
   {
@@ -11201,6 +11327,14 @@
    "booking": ""
   },
   {
+   "film": "was-haben-wir-gelacht",
+   "start": "2027-01-01T14:00:00+01:00",
+   "cinema": "De France",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "gremlins",
    "start": "2027-01-01T15:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11251,9 +11385,7 @@
    "start": "2027-01-01T16:40:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -11337,9 +11469,7 @@
    "start": "2027-01-01T19:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
-   "tags": [
-    "Film der Woche"
-   ],
+   "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
@@ -11421,6 +11551,14 @@
    "booking": ""
   },
   {
+   "film": "fleabag-national-theatre-live",
+   "start": "2027-01-02T13:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-perra",
    "start": "2027-01-02T13:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11472,6 +11610,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-02T16:15:00+01:00",
+   "cinema": "De France",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11761,6 +11907,14 @@
    "booking": ""
   },
   {
+   "film": "digger",
+   "start": "2027-01-03T19:30:00+01:00",
+   "cinema": "De France",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "catch-me-if-you-can",
    "start": "2027-01-03T19:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11847,6 +12001,14 @@
    "start": "2027-01-04T16:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "hamnet",
+   "start": "2027-01-04T17:15:00+01:00",
+   "cinema": "De France",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11991,6 +12153,14 @@
    "booking": ""
   },
   {
+   "film": "fleabag-national-theatre-live",
+   "start": "2027-01-05T13:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "die-muppets-weihnachtsgeschichte",
    "start": "2027-01-05T15:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -12037,6 +12207,14 @@
    "start": "2027-01-05T18:00:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "rose",
+   "start": "2027-01-05T18:00:00+01:00",
+   "cinema": "De France",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -12135,6 +12313,14 @@
    "booking": ""
   },
   {
+   "film": "fleabag-national-theatre-live",
+   "start": "2027-01-06T13:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "everytime",
    "start": "2027-01-06T13:30:00+01:00",
    "cinema": "Admiral Kino",
@@ -12217,6 +12403,16 @@
    "booking": ""
   },
   {
+   "film": "rocco-e-i-suoi-fratelli-rocco-und-seine-brueder",
+   "start": "2027-01-06T19:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "blonde-venus",
    "start": "2027-01-06T19:45:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12250,6 +12446,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "was-haben-wir-gelacht",
+   "start": "2027-01-06T20:30:00+01:00",
+   "cinema": "De France",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -12323,6 +12527,14 @@
    "booking": ""
   },
   {
+   "film": "un-cinema-qui-panse-vortrag-von-brigitta-kuster",
+   "start": "2027-01-07T18:15:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-shop-around-the-corner",
    "start": "2027-01-07T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12369,6 +12581,16 @@
    "booking": ""
   },
   {
+   "film": "the-yearling",
+   "start": "2027-01-07T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "werwulf",
    "start": "2027-01-07T20:30:00+01:00",
    "cinema": "Gartenbaukino",
@@ -12411,6 +12633,16 @@
    "booking": ""
   },
   {
+   "film": "ladri-di-biciclette",
+   "start": "2027-01-08T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "werwulf",
    "start": "2027-01-08T18:00:00+01:00",
    "cinema": "Gartenbaukino",
@@ -12439,6 +12671,14 @@
    "start": "2027-01-08T20:30:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "roman-holiday",
+   "start": "2027-01-08T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -12491,6 +12731,16 @@
    "booking": ""
   },
   {
+   "film": "le-amiche-die-freundinnen",
+   "start": "2027-01-09T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "werwulf",
    "start": "2027-01-09T18:00:00+01:00",
    "cinema": "Gartenbaukino",
@@ -12512,6 +12762,16 @@
    "cinema": "Admiral Kino",
    "lang": "OV",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "la-signora-senza-camelie-die-dame-ohne-kamelien",
+   "start": "2027-01-09T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12581,6 +12841,16 @@
    "booking": ""
   },
   {
+   "film": "il-sole-negli-occhi-sonne-in-den-augen",
+   "start": "2027-01-10T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "werwulf",
    "start": "2027-01-10T18:00:00+01:00",
    "cinema": "Gartenbaukino",
@@ -12621,6 +12891,16 @@
    "booking": ""
   },
   {
+   "film": "senso-sehnsucht",
+   "start": "2027-01-10T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "werwulf",
    "start": "2027-01-10T20:30:00+01:00",
    "cinema": "Gartenbaukino",
@@ -12629,11 +12909,31 @@
    "booking": ""
   },
   {
+   "film": "processo-alla-citta-das-lied-vom-verrat",
+   "start": "2027-01-11T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "mit-einem-tiger-schlafen",
    "start": "2027-01-11T20:15:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "i-vinti-kinder-unserer-zeit",
+   "start": "2027-01-11T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12650,6 +12950,16 @@
    "cinema": "Admiral Kino",
    "lang": "OV",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "le-notti-bianche-weisse-naechte",
+   "start": "2027-01-13T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12671,11 +12981,31 @@
    "booking": ""
   },
   {
+   "film": "i-magliari-auf-st-pauli-ist-der-teufel-los",
+   "start": "2027-01-13T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "bravoe-hits-tour-2027",
    "start": "2027-01-13T20:30:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "filme-von-linda-christanell-1979-2002",
+   "start": "2027-01-14T18:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12697,11 +13027,41 @@
    "booking": ""
   },
   {
+   "film": "filme-von-linda-christanell-programm-2",
+   "start": "2027-01-14T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "filme-von-linda-christanell-programm-3",
+   "start": "2027-01-15T18:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "fjord",
    "start": "2027-01-15T20:30:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OmdU",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "bellissima",
+   "start": "2027-01-15T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12715,11 +13075,49 @@
    "booking": ""
   },
   {
+   "film": "ludwig",
+   "start": "2027-01-16T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "kino-fuer-die-kleinsten-vom-huepfem-schlittern-und-hinfallen",
+   "start": "2027-01-17T14:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "clue",
    "start": "2027-01-17T18:00:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OmdU",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "il-mio-viaggio-in-italia-my-voyage-to-italy",
+   "start": "2027-01-17T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "miracolo-a-milano-das-wunder-von-mailand",
+   "start": "2027-01-18T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12731,11 +13129,31 @@
    "booking": ""
   },
   {
+   "film": "oci-ciornie",
+   "start": "2027-01-18T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "verdaechtig-nette-nachbarn",
    "start": "2027-01-19T18:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "DF",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-31",
+   "start": "2027-01-19T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12755,10 +13173,44 @@
    "booking": ""
   },
   {
+   "film": "was-ist-film-programm-32",
+   "start": "2027-01-19T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "fjord",
    "start": "2027-01-20T10:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "domovine-homelands",
+   "start": "2027-01-20T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "heiyiren-man-in-black",
+   "start": "2027-01-20T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "tagung-nervoese-systeme",
+   "start": "2027-01-21T09:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -12779,11 +13231,29 @@
    "booking": ""
   },
   {
+   "film": "saxophon-susi-und-der-tanz-der-filmischen-signifikanten-vortrag-von-maya-garcia",
+   "start": "2027-01-21T18:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "mila-marija",
    "start": "2027-01-21T20:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "saxophon-susi",
+   "start": "2027-01-21T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12795,11 +13265,49 @@
    "booking": ""
   },
   {
+   "film": "overt-listening",
+   "start": "2027-01-22T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "peccato-che-sia-una-canaglia-schade-dass-du-eine-kanaille-bist",
+   "start": "2027-01-22T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "eternity",
    "start": "2027-01-22T22:30:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "two-lane-blacktop",
+   "start": "2027-01-23T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "ran",
+   "start": "2027-01-23T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12819,6 +13327,16 @@
    "booking": ""
   },
   {
+   "film": "il-gattopardo-der-leopard",
+   "start": "2027-01-24T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "eternity",
    "start": "2027-01-24T18:30:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -12835,6 +13353,16 @@
    "booking": ""
   },
   {
+   "film": "estate-violenta-wilder-sommer",
+   "start": "2027-01-25T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "im-schatten-der-traeume",
    "start": "2027-01-25T20:00:00+01:00",
    "cinema": "Bellaria Kino",
@@ -12843,11 +13371,71 @@
    "booking": ""
   },
   {
+   "film": "salvatore-giuliano-wer-erschoss-salvatore-g",
+   "start": "2027-01-25T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-33",
+   "start": "2027-01-26T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-34",
+   "start": "2027-01-26T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "two-lane-blacktop",
+   "start": "2027-01-27T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "classic-sneak",
    "start": "2027-01-27T20:15:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmdU",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "ran",
+   "start": "2027-01-27T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "filme-von-linda-christanell-1978-95",
+   "start": "2027-01-28T18:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12869,6 +13457,36 @@
    "booking": ""
   },
   {
+   "film": "filme-von-linda-christanell-programm-5",
+   "start": "2027-01-28T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "filme-von-linda-christanell-programm-6",
+   "start": "2027-01-29T18:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "vaghe-stelle-dellorsa-sandra",
+   "start": "2027-01-29T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "donnie-darko",
    "start": "2027-01-29T22:30:00+01:00",
    "cinema": "Filmcasino",
@@ -12882,6 +13500,26 @@
    "cinema": "Filmcasino",
    "lang": "DF",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "lo-straniero",
+   "start": "2027-01-30T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "infanzia-vocazione-e-prime-esperienze-di-giacomo-casanova-veneziano-kindheit-berufung-und-erste-erlebnisse-des-venezianers-giacomo-casanova",
+   "start": "2027-01-30T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12901,9 +13539,89 @@
    "booking": ""
   },
   {
+   "film": "metello",
+   "start": "2027-01-31T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "linnocente-die-unschuld",
+   "start": "2027-01-31T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "caro-michele-lieber-michele",
+   "start": "2027-02-01T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "speriamo-che-sia-femmina-hoffen-wir-dass-es-ein-maedchen-wird",
+   "start": "2027-02-01T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-35",
+   "start": "2027-02-02T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "the-lost-boys",
    "start": "2027-02-02T20:30:00+01:00",
    "cinema": "Admiral Kino",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-36",
+   "start": "2027-02-02T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "dimmi-che-fai-tutto-per-me-sag-mir-du-machst-alles-fuer-mich",
+   "start": "2027-02-03T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "luomo-lorgoglio-la-vendetta-mit-django-kam-der-tod",
+   "start": "2027-02-03T20:30:00+01:00",
+   "cinema": "Filmmuseum",
    "lang": "OmdU",
    "tags": [
     "Retrospektive"
@@ -12919,10 +13637,70 @@
    "booking": ""
   },
   {
+   "film": "caravaggio",
+   "start": "2027-02-04T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "abschied-in-der-nacht",
    "start": "2027-02-04T19:30:00+01:00",
    "cinema": "Bellaria Kino",
    "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "ladri-di-biciclette",
+   "start": "2027-02-04T20:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "la-signora-senza-camelie-die-dame-ohne-kamelien",
+   "start": "2027-02-05T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "processo-alla-citta-das-lied-vom-verrat",
+   "start": "2027-02-05T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "i-vinti-kinder-unserer-zeit",
+   "start": "2027-02-06T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "rocco-e-i-suoi-fratelli-rocco-und-seine-brueder",
+   "start": "2027-02-06T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
    "tags": [
     "Retrospektive"
    ],
@@ -12937,11 +13715,59 @@
    "booking": ""
   },
   {
+   "film": "kino-fuer-die-kleinsten-verkehrte-welt",
+   "start": "2027-02-07T14:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "ludwig",
+   "start": "2027-02-07T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "bellissima",
+   "start": "2027-02-08T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "tangles",
    "start": "2027-02-08T20:30:00+01:00",
    "cinema": "Filmhaus",
    "lang": "OmdU",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "il-sole-negli-occhi-sonne-in-den-augen",
+   "start": "2027-02-08T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-37",
+   "start": "2027-02-09T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -12953,6 +13779,16 @@
    "booking": ""
   },
   {
+   "film": "was-ist-film-programm-38",
+   "start": "2027-02-09T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "mila-marija",
    "start": "2027-02-10T15:00:00+01:00",
    "cinema": "Filmcasino",
@@ -12961,10 +13797,80 @@
    "booking": ""
   },
   {
+   "film": "senso-sehnsucht",
+   "start": "2027-02-10T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "das-andere-leben",
    "start": "2027-02-10T19:30:00+01:00",
    "cinema": "Bellaria Kino",
    "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "miracolo-a-milano-das-wunder-von-mailand",
+   "start": "2027-02-10T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "le-amiche-die-freundinnen",
+   "start": "2027-02-11T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "le-notti-bianche-weisse-naechte",
+   "start": "2027-02-11T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "i-soliti-ignoti",
+   "start": "2027-02-12T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "risate-di-gioia-dieb-aus-leidenschaft",
+   "start": "2027-02-12T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "il-gattopardo-der-leopard",
+   "start": "2027-02-13T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
    "tags": [
     "Retrospektive"
    ],
@@ -12979,6 +13885,104 @@
    "booking": ""
   },
   {
+   "film": "herr-schmidt-von-der-gestapo-filmische-dokumentation-einer-beamtenkarriere",
+   "start": "2027-02-14T15:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "roman-holiday",
+   "start": "2027-02-14T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "i-magliari-auf-st-pauli-ist-der-teufel-los",
+   "start": "2027-02-14T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "oci-ciornie",
+   "start": "2027-02-15T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "lo-straniero",
+   "start": "2027-02-15T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-39",
+   "start": "2027-02-16T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-40",
+   "start": "2027-02-16T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "peccato-che-sia-una-canaglia-schade-dass-du-eine-kanaille-bist",
+   "start": "2027-02-17T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "vaghe-stelle-dellorsa-sandra",
+   "start": "2027-02-17T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "infanzia-vocazione-e-prime-esperienze-di-giacomo-casanova-veneziano-kindheit-berufung-und-erste-erlebnisse-des-venezianers-giacomo-casanova",
+   "start": "2027-02-18T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "erinnerungen-eines-waldes",
    "start": "2027-02-18T20:15:00+01:00",
    "cinema": "Filmcasino",
@@ -12987,11 +13991,111 @@
    "booking": ""
   },
   {
+   "film": "metello",
+   "start": "2027-02-18T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "linnocente-die-unschuld",
+   "start": "2027-02-19T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "estate-violenta-wilder-sommer",
+   "start": "2027-02-19T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "salvatore-giuliano-wer-erschoss-salvatore-g",
+   "start": "2027-02-20T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "caro-michele-lieber-michele",
+   "start": "2027-02-20T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "kino-fuer-die-kleinsten-vom-huepfem-schlittern-und-hinfallen",
    "start": "2027-02-21T11:00:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OV",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "speriamo-che-sia-femmina-hoffen-wir-dass-es-ein-maedchen-wird",
+   "start": "2027-02-21T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "caravaggio",
+   "start": "2027-02-21T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "ladri-di-biciclette",
+   "start": "2027-02-22T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "the-rocky-horror-picture-show-3",
+   "start": "2027-02-22T20:00:00+01:00",
+   "cinema": "Bellaria Kino",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "miracolo-a-milano-das-wunder-von-mailand",
+   "start": "2027-02-22T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   }
  ]
