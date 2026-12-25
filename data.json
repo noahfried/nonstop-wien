@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:45+01:00",
+ "updated": "2026-12-25T11:54+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -221,27 +221,6 @@
    "score": 14
   },
   {
-   "slug": "als-der-weihnachtsmann-vom-himmel-fiel",
-   "title": "Als der Weihnachtsmann vom Himmel fiel",
-   "url": "https://nonstopkino.at/movies/als-der-weihnachtsmann-vom-himmel-fiel/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/d2d63afe-985d-4cdf-9835-630933a39eb1.jpg?fit=max&w=120",
-   "director": "Oliver Dieckmann",
-   "cast": "Alexander Scheer, Noah Kraus, Jessica Schwarz, Fritz Karl, Volker Lechtenbrink",
-   "year": 2011,
-   "runtime": 107,
-   "spoken": "Deutsch",
-   "synopsis": "Ben (Noah Kraus) fühlt sich in dem neuen Örtchen überhaupt nicht wohl. Seine Mutter (Jessica Schwarz) hat alle Hände voll zu tun, denn sie eröffnet einen Schokoladenladen. Und Charlotte (Mercedes Jadea Diaz), seine Nachbarin, scheint eine kleine Zicke zu sein. Aber dann fällt plötzlich Niklas Julebukk (Alexander Scheer), der letzte echte Weihnachtsmann, vom Himmel. Er, der wahre Kinderwünsche erfüllen kann, ist auf der Flucht vor Waldemar Wichteltod (Volker Lechtenbrink) und dessen Armee von Nussknackern. Diese wollen das Fest der Freude in eine reine Konsumorgie verwandeln. Sie haben alle Weihnachtshelfer eingesperrt und wollen Niklas vereisen. Ben hilft dem Weihnachtsmann selbstverständlich und Charlotte schliesst sich an, Wichteltod aufzuhalten und Weihnachten zu retten.",
-   "imdb": "tt1794725",
-   "rating": 5.6,
-   "votes": 320,
-   "genres": [
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ],
-   "score": 0
-  },
-  {
    "slug": "amarga-navidad-bitteres-fest",
    "title": "Bitteres Fest (Amarga navidad)",
    "url": "https://nonstopkino.at/movies/amarga-navidad-bitteres-fest/",
@@ -362,19 +341,6 @@
     "Documentary"
    ],
    "score": 0
-  },
-  {
-   "slug": "auf-der-suche-nach-der-weihnachtswerkstatt",
-   "title": "Auf der Suche nach der Weihnachtswerkstatt",
-   "url": "https://nonstopkino.at/movies/auf-der-suche-nach-der-weihnachtswerkstatt/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/97366d8f-0a7c-4f4a-b9d5-69afe88fba59.jpeg?fit=max&w=120",
-   "director": "Mette Rank Tange, Rasmus A. Sivertsen",
-   "cast": "",
-   "year": 2026,
-   "runtime": 71,
-   "spoken": "Norwegisch (Nynorsk)",
-   "synopsis": "Ein neues Weihnachtswunder aus Norwegen für die ganze Familie nach dem Kinderbuch von Thorbjørn Egner. Als der Weihnachts-Wunschzettel der 9jährigen Mari spurlos verschwindet und ein geheimnisvoller Handschuh auftaucht, macht sie sich gemeinsam mit ihrem weihnachtsmüden Vater und ihrer furchtlosen Großmutter auf die Suche nach der Werkstatt des Weihnachtsmanns. Während sie gegen Schneestürme und einen widerborstigen Elfen ankämpfen müssen, entdecken sie, dass der wahre Zauber von Weihnachten nicht in Geschenken liegt – sondern in Liebe und gegenseitigem Vertrauen.",
-   "score": null
   },
   {
    "slug": "auf-trockenen-graesern",
@@ -3201,27 +3167,6 @@
    "score": 6
   },
   {
-   "slug": "love-actually",
-   "title": "Love Actually (Tatsächlich… Liebe)",
-   "url": "https://nonstopkino.at/movies/love-actually/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/3cff7cc1-c14c-42a9-ba9c-e66cb24690b3.jpg?fit=max&w=120",
-   "director": "Richard Curtis",
-   "cast": "Hugh Grant, Martine McCutcheon, Liam Neeson, Thomas Sangster, Colin Firth u.a.",
-   "year": 2003,
-   "runtime": 135,
-   "spoken": "",
-   "synopsis": "LOVE ACTUALLY hat Frank Capras Klassiker „It’s A Wonderful Life“ als Weihnachtsfilm schlechthin inzwischen abgelöst. Die Mischung aus Liebesfilm, Satire und Märchen funktioniert bestens, nicht zuletzt wegen der schwungvollen Inszenierung und der Besetzung – von Hugh Grant über Emma Thompson, Keira Knightley, Alan Rickman, Bill Nighy, Laura Linney und Colin Firth hatten alle sichtlich Spaß bei den Dreharbeiten. Wir finden, man kann sich diesen Weihnachtsfilm aller Weihnachtsfilme ruhig einmal im Kino ansehen!",
-   "imdb": "tt0314331",
-   "rating": 7.5,
-   "votes": 591512,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "score": 66
-  },
-  {
    "slug": "love-von-gaspar-noe",
    "title": "Love von Gaspar Noé",
    "url": "https://nonstopkino.at/movies/love-von-gaspar-noe/",
@@ -3374,8 +3319,8 @@
    "cast": "Julie Andrews, Dick Van Dyke, David Tomlinson, Glynis Johns, Hermione Baddeley, Karen Dotrice, Matthew Garber",
    "year": 1964,
    "runtime": 139,
-   "spoken": "",
-   "synopsis": "In diesem wunderschönen Musical, eine Mischung aus Real- und Animationsfilm, reisen die Kinder Jane und Michael mit ihrem neuen Kindermädchen Mary Poppins in Phantasiewelten, lernen dass Arbeiten und Aufräumen manchmal sogar Spaß machen kann und erleben viele magische Momente. Die Ausflüge führen sie über die Dächer der Stadt, durch die Straßen von London und in die bunte Welt hinter den gemalten Straßenbildern. Einfach nur Supercalifragilisticexplialigetisch! regulär: nonstop gültig SCHINKEN am 15.12.24 im Gartenbaukino: 3 Euro Aufpreis mit nonstop",
+   "spoken": "Englisch",
+   "synopsis": "London, um 1910. Michael und Jane Banks werden von ihren Eltern vernachlässigt. Mr. Banks ist ein Bankangestellter, in dessen striktem Tagesablauf die Kinder kaum Platz haben, und Mrs. Banks verwendet ihre Zeit hauptsächlich für ihren Kampf um das Frauenwahlrecht in der Suffragetten-Bewegung. Die Kinder vergraulen ein Kindermädchen nach dem anderen, ehe sich der Wind dreht und buchstäblich Mary Poppins ins Haus geflattert kommt. Sie erobert die Herzen von Jane und Michael im Nu. Gemeinsam mit Bert, einem Freund Marys, erleben die Kinder die erstaunlichsten Abenteuer...",
    "imdb": "tt0058331",
    "rating": 7.8,
    "votes": 201992,
@@ -3384,7 +3329,7 @@
     "Family",
     "Fantasy"
    ],
-   "score": 48
+   "score": 54
   },
   {
    "slug": "mein-nachbar-totoro",
@@ -5124,27 +5069,6 @@
    "score": 16
   },
   {
-   "slug": "the-wizard-of-oz",
-   "title": "Der Zauberer von Oz (The Wizard of Oz)",
-   "url": "https://nonstopkino.at/movies/the-wizard-of-oz/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/8346b8fd-4967-4460-8772-bbca1152d557.jpg?fit=max&w=120",
-   "director": "Victor Fleming, George Cukor, Mervyn LeRoy, Norman Taurog, King Vidor",
-   "cast": "Judy Garland, Frank Morgan, Ray Bolger, Bert Lahr, Jack Haley",
-   "year": 1939,
-   "runtime": 102,
-   "spoken": "Englisch",
-   "synopsis": "Ein unzählige Male zitierter Urtext des amerikanischen Kinos: ein Selbstfindungsmythos, ein Technicolor-Rausch, ein (abseits der offiziellen Credits-Nennung) von mehreren Regisseuren und noch viel mehr Drehbuchautoren bis zur Traumfabrik-Kenntlichkeit entstellter Horrortrip, also: ein Märchen. Judy Garland wird aus dem sepiabraunen Frieden des bäuerlichen Kansas per Wirbelsturm ins Wunderland Oz katapultiert, wo sie neue, furchtsame Freunde, böse und gute Hexen, die ebenso niedlichen wie grauenvollen Munchkins und viele andere Seltsamkeiten findet. In Begleitung von Vogelscheuche, Löwe und Blechmann zieht sie los, dem mächtigen Zauberer von Oz ihre Bitten vorzutragen. Dessen Ruf verdankt sich aber, ganz wie beim Hollywood-Spektakel selbst, bloß Mundpropaganda und Illusionsmaschinerie – das Glück muss man schon selber finden, somewhere over the rainbow. Und sei es nur im Traum. (C.H.)",
-   "imdb": "tt0032138",
-   "rating": 8.1,
-   "votes": 476368,
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "score": 71
-  },
-  {
    "slug": "the-yearling",
    "title": "The Yearling",
    "url": "https://nonstopkino.at/movies/the-yearling/",
@@ -5616,6 +5540,32 @@
    "score": 6
   },
   {
+   "slug": "was-ist-film-programm-41",
+   "title": "Was ist Film – Programm 41",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-41/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/63d1602a-f413-481f-a784-4ff8cc96746b.jpeg?fit=max&w=120",
+   "director": "Robert Breer",
+   "cast": "",
+   "year": 1996,
+   "runtime": 73,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film aus-einandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Ös-terreichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 41 Robert Breer Un Miracle 1954, 16mm, 33 sek (16 B/Sek) Form Phases #4 1954, 16mm, 3 min Cats 1956, 16mm, 1 min 22 sek Recreation 1956, 16mm, 1 min 28 sek A Man and His Dog Out for Air 1957, 16mm, 2 min Jamestown Baloos 1957, 16mm, 5 min Eyewash 1959, 16mm, 3 min Blazes 1961, 16mm, 3 min Breathing 1963, 16mm, 5 min Fist Fight 1964, 16mm, 9 min 66 1966, 16mm, 5 min 69 1968, 16mm, 5 min 70 1970, 16mm, 4 min Gulls and Buoys 1972, 16mm, 7 min Fuji 1974, 16mm, 9 min Rubber Cement 1976, 16mm, 10 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-42",
+   "title": "Was ist Film – Programm 42",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-42/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/62b8cee4-2adc-4e43-b623-8baa7ec014b8.jpeg?fit=max&w=120",
+   "director": "Robert Breer",
+   "cast": "",
+   "year": 1996,
+   "runtime": 61,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film aus-einandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Ös-terreichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 42 Robert Breer 77 1977, 16mm, 7 min LMNO 1978, 16mm, 9 min T. Z. 1979, 16mm, 8 min Swiss Army Knife with Rats and Pigeons 1980, 16mm, 6 min Trial Balloons 1982, 16mm, 5 min Bang! 1986, 16mm, 10 min A Frog on the Swing 1988, 16mm, 6 min Sparkill Ave! 1992, 16mm, 5 min Time Flies 1997, 16mm, 5 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
    "slug": "way-out-west",
    "title": "Way Out West",
    "url": "https://nonstopkino.at/movies/way-out-west/",
@@ -5802,27 +5752,6 @@
    "score": 97
   },
   {
-   "slug": "wo-die-wilden-kerle-wohnen-dt-fassung",
-   "title": "Wo die wilden Kerle wohnen",
-   "url": "https://nonstopkino.at/movies/wo-die-wilden-kerle-wohnen-dt-fassung/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/9434ea9d-c4b9-438c-adee-18d46e20c5fb.jpg?fit=max&w=120",
-   "director": "Spike Jonze",
-   "cast": "Max Records, Catherine O'Hara, Forest Whitaker",
-   "year": 2009,
-   "runtime": 101,
-   "spoken": "",
-   "synopsis": "Eines der berühmtesten Kinderbücher der Weltliteratur, kongenial verfilmt von Independent-Regisseur Spike Jonze. Es ist die Geschichte des ebenso unbändigen wie sensiblen Jungen Max, der sich zu Hause missverstanden fühlt und dorthin flieht, wo die wilden Kerle wohnen. Max erreicht eine Insel, auf der er geheimnisvollen Wesen begegnet, deren ungestüme Taten absolut unvorhersehbar sind. Max wird ihr König – was aber bei solchen Untertanen oft ganz schön schwierig ist.",
-   "imdb": "tt0386117",
-   "rating": 6.7,
-   "votes": 113070,
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Family"
-   ],
-   "score": 32
-  },
-  {
    "slug": "you-can-see-everything",
    "title": "You Can See Everything",
    "url": "https://nonstopkino.at/movies/you-can-see-everything/",
@@ -5866,152 +5795,6 @@
   }
  ],
  "screenings": [
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-24T12:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wo-die-wilden-kerle-wohnen-dt-fassung",
-   "start": "2026-12-24T12:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "weihnachten-der-tiere",
-   "start": "2026-12-24T12:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "als-der-weihnachtsmann-vom-himmel-fiel",
-   "start": "2026-12-24T12:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-unendliche-geschichte",
-   "start": "2026-12-24T13:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "mein-nachbar-totoro",
-   "start": "2026-12-24T13:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "mary-poppins",
-   "start": "2026-12-24T13:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "morgen-findus-wirds-was-geben",
-   "start": "2026-12-24T13:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-12-24T13:20:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-24T13:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-wizard-of-oz",
-   "start": "2026-12-24T14:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "auf-der-suche-nach-der-weihnachtswerkstatt",
-   "start": "2026-12-24T14:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "das-wandelnde-schloss",
-   "start": "2026-12-24T15:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-24T15:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "love-actually",
-   "start": "2026-12-24T15:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-holiday",
-   "start": "2026-12-24T15:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "casablanca",
-   "start": "2026-12-24T18:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
   {
    "film": "dune-part-three",
    "start": "2026-12-25T13:45:00+01:00",
@@ -14093,6 +13876,26 @@
    "start": "2027-02-22T20:30:00+01:00",
    "cinema": "Filmmuseum",
    "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-41",
+   "start": "2027-02-23T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-42",
+   "start": "2027-02-23T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
    "tags": [
     "Retrospektive"
    ],
