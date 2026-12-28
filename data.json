@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:35+01:00",
+ "updated": "2026-12-28T13:01+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -43,27 +43,6 @@
    ],
    "favorite": true,
    "score": 55
-  },
-  {
-   "slug": "a-night-at-the-opera",
-   "title": "A Night at the Opera",
-   "url": "https://nonstopkino.at/movies/a-night-at-the-opera/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/52dfdb05-1763-4846-87a4-6d2d6680ec7e.jpg?fit=max&w=120",
-   "director": "Sam Wood",
-   "cast": "Chico Marx, Groucho Marx, Harpo Marx, Kitty Carlisle, Margaret Dumont, Sig Ruman",
-   "year": 1935,
-   "runtime": 91,
-   "spoken": "",
-   "synopsis": "MGM versuchte den anarchischen Reiz der Marx Brothers zu mildern, indem deren Komik publikumsträchtige Romanzen beigemengt wurden: ein Unterfangen, das den unerhörten Humor der Brüder nur sehr langsam auszuhöhlen vermochte. A Night at the Opera, das erste und erfolgreichste MGM-Marx-Werk, ist laut Groucho „der beste unserer Filme“ und hat – nicht nur wegen der unsterblichen Kabinen-Szene – Chaplin und Brecht, Ionesco und Dalí als vorbehaltlose Fans. Guy Alombert über die Marx Brothers: „Unerbittliche Poesie, fast ebenso rabiater Frauenhass, unersättliche Geldgier und ein dämonischer Hass auf die Dummheit.“ (Christoph Huber) Foto: Österreichisches Filmmuseum",
-   "imdb": "tt0026778",
-   "rating": 7.8,
-   "votes": 37037,
-   "genres": [
-    "Comedy",
-    "Music",
-    "Musical"
-   ],
-   "score": 32
   },
   {
    "slug": "a-night-in-casablanca",
@@ -448,27 +427,6 @@
    "score": 32
   },
   {
-   "slug": "aufregung-um-weihnachten",
-   "title": "Aufregung um Weihnachten",
-   "url": "https://nonstopkino.at/movies/aufregung-um-weihnachten/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/88376c4b-3899-400b-af50-a9e73b343479.jpeg?fit=max&w=120",
-   "director": "Varis Brasla",
-   "cast": "Kaspars Adamsons, Roberts Bekeris, Nora Bidere, Indra Burkovska, Edgars Eglitis, Dace Eversa",
-   "year": 1993,
-   "runtime": 72,
-   "spoken": "Lettisch",
-   "synopsis": "Das Ehepaar Cirulitis versucht seinen fünf Kindern ein schönes Weihnachtsfest zu bereiten. Doch als der Vater – ein Musiklehrer – seinen ersehnten Arbeitsplatz nicht bekommt und der Hausbesitzer auch noch die Wohnung aufkündigen will, kann nur noch ein Wunder den Weihnachtsabend retten … Ein mehrfach ausgezeichneter Kinderfilm, der ohne große Spezialeffekte den Kindern das Warten auf den kommen- den 24. Dezember erleichtert. (Raimund Fritz)",
-   "imdb": "tt0220869",
-   "rating": 7.7,
-   "votes": 295,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "score": 0
-  },
-  {
    "slug": "back-to-the-future",
    "title": "Back to the Future",
    "url": "https://nonstopkino.at/movies/back-to-the-future/",
@@ -720,25 +678,6 @@
     "Biography",
     "Documentary",
     "Music"
-   ],
-   "score": 0
-  },
-  {
-   "slug": "bruno-der-junge-kreisky",
-   "title": "Bruno – Der junge Kreisky",
-   "url": "https://nonstopkino.at/movies/bruno-der-junge-kreisky/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/3041b8e0-8aa0-45a6-b584-f5cad07ea55f.jpg?fit=max&w=120",
-   "director": "Harald Sicheritz",
-   "cast": "Nils Arztmann, Maya Unger, Soi Schüssler, Noah Perktold",
-   "year": 2026,
-   "runtime": 116,
-   "spoken": "Deutsch",
-   "synopsis": "Österreichische Politik ist meist nur in Form von Dokumentarfilmen explizit Thema im österreichischen Kino. Nun hat Harald Sicheritz einer der prägendsten Figuren der Zweiten Republik ein erstes Biopic gewidmet. Wie dem Titel zu entnehmen ist, richtet der Film seinen Fokus allerdings auf die frühen Jahre des späteren Bundeskanzlers und erzählt in opulenten Bildern davon, wie der Sohn aus gutbürgerlichem Haus sich in den 1920er-Jahren in der sozialistischen Arbeiterjugend bewährt und dabei aus seinem näheren Umfeld Skepsis und Widerstand erfährt. Inmitten einer sich zunehmend radikalisierenden Gesellschaft setzen er und seine Genoss:innen mit ihren Aktionen auch ihr Leben aufs Spiel. Eine bis in kleinste Nebenrollen prominent besetzte, mitreißend-modern inszenierte Geschichtsstunde. (Florian Widegger)",
-   "imdb": "tt36472663",
-   "rating": 6.7,
-   "votes": 101,
-   "genres": [
-    "History"
    ],
    "score": 0
   },
@@ -1139,6 +1078,27 @@
    "spoken": "Deutsch",
    "synopsis": "Die Verfilmung von Alexander Lernet-Holenias Novelle Der 20. Juli zählt zu den wenigen österreichischen Nachkriegsspielfilmen, die sich unmittelbar mit den Themen Nationalsozialismus und Widerstand auseinandersetzen. Die Freundschaft zwischen der Jüdin Suzette und Elisabeth, die mit ihrem kriegsverwundeten Ehemann kämpft, wird auf eine harte Probe gestellt. Als Suzettes Ehemann stirbt, setzt Elisabeth alles daran, die Freundin in Sicherheit zu bringen – und damit ihr eigenes Leben aufs Spiel. Die hochkarätig besetzte Produktion verwebt Politisches und Privates auf schicksalhafte Weise ineinander und stellt dem Publikum dringende Gewissensfragen. Erni Mangold besorgt in ihrer ersten Filmrolle zwar kaum mehr als den optischen Aufputz im Gestapo-Büro, hat es aber dennoch faustdick hinter den Ohren. (Florian Widegger) Mit einer Einführung von Florian Widegger",
    "score": null
+  },
+  {
+   "slug": "das-getraeumte-abenteuer",
+   "title": "Das geträumte Abenteuer",
+   "url": "https://nonstopkino.at/movies/das-getraeumte-abenteuer/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/fc19a517-15b6-464e-ab83-97730de5b7b7.jpg?fit=max&w=120",
+   "director": "Valeska Grisebach",
+   "cast": "Yana Radeva, Syuleyman Letifov, Stoicho Kostadinov",
+   "year": 2026,
+   "runtime": 164,
+   "spoken": "Bulgarisch",
+   "synopsis": "Die Archäologin Veska ist für ein Ausgrabungsprojekt in ihre Heimatstadt Svilengrad zurückgekehrt, in die Grenzregion zwischen Bulgarien, Griechenland und der Türkei. Überraschend trifft sie auf Said, einen alten Bekannten aus den Rhodopen, den undurchsichtige Geschäfte nach Svilengrad geführt haben. Saïds Auto ist gestohlen worden, und Veska lädt ihn ein, den Tag mit ihr auf der Ausgrabungsstätte zu verbringen. Es ist ein glücklicher Tag voller Vertrautheit, ein Tag wie ein Versprechen. Am nächsten Morgen ist Said verschwunden. Veska folgt den Spuren Saids und dringt dabei immer tiefer in die verborgenen Schichten und Verhältnisse der Stadt und ihrer Menschen vor – Geschichten aus der Zeit des großen Umbruchs in den 90er Jahren, von Freiheit und geplatzten Träumen, Gewalt und schnellem Geld. Was hat Said mit Iliya zu tun, dem mächtigen Mann im Hintergrund, bei dem alle Fäden zusammenzulaufen scheinen? Veska ist gezwungen, sich ihren eigenen Erinnerungen zu stellen. Unterstützt von ihren Freundinnen und Freunden aus Svilengrad, beginnt sie, ihre eigene Geschichte zu schreiben.",
+   "imdb": "tt21188986",
+   "rating": 6.5,
+   "votes": 539,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "score": 3
   },
   {
    "slug": "das-kleine-gespenst",
@@ -1843,6 +1803,19 @@
    "score": null
   },
   {
+   "slug": "drei-haselnuesse-fuer-aschenbroedel",
+   "title": "Drei Haselnüsse für Aschenbrödel",
+   "url": "https://nonstopkino.at/movies/drei-haselnuesse-fuer-aschenbroedel/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/878d11cb-42bc-4067-9c81-9240acd46ee2.png?fit=max&w=120",
+   "director": "Václav Vorlíček",
+   "cast": "Libuše Šafránková, Pavel Trávníček, Carola Braunbock, Rolf Hoppe u.a.",
+   "year": 1973,
+   "runtime": 86,
+   "spoken": "Tschechisch, Deutsch",
+   "synopsis": "Weihnachten ohne DREI HASELNÜSSE FÜR ASCHENBRÖDEL? Unerhört! Die unvergessliche Kult- und Koproduktion der ehemaligen Tschechoslowakei und der DDR von 1973 ist aus der Adventzeit nicht wegzudenken und erfreut sich seit jeher größter Beliebtheit in divesen europäischen Ländern. Aschenbrödel lebt unter der Herrschaft ihrer Stiefmutter und muss schwere Arbeiten verrichten. Doch sie ist alles andere als hilflos: Sie reitet, klettert, schießt mit Pfeil und Bogen und lässt sich ihren Witz und ihre Freiheit nicht nehmen. Als sie im Wald einem Prinzen begegnet, beginnt ein märchenhaftes Spiel um Liebe, Mut und drei geheimnisvolle Haselnüsse, die ihr wundersame Verwandlungen ermöglichen. Regisseur Václav Vorlíček verbindet die Erzählung der tschechischen Märchenautorin Božena Němcová mit verschneiten Landschaften, prächtigen Schlössern, charmantem Humor und der unvergesslichen Musik von Karel Svoboda. Anders als viele klassische Märchen wartet diese Aschenbrödel-Figur nicht darauf, gerettet zu werden, sondern nimmt ihr Schicksal selbst in die Hand – mit Köpfchen, Können und Selbstvertrauen. Das URANIA CEENEMA macht den zeitlosen Märchenklassiker in der Vorweihnachtszeit im 35-mm-Format zu einem besonders magischen Kinoerlebnis.",
+   "score": null
+  },
+  {
    "slug": "dune-part-three",
    "title": "Dune: Part Three",
    "url": "https://nonstopkino.at/movies/dune-part-three/",
@@ -1887,27 +1860,6 @@
    "score": 94
   },
   {
-   "slug": "ebenezer-eine-weihnachtsgeschichte",
-   "title": "Ebenezer – Eine Weihnachtsgeschichte",
-   "url": "https://nonstopkino.at/movies/ebenezer-eine-weihnachtsgeschichte/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/b331b1d3-777c-405a-83f2-48ca5a34eaca.jpg?fit=max&w=120",
-   "director": "Ti West",
-   "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Sam Claflin, Tramell Tillman",
-   "year": 2026,
-   "runtime": 115,
-   "spoken": "Englisch",
-   "synopsis": "Eine spannende Geistergeschichte, die in Dickens' London spielt und der übernatürlichen Reise eines Mannes folgt, um sich seiner Vergangenheit, Gegenwart und Zukunft zu stellen, während er um eine zweite Chance auf Erlösung kämpft.",
-   "imdb": "tt38773219",
-   "rating": 7.2,
-   "votes": 28626,
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "score": 45
-  },
-  {
    "slug": "edward-scissorhands",
    "title": "EDWARD SCISSORHANDS",
    "url": "https://nonstopkino.at/movies/edward-scissorhands/",
@@ -1927,6 +1879,25 @@
     "Romance"
    ],
    "score": 77
+  },
+  {
+   "slug": "eighty-plus-restitucija-ili-san-i-java-stare-garde",
+   "title": "Eighty Plus (Restitucija, ili, San i java stare garde)",
+   "url": "https://nonstopkino.at/movies/eighty-plus-restitucija-ili-san-i-java-stare-garde/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/dfd6451c-fd1d-41a2-a24f-6c630c72b02f.jpeg?fit=max&w=120",
+   "director": "Želimir Žilnik",
+   "cast": "Milan Kovačević, Milivoj Kiždobranski, Vera Hrćan Ostojić, Mirjana Gardinovački",
+   "year": 2025,
+   "runtime": 117,
+   "spoken": "Serbisch, Slowenisch",
+   "synopsis": "Manchmal kommt das größte Abenteuer erst mit 80. Als der in Wien lebende Jazzmusiker Stevan erfährt, dass ihm das im Zweiten Weltkrieg enteignete Elternhaus in Serbien zurückgegeben werden soll, macht er sich auf eine Reise in seine Vergangenheit. Zwischen alten Freundschaften, neuen Begegnungen und unerwarteten Wendungen wird aus einer scheinbar einfachen Restitution eine ebenso berührende wie humorvolle Spurensuche nach Heimat, Erinnerung und einem Leben, das noch lange nicht zu Ende erzählt ist. Mit EIGHTY PLUS beweist der serbische Regie-Altmeister Želimir Žilnik einmal mehr, warum er zu den wichtigsten Stimmen des osteuropäischen Kinos zählt. In seiner unverwechselbaren Mischung aus Dokumentarfilm und Fiktion verbindet der Goldene-Bär-Gewinner mit viel Wärme und liebevollem Blick persönliche Geschichten mit gesellschaftlichen Fragen über Eigentum, Identität und die Folgen der Geschichte. Getragen vom charismatischen Laiendarsteller Milan Kovačević und ausgezeichnet mit dem FIPRESCI-Preis, ist EIGHTY PLUS ein kluges, lebensfrohes Roadmovie durch das heutige Serbien und zeigt, dass Neuanfänge kein Alter kennen. Ein ebenso leichtfüßiges wie tiefgründiges Kinoerlebnis über das Erinnern, das Älterwerden und Menschen, die viel zu selten im Mittelpunkt stehen.",
+   "imdb": "tt35494621",
+   "rating": 7.1,
+   "votes": 71,
+   "genres": [
+    "Drama"
+   ],
+   "score": 0
   },
   {
    "slug": "ein-tag-ohne-frauen",
@@ -2203,28 +2174,6 @@
    ],
    "favorite": true,
    "score": 97
-  },
-  {
-   "slug": "fargo",
-   "title": "Fargo",
-   "url": "https://nonstopkino.at/movies/fargo/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/dcdc259b-ff7b-46be-982e-591f02461dce.png?fit=max&w=120",
-   "director": "Joel Coen, Ethan Coen",
-   "cast": "Frances McDormand, William H. Macy, Peter Stormare, Steve Buscemi",
-   "year": 1996,
-   "runtime": 98,
-   "spoken": "Englisch",
-   "synopsis": "Jerry Lundegaard hat sich verrannt. Ein Autohändler mit zu wenig Geld und zu viel Selbstüberschätzung, der dem Unausweichlichen in verzweifelter Versteinerung entgegen grinst. Sein Plan, eine Entführung zu inszenieren, wirkt von Beginn an wie ein Kartenhaus im Schneesturm. Die Männer, die er dafür anheuert, sind weit davon entfernt, Profis zu sein. Bald liegt Blut auf dem Eis. Polizistin Marge Gunderson folgt den Spuren mit klarem Blick und ruhiger Stimme. Sie urteilt nicht, sie versteht. Frances McDormand stapft hochschwanger durch diese Elegie über Gier, Dummheit und das fragile Gleichgewicht zwischen Ordnung und Wahnsinn. Die Gewalt kommt plötzlich, die Dialoge sind lakonisch, die Bilder eiskalt. Minnesota Nice schützt nicht vor dem Abgrund. Aber es macht ihn erträglicher und vielleicht amüsanter. (Otto Römisch)",
-   "imdb": "tt0116282",
-   "rating": 8.1,
-   "votes": 806296,
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "favorite": true,
-   "score": 114
   },
   {
    "slug": "father-mother-sister-brother",
@@ -3057,6 +3006,27 @@
    "score": 1
   },
   {
+   "slug": "iron-boy",
+   "title": "Iron Boy",
+   "url": "https://nonstopkino.at/movies/iron-boy/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/9aa54d51-6868-4f82-853d-1e54ce5065c8.jpg?fit=max&w=120",
+   "director": "Louis Clichy",
+   "cast": "Gary Clichy, Rod Paradot, Dimitri Colas, Aurélie Vassort",
+   "year": 2027,
+   "runtime": 90,
+   "spoken": "Französisch",
+   "synopsis": "Der von Hand gezeichnete und mitreißende Film IRON BOY von Regisseur Louis Clichy (bekannt für seine Arbeit an WALL-E, OBEN und ASTERIX – IM LAND DER GÖTTER) erzählt die Geschichte eines Jungen, der seine innere und äußere Balance erst noch finden muss. Regisseur Louis Clichy, der selbst in seiner Kindheit ein Stützkorsett tragen musste, schuf einen poetischen Film über das Erwachsenwerden, der in seiner visuellen Leichtigkeit einzigartig ist. IRON BOY feierte seine von Kritik und Publikum hoch gelobte Premiere bei den Filmfestspielen in Cannes, wo er mit dem Spezialpreis der Jury in der renommierten Reihe „Un Certain Regard“ ausgezeichnet wurde. Beim Animationsfilmfestival von Annecy war er mit gleich drei Preisen der große Gewinner. Als handgezeichneter Animationsfilm und Coming-of-Age-Drama verbindet IRON BOY die persönliche Erfahrungsgeschichte von Regisseur und Animator Louis Clichy mit klassischer französischer und internationaler Animationskunst – ausgezeichnet in Cannes (Un Certain Regard) und mehrfach prämiert beim Festival d’Annecy.",
+   "imdb": "tt36639956",
+   "rating": 7.9,
+   "votes": 941,
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family"
+   ],
+   "score": 0
+  },
+  {
    "slug": "iron-winter",
    "title": "Iron Winter",
    "url": "https://nonstopkino.at/movies/iron-winter/",
@@ -3253,6 +3223,27 @@
    "score": 116
   },
   {
+   "slug": "kazim-unfinished",
+   "title": "Kazim: Unfinished",
+   "url": "https://nonstopkino.at/movies/kazim-unfinished/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/63478db4-4ac4-4ad2-a097-3c801074d25e.jpeg?fit=max&w=120",
+   "director": "Özcan Alper",
+   "cast": "Cem Yiğit Üzümoğlu, Ayça Bingöl, Fikret Kuşkan, Şifanur Gül",
+   "year": 2027,
+   "runtime": 135,
+   "spoken": "Türkisch",
+   "synopsis": "KAZIM: UNFINISHED erzählt von Musik als Ausdruck von Widerstand, Zugehörigkeit und Hoffnung – und von einem außergewöhnlichen Künstler, dessen viel zu kurzes Leben eine unvollendete Geschichte hinterließ. Aufgewachsen an der türkischen Schwarzmeerküste im Schatten der Tschernobyl-Katastrophe, findet Kazım Koyuncu in der Musik seine Stimme. Im Istanbuler Stadtviertel Beyoğlu der politisch bewegten 1990er Jahre verbindet er traditionelle Klänge des Tulums und der Laute mit rebellischem Rock und der lasischen Sprache. Mit der Gründung von Zuğaşi Berepe, der ersten Rockband, die auf Lasisch singt, beginnt eine musikalische Reise, die weit über die Grenzen seiner Heimat hinausreicht. Regisseur Özcan Alper zeichnet das bewegende Porträt eines Musikers, der kulturelle Identität, künstlerische Freiheit und gesellschaftliches Engagement untrennbar miteinander verband. Auch die ökologischen und gesundheitlichen Folgen des Atomreaktorunfalls in Tschernobyl für seine Heimatregion und sein Einsatz für die Menschen vor Ort prägen seine Geschichte. Insbesondere in der Schwarzmeerregion hat Kazım Koyuncu bis heute einen hohen Stellenwert. Neben langjährigen Fans bietet der Film auch jüngeren Generationen die Möglichkeit, einen der prägendsten Musiker der Region und seine Geschichte kennenzulernen.",
+   "imdb": "tt43641250",
+   "rating": null,
+   "votes": 0,
+   "genres": [
+    "Biography",
+    "Drama",
+    "Music"
+   ],
+   "score": 0
+  },
+  {
    "slug": "ken-russells-the-devils-directors-cut",
    "title": "Ken Russell’s The Devils (Director’s Cut)",
    "url": "https://nonstopkino.at/movies/ken-russells-the-devils-directors-cut/",
@@ -3287,6 +3278,19 @@
    "score": null
   },
   {
+   "slug": "kino-fuer-die-kleinsten-farben-klingen-toene-springen",
+   "title": "Kino für die Kleinsten: Farben klingen, Töne springen",
+   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-farben-klingen-toene-springen/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/68341439-fe87-49c4-ab20-3a4c6f10364f.jpg?fit=max&w=120",
+   "director": "Manuela Vladić-Maštruko, Leonid Shmelkov, Sonja Rohleder, Natalia Chernysheva",
+   "cast": "",
+   "year": null,
+   "runtime": 22,
+   "spoken": "",
+   "synopsis": "Ohne Farben wäre das Leben ganz schön langweilig. Und so lässt die kleine Schnecke alle Farben des Regenbogens auf der weißen Kinoleinwand durcheinanderwirbeln. Im Land der bunten Fabeltiere folgt Freundschaft einem besonderen Groove. Im dichten Regenwald führt ein prächtiger Paradiesvogel eindrucksvolle Tänze auf. In Afrika bekommt ein kleiner Junge Post aus der Ferne – und plötzlich ist sein Dorf mit Schnee bedeckt. Dieses musikalische Farbspektakel ist großes Ohrenkino! (Lisa Mai) Programm: Kleine Schnecke Kunterbunt (Pužić slikar) Manuela Vladić-Maštruko, 7 min, HR Hüpffrosch (Pryg-skok) Leonid Shmelkov, 5 min, RU Nest Sonja Rohleder, 4 min, DE Schneeflocke (Snejinka) Natalia Chernysheva, 6 min, RU",
+   "score": null
+  },
+  {
    "slug": "kino-fuer-die-kleinsten-laut-und-leise",
    "title": "Kino für die Kleinsten: Laut und Leise",
    "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-laut-und-leise/",
@@ -3300,6 +3304,19 @@
    "score": null
   },
   {
+   "slug": "kino-fuer-die-kleinsten-oh-was-hast-du-denn-entdeckt",
+   "title": "Kino für die Kleinsten: Oh, Was hast du denn entdeckt?",
+   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-oh-was-hast-du-denn-entdeckt/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/e7d10856-8171-40bb-b31b-2e50bc33e961.jpeg?fit=max&w=120",
+   "director": "Diverse",
+   "cast": "",
+   "year": null,
+   "runtime": 60,
+   "spoken": "Deutsch",
+   "synopsis": "Ist es möglich, an Orten, die man sehr gut kennt, etwas Aufregendes zu erleben? Wir sagen: Ja! Denn manchmal gibt es auch im eigenen Garten oder beim Spaziergang durch vertraute Gassen etwas Interessantes zu entdecken. Und mit einer Kamera in der Hand geht das noch mal besser. Denn wenn man durch sie schaut, findet man bestimmt etwas, das man so noch nie gesehen hat! (Stefan Huber) Exercise - Die kleinen Füchse R: Andrew Brand. GB 2013. Schau! R: Stefanie und Moritz Weberhofer. AT 2024. Novembre R: Marjolaine Perreten. FR 2015. One Two Tree R: Yulia Aronova. FR 2015. Posjet iz svemira R: Zlatko Grgić. YU 1964.",
+   "score": null
+  },
+  {
    "slug": "kino-fuer-die-kleinsten-platz-fuer-alle",
    "title": "Kino für die Kleinsten: Platz für alle!",
    "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-platz-fuer-alle/",
@@ -3310,6 +3327,32 @@
    "runtime": 60,
    "spoken": "Deutsch",
    "synopsis": "Lasst uns gemeinsam entdecken, wie viel Buntes und Zauberhaftes sich im Grau der Großstadt versteckt! Wir streifen durch die Straßen, geheimnisvollen Stadtbewohner*innen auf der Spur: dem riesigen Luchs, der zwischen Hochhäusern zum Internet-Star wird, den bunten Müllmonsterchen, die im Verborgenen Mauerritzen bewohnen, und Kanarienvogel Kiki, die ihre ersten Flugversuche wagt. „Hier ist Platz für alle“, ist der kleine Taschenmann überzeugt – und eine besondere Freundschaft beginnt. (Lisa Mai)",
+   "score": null
+  },
+  {
+   "slug": "kino-fuer-die-kleinsten-sonne-mond-und-sterne",
+   "title": "Kino für die Kleinsten: Sonne, Mond und Sterne",
+   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-sonne-mond-und-sterne/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/f6568e6a-3fb1-4e03-8336-5064f6c804f1.jpg?fit=max&w=120",
+   "director": "Diverse",
+   "cast": "",
+   "year": 2025,
+   "runtime": 60,
+   "spoken": "Deutsch",
+   "synopsis": "Ein leuchtendes Filmprogramm für kleine und große Träumer*innen! Was passiert, wenn die Sonne aufgeht, der Mond sich rundet und die Sterne flimmern? In diesem Kurzfilmprogramm tanzt das Sonnenlicht durch den Himmel, der Mond dient als Konzert-Kulisse, Viktoria Schmid zeigt, wie aus Schatten Kino wird, und bei Johann Lurf funkeln alle Sterne der Filmgeschichte. Mal verspielt, mal geheimnisvoll, immer voller Wunder. (Stefanie Weberhofer)",
+   "score": null
+  },
+  {
+   "slug": "kino-fuer-die-kleinsten-tierisch-was-los",
+   "title": "Kino für die Kleinsten: Tierisch was los!",
+   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-tierisch-was-los/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/776ced00-b6b5-4bc4-8507-a8c7ec2b7664.jpeg?fit=max&w=120",
+   "director": "",
+   "cast": "",
+   "year": null,
+   "runtime": null,
+   "spoken": "",
+   "synopsis": "Hier spielen große und kleine Tiere die Hauptrolle: Ein bunter Vogel fühlt sich nirgendwo zugehörig – da hilft nur gemeinsames Musizieren. Sieben Tiere entdecken eine Holzkiste … oder ist es doch ein Bett oder ein Auto? Die kleinen Schildkröten aus Steinen überwinden Hindernisse auf dem Weg ins Meer. Ein Tiger sucht in Reimen nach seinen Streifen. Und ein ordnungsliebender Tintenfisch bringt Chaos ins Aquarium. (Annelies Cuba) Programm: Coucouleurs Oana Lacroix, 6 min, CH Für immer sieben Antje Heyn, Alexander Isert, 9 min, DE Chiripajas Olga Poliektova, Jaume Quiles, 2 min, RU/ES The Missing Spots Astrid Rothaug, 2 min, AT Cats & Dogs Jesús Pérez, Gerd Gockell, 6 min, CH/DE",
    "score": null
   },
   {
@@ -3601,6 +3644,26 @@
     "Mystery"
    ],
    "score": 37
+  },
+  {
+   "slug": "lalka",
+   "title": "Lalka",
+   "url": "https://nonstopkino.at/movies/lalka/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/b4354f70-df67-498e-b8f4-7c71447e21a5.jpeg?fit=max&w=120",
+   "director": "Maciej Kawalski",
+   "cast": "Marcin Dorocinski, Kamila Urzędowska, Marek Kondrat, Andrzej Seweryn",
+   "year": 2026,
+   "runtime": 162,
+   "spoken": "Polnisch",
+   "synopsis": "Liebe, Status, Obsession und eine Gesellschaft, in der Herkunft oft mehr zählt als Talent. LALKA bringt einen der großen Klassiker der polnischen Literatur auf die Leinwand und erzählt eine Geschichte, die auch heute noch erstaunlich aktuell wirkt. Im Mittelpunkt steht Stanisław Wokulski, ein wohlhabender Kaufmann, der sich unsterblich in Izabela Łęcka verliebt. Sie ist schön, privilegiert und von den gesellschaftlichen Erwartungen ihrer Klasse geprägt. Er hat sich seinen Reichtum hart erarbeitet, bleibt für die aristokratische Welt allerdings ein Außenseiter. Um Izabelas Herz zu gewinnen, riskiert Wokulski immer mehr, bis Liebe und Ehrgeiz ihn in einen Strudel aus Illusionen und folgenschweren Entscheidungen ziehen. Basierend auf dem Meisterwerk von Bolesław Prus von 1890 entwirft der Film ein faszinierendes Panorama der polnischen Gesellschaft des 19. Jahrhunderts. Zwischen glänzenden Salons, sozialen Gegensätzen und persönlichen Sehnsüchten geht es um Klassenunterschiede, Aufstieg, Selbsttäuschung und die Frage, welchen Preis wir für Anerkennung und Liebe zu zahlen bereit sind.",
+   "imdb": "tt37082105",
+   "rating": 7.6,
+   "votes": 1950,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "score": 2
   },
   {
    "slug": "le-amiche-die-freundinnen",
@@ -4016,27 +4079,6 @@
    "score": 21
   },
   {
-   "slug": "mandy",
-   "title": "Mandy",
-   "url": "https://nonstopkino.at/movies/mandy/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/e54c099c-74bd-4c8c-86a5-fd95ff74d59f.jpg?fit=max&w=120",
-   "director": "Panos Cosmatos",
-   "cast": "Nicolas Cage, Andrea Riseborough, Linus Roache, Ned Dennehy u.a.",
-   "year": 2018,
-   "runtime": 121,
-   "spoken": "Englisch",
-   "synopsis": "Die Schattenberge, 1983. Red und Mandy führen ein liebevolles und friedliches Leben. Doch als ihr nach Kiefern duftender Zufluchtsort brutal zerstört wird, wird Red auf eine phantasmagorische Reise voller blutiger Rache und Feuer katapultiert.",
-   "imdb": "tt6998518",
-   "rating": 6.5,
-   "votes": 100637,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Horror"
-   ],
-   "score": 37
-  },
-  {
    "slug": "marianas-room",
    "title": "Mariana’s Room",
    "url": "https://nonstopkino.at/movies/marianas-room/",
@@ -4191,6 +4233,25 @@
     "War"
    ],
    "score": 6
+  },
+  {
+   "slug": "militantropos",
+   "title": "Militantropos",
+   "url": "https://nonstopkino.at/movies/militantropos/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/44969cdb-1648-473a-8ddf-96d5c0bbaa79.jpeg?fit=max&w=120",
+   "director": "Alina Gorlova, Simon Mozgovyi, Yelizaveta Smit",
+   "cast": "",
+   "year": 2025,
+   "runtime": 111,
+   "spoken": "Ukrainisch",
+   "synopsis": "Was geschieht mit dem Alltag, wenn der Krieg zu einem Teil davon wird? In MILITANTROPOS richten drei Filmschaffende ihren Blick auf Menschen, die während der russischen Invasion in der Ukraine leben. Kinder spielen, Familien suchen Schutz, Felder werden bestellt. Vertraute Routinen bestehen weiter, obwohl sich die Umstände grundlegend verändert haben. Manche verlassen ihr Zuhause, andere bleiben und versuchen, ihren eigenen Weg zu finden. Der Titel beschreibt einen Zustand, in dem der Krieg das menschliche Denken, Fühlen und Handeln zunehmend prägt. Statt eine einzelne Geschichte zu erzählen oder politische Ereignisse zu erklären, verweben Alina Gorlova, Simon Mozgovyi und Yelizaveta Smith persönliche Beobachtungen zu einem stillen, zugleich eindringlichen Porträt. Mit sorgfältig komponierten Bildern und einer atmosphärischen Klanggestaltung hält der Dokumentarfilm Momente der Angst, Zärtlichkeit, des Humors und der Nähe fest. MILITANTROPOS feierte 2025 in Cannes Premiere und lädt dazu ein, hinter die Schlagzeilen zu blicken.",
+   "imdb": "tt36554869",
+   "rating": 7.4,
+   "votes": 93,
+   "genres": [
+    "Documentary"
+   ],
+   "score": 0
   },
   {
    "slug": "minotaurus",
@@ -4707,6 +4768,25 @@
    "score": 3
   },
   {
+   "slug": "pervaneler",
+   "title": "Pervaneler",
+   "url": "https://nonstopkino.at/movies/pervaneler/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/96139c16-04e6-472a-a5ce-f188d27d1140.jpeg?fit=max&w=120",
+   "director": "Hakan Algül",
+   "cast": "Ata Demirer, Algı Eke, Furkan Andıç, ŞifanurGül, Ebru Cündübeyoğlu",
+   "year": 2026,
+   "runtime": 120,
+   "spoken": "Türkisch",
+   "synopsis": "Im idyllischen Küstenort Ayvalık an der türkischen Ägäis scheint die Zeit stillzustehen. Fischer Nejat lebt zurückgezogen mit seiner Tochter und kümmert sich um ein altes Haus mit Windmühle, in dessen Mauern die Erinnerungen an seine große, längst vergangene Liebe weiterleben. Als ein Filmteam rund um den jungen Drehbuchautor Ali in den Ort kommt, gerät Nejats beschaulicher Alltag gehörig durcheinander. Ali ist auf der Suche nach einer neuen Geschichte und findet sie ausgerechnet dort, wo Nejat seine eigene längst abgeschlossen glaubte. Zwischen Filmset und Dorfleben, alten Gefühlen und neuen Begegnungen entspinnt sich eine warmherzige Komödie über Liebe, Freundschaft und die Sehnsucht nach einem anderen Leben. Mit viel Humor, Charme und einem Hauch Melancholie erzählen Regisseur Hakan Algül und Drehbuchautor Ata Demirer in ihrem achten gemeinsamen Film von Menschen, die sich manchmal erst begegnen müssen, um ihre eigene Geschichte wiederzuentdecken, und verbinden dabei gekonnt komödiantisches Gespür mit emotionaler Tiefe. PERVANELER ist eine liebevolle Hommage an das Leben, an zweite Chancen und an all jene, die – wie Nachtfalter im Licht – ihren Sehnsüchten folgen.",
+   "imdb": "tt51099031",
+   "rating": null,
+   "votes": 0,
+   "genres": [
+    "Comedy"
+   ],
+   "score": 8
+  },
+  {
    "slug": "peter-alexander-alles-nur-aus-liebe",
    "title": "Peter Alexander: Alles nur aus Liebe",
    "url": "https://nonstopkino.at/movies/peter-alexander-alles-nur-aus-liebe/",
@@ -5193,6 +5273,25 @@
    "score": 3
   },
   {
+   "slug": "schoene-seelen",
+   "title": "Schöne Seelen",
+   "url": "https://nonstopkino.at/movies/schoene-seelen/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/b1857d55-b315-49f5-a8b4-cdbebbb20223.jpeg?fit=max&w=120",
+   "director": "Tom Schreiber",
+   "cast": "August Diehl, Josef Hader, Maya Unger, Thomas Schubert u.a.",
+   "year": 2026,
+   "runtime": 117,
+   "spoken": "Deutsch",
+   "synopsis": "Sommer 1996. Der ewig jugendliche Tagelöhner Freddy, hangelt sich von einem Gelegenheitsjob zum nächsten. Als sich spontan die Gelegenheit bietet, sein unbequemes Leben in Deutschland hinter sich zu lassen, landet er in einem Urlaubsort an der Costa Brava. Sein alter Freund Johannes, der dort eine Autovermietung leitet, verschafft ihm einen Job bei Herbert, einem Discothekenbesitzer mit dem Ruf, gerne menschliches Treibgut einzusammeln. Zunächst wähnt Freddy sich tatsächlich im Paradies, doch noch bevor die Saison vorüber ist, wird er zum Mittelpunkt des grotesken Zerfalls der Austeigergemeinschaft. Ein herrlich absurd-komisches Drama im Pop-Trash der 90er Jahre mit Josef Hader und August Diehl.",
+   "imdb": "tt43558553",
+   "rating": 6.4,
+   "votes": 53,
+   "genres": [
+    "Drama"
+   ],
+   "score": 0
+  },
+  {
    "slug": "sedmikrasky-tausendschoenchen",
    "title": "Sedmikrásky (Tausendschönchen)",
    "url": "https://nonstopkino.at/movies/sedmikrasky-tausendschoenchen/",
@@ -5509,6 +5608,26 @@
    "score": 26
   },
   {
+   "slug": "the-altar-boys-ministranci",
+   "title": "The Altar Boys (Ministranci)",
+   "url": "https://nonstopkino.at/movies/the-altar-boys-ministranci/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/c45f1fe9-80e4-4ce2-b113-07b740827b59.jpeg?fit=max&w=120",
+   "director": "Piotr Domalewski",
+   "cast": "Tobiasz Wajda, Bruno Blach-Baar, Mikolaj Juszczyk",
+   "year": 2025,
+   "runtime": 106,
+   "spoken": "Polnisch",
+   "synopsis": "Was passiert, wenn vier Ministranten beschließen, die Welt zu retten – und dabei heimlich die Beichte abhören? In Piotr Domalewskis preisgekröntem THE ALTAR BOYS verwandeln sich frustrierte Teenager aus einer trostlosen Wohnsiedlung in selbst ernannte Rächer. Enttäuscht von der Gleichgültigkeit der Erwachsenen und der Kirche gegenüber sozialer Ungerechtigkeit installieren sie ein Abhörgerät im Beichtstuhl. Ausgestattet mit Bibelzitaten, jugendlichem Idealismus und Robin-Hood-Fantasien wollen sie den Schwachen helfen und Sünder bestrafen. Doch je tiefer sie in die Geheimnisse ihrer Nachbarschaft eintauchen, desto mehr verschwimmt die Grenze zwischen Gerechtigkeit und Selbstjustiz. Mit der Energie eines Coming-of-Age-Films, dem Witz einer schwarzen Komödie und der Bildsprache eines Superhelden-Comics erzählt THE ALTAR BOYS von Glauben, Schuld, Verantwortung und dem Wunsch, die Welt besser zu machen. Zwischen Plattenbau-Realismus und Balaklavas entsteht ein ebenso unterhaltsamer wie kluger Film über eine Generation, die nicht länger auf Veränderung warten will. Gewinner der Goldenen Löwen beim Filmfestival von Gdynia – provokant, humorvoll und voller jugendlicher Wucht.",
+   "imdb": "tt36154132",
+   "rating": 6.8,
+   "votes": 1451,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "score": 2
+  },
+  {
    "slug": "the-color-purple",
    "title": "The Color Purple",
    "url": "https://nonstopkino.at/movies/the-color-purple/",
@@ -5592,6 +5711,28 @@
    "score": 7
   },
   {
+   "slug": "the-game",
+   "title": "The Game",
+   "url": "https://nonstopkino.at/movies/the-game/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/5a462ae5-c18f-4b80-bf6c-1c30c82e51b8.jpeg?fit=max&w=120",
+   "director": "David Fincher",
+   "cast": "Michael Douglas, Sean Penn, Deborah Kara Unger, James Rebhorn, Armin Mueller-Stahl",
+   "year": 1997,
+   "runtime": 128,
+   "spoken": "Englisch",
+   "synopsis": "Ein wohlhabender und emotional erkalteter Investment-Bänker bekommt von seinem faulen jüngeren Bruder ein merkwürdiges Geburtstagsgeschenk: einen Gutschein für ein Spiel, das sein Leben ändern soll. Dann geht es bergab… Als sein Geld weg ist, muss er der Sache auf eigene Faust auf den Grund gehen.",
+   "imdb": "tt0119174",
+   "rating": 7.7,
+   "votes": 482987,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "favorite": true,
+   "score": 107
+  },
+  {
    "slug": "the-great-gatsby",
    "title": "The Great Gatsby",
    "url": "https://nonstopkino.at/movies/the-great-gatsby/",
@@ -5610,26 +5751,6 @@
     "Romance"
    ],
    "score": 66
-  },
-  {
-   "slug": "the-holiday",
-   "title": "The Holiday (Liebe braucht keine Ferien)",
-   "url": "https://nonstopkino.at/movies/the-holiday/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/fe6cd1f4-28cf-49cc-9c15-e5606714aa11.jpg?fit=max&w=120",
-   "director": "Nancy Meyers",
-   "cast": "Cameron Diaz, Kate Winslet, Jude Law, Jack Black, Eli Wallach, Edward Burns, Rufus Sewell",
-   "year": 2006,
-   "runtime": 130,
-   "spoken": "Englisch",
-   "synopsis": "Amanda ist enttäuscht von der Liebe und will nichts wie raus aus Los Angeles. Genauso geht es Iris in England. Über das Internet vereinbaren die beiden Frauen einen Häusertausch für die Weihnachtsferien. Eine glückliche Fügung für beide? In England trifft Amanda schon bald auf Iris‘ attraktiven Bruder, und Iris lernt in L.A. einen Arbeitskollegen von Amanda kennen. Die Romanzen nehmen ihren Lauf…",
-   "imdb": "tt0457939",
-   "rating": 7.0,
-   "votes": 381545,
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "score": 57
   },
   {
    "slug": "the-host",
@@ -5675,23 +5796,25 @@
    "score": 64
   },
   {
-   "slug": "the-ice-storm",
-   "title": "The Ice Storm",
-   "url": "https://nonstopkino.at/movies/the-ice-storm/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/6f5bf803-9535-4034-8de4-94b80999ce5a.jpeg?fit=max&w=120",
-   "director": "Ang Lee",
-   "cast": "Joan Allen, Sigourney Weaver, Kevin Kline, Christina Ricci, Elijah Wood",
-   "year": 1997,
-   "runtime": 112,
+   "slug": "the-incomer-der-festlaender",
+   "title": "The Incomer (Der Festländer)",
+   "url": "https://nonstopkino.at/movies/the-incomer-der-festlaender/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/e607fdc8-9192-4736-a11d-97907badeb19.jpeg?fit=max&w=120",
+   "director": "Louis Paxton",
+   "cast": "Domhnall Gleeson, Emun Elliott, Gayle Rankin, Grant O’Rourke",
+   "year": 2026,
+   "runtime": 102,
    "spoken": "Englisch",
-   "synopsis": "New Canaan, Connecticut, 1973. In dieser Nacht scheint die Zeit stillzustehen. Denn wenn es friert, erklärt Mikey Carver (Elijah Wood) seinem jüngeren Bruder, bewegen sich die Moleküle nicht mehr. Wenn man im Eissturm atmet, sei nichts in der Luft. Woraufhin sich Mikey seinen roten Anorak anzieht und das Haus verlässt. Es ist Vollmond, und klirrendes Eis hängt von den Zweigen. Die kahlen Bäume sehen aus wie ein Zauberwald. Doch der Eissturm kommt ebenso wenig überraschend wie die Katastrophe, in die die Ehepaare Hood (Kevin Kline, Joan Allen) und Carver (Jamey Sheridan, Sigourney Weaver) in dieser Partynacht zu Thanksgiving sehenden Auges schlittern. Mit The Ice Storm verfilmt Ang Lee zum ersten Mal einen zeitgenössischen US-Autor und verwandelt die semi-autobiografische Erzählung Rick Moodys, angesiedelt vor dem historischen Hintergrund von Vietnam und Watergate, in ein gewaltiges Familiendrama. Ein eisiger Nachtfilm über ramponierte und verschlissene Herzen. Im Vorfilm fängt Marie Menken die weihnachtlichen Lichter der Großstadt ein. (M.P.)",
-   "imdb": "tt0119349",
-   "rating": 7.3,
-   "votes": 64585,
+   "synopsis": "Auf einer abgelegenen schottischen Insel aufgewachsen, verbringen die schrulligen Geschwister Isla (Gayle Rankin) und Sandy (Grant O’Rourke) ihre Tage mit Jagen, Streiten und Geschichtenerzählen. Doch als der nervöse Gemeindebeamte Daniel (Domhnall Gleeson) auf der Insel eintrifft, um sie zum Wegziehen zu bewegen, müssen sich die beiden mit den Gefahren und aufregenden Möglichkeiten des Festlands auseinandersetzen. Voller faszinierend seltsamer Charaktere und souverän gespielt von einer wunderbaren Besetzung verbindet dieses großartige Debüt von Regisseur Louis Paxton surrealen Humor, Wärme und Pathos. Der Film, der beim Sundance Film Festival mit dem NEXT Innovator Award ausgezeichnet wurde, ist eine entzückende und bewegende Komödie über Einsamkeit, Verbundenheit und das Unbekannte.",
+   "imdb": "tt36980182",
+   "rating": 7.0,
+   "votes": 4200,
    "genres": [
-    "Drama"
+    "Comedy",
+    "Drama",
+    "Fantasy"
    ],
-   "score": 55
+   "score": 10
   },
   {
    "slug": "the-invite",
@@ -5755,26 +5878,6 @@
    "score": 52
   },
   {
-   "slug": "the-new-year-that-never-came-anul-nou-care-n-a-fost",
-   "title": "The New Year That Never Came (Anul Nou care n-a fost)",
-   "url": "https://nonstopkino.at/movies/the-new-year-that-never-came-anul-nou-care-n-a-fost/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/cae48deb-5389-403b-9c7a-daec5f5a20d4.jpeg?fit=max&w=120",
-   "director": "Bogdan Mureșanu",
-   "cast": "Adrian Văncică, Nicoleta Hâncu, Emilia Dobrin, Iulian Postelnicu, Mihai Călin",
-   "year": 2024,
-   "runtime": 138,
-   "spoken": "Rumänisch",
-   "synopsis": "Bukarest, Dezember 1989: Während das kommunistische Regime seinem Ende entgegentaumelt, bestimmen Angst, Überwachung und absurde Bürokratie noch das Leben der sechs Protagonist*innen. Eine Schauspielerin soll bei einer landesweiten Silvestersendung dem Diktator huldigen und sucht verzweifelt einen Ausweg. Der Fernsehproduzent der Show bangt um seinen Sohn, der ins Ausland fliehen will, nachdem er wegen eines regimekritischen Schultheaterstückes ins Visier der Geheimpolizei geraten ist. Einer der Polizisten hat seiner bald delogierten Mutter eine neue Wohnung gesichert, weil ihr Haus abgerissen werden soll. Doch ihr gelingt es, einen Umzugshelfer auf ihre Seite zu holen, der wiederum befürchtet, in einem Brief seines Sohns an den Weihnachtsmann unbeabsichtigt denunziert worden zu sein. In seinem vielfach ausgezeichneten Spielfilmdebüt verwebt der rumänische Regisseur Bogdan Mureșanu sechs Geschichten zu einem spannenden wie schwarzhumorigen Gesellschaftsporträt. Mit Archivaufnahmen und einer beklemmenden Bildsprache fängt er die Atmosphäre eines Landes zwischen Resignation und Aufbruch ein – die letzten Stunden einer Diktatur. Ausgezeichnet mit dem Hauptpreis der Sektion Orizzonti bei den Filmfestspielen von Venedig 2024.",
-   "imdb": "tt33030375",
-   "rating": 8.0,
-   "votes": 6968,
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "score": 14
-  },
-  {
    "slug": "the-nightmare-before-christmas",
    "title": "The Nightmare Before Christmas",
    "url": "https://nonstopkino.at/movies/the-nightmare-before-christmas/",
@@ -5796,28 +5899,6 @@
    "score": 60
   },
   {
-   "slug": "the-odyssey-70mm",
-   "title": "The Odyssey (70mm)",
-   "url": "https://nonstopkino.at/movies/the-odyssey-70mm/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/246f308b-db67-42e1-a1ae-d2224ea6c4b5.jpg?fit=max&w=120",
-   "director": "Christopher Nolan",
-   "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Lupita Nyong’o, Zendaya, Charlize Theron",
-   "year": 2026,
-   "runtime": 172,
-   "spoken": "Englisch",
-   "synopsis": "Nach dem Trojanischen Krieg möchte König Odysseus wieder zu seiner Familie zurückkehren. Doch der Heimweg wird schwieriger als erwartet, denn Odysseus steht ein langes Abenteuer voller Gefahren bevor. Für 70mm-Screenings fällt ein geringer Aufpreis an.",
-   "imdb": "tt33764258",
-   "rating": 8.3,
-   "votes": 645212,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "favorite": true,
-   "score": 117
-  },
-  {
    "slug": "the-party-1968",
    "title": "The Party (1968)",
    "url": "https://nonstopkino.at/movies/the-party-1968/",
@@ -5836,6 +5917,27 @@
     "Romance"
    ],
    "score": 49
+  },
+  {
+   "slug": "the-pavilion",
+   "title": "The Pavilion",
+   "url": "https://nonstopkino.at/movies/the-pavilion/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/94a2c9dc-c80c-4226-ac47-520f7c670e4e.jpeg?fit=max&w=120",
+   "director": "Dino Mustafić",
+   "cast": "Rade Šerbedžija, Zijah Sokolović, Miralem Zubčević, Ksenija Pajić",
+   "year": 2025,
+   "runtime": 100,
+   "spoken": "Bosnisch",
+   "synopsis": "Was passiert, wenn diejenigen, die nichts mehr zu verlieren haben, zurückschlagen THE PAVILION verwandelt ein Pflegeheim in ein explosives Schlachtfeld: Nach Jahren der Demütigung und Vernachlässigung greifen die Bewohnenden zu drastischen Mitteln, nehmen das Personal als Geiseln und erklären dem System den Krieg. Was als verzweifelter Aufstand beginnt, eskaliert schnell zum politischen und medialen Spektakel. Mit schwarzem Humor und beißender Schärfe entlarvt der Film gesellschaftliche Abgründe und stellt unbequeme Fragen nach Würde, Macht und Verantwortung. Die alten Körper mögen gebrechlich sein, doch ihr Zorn ist ungebrochen. Mehr als zwanzig Jahre nach seinem vielfach ausgezeichneten Debüt kehrt Dino Mustafić mit einer ebenso provokanten wie vielschichtigen Tragikomödie zwischen bitterer Realität und grotesker Überzeichnung und mit einem herausragenden Ensemble rund um Rade Šerbedžija, Ksenija Pajić und Mirjana Karanović zurück. Premiere feierte THE PAVILION beim 31. Sarajevo Film Festival 2025 als Eröffnungsfilm – ein wütender, provokanter Kinoabend, der lange nachhallt.",
+   "imdb": "tt30003467",
+   "rating": 6.9,
+   "votes": 205,
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "score": 4
   },
   {
    "slug": "the-piano",
@@ -6396,6 +6498,26 @@
    "score": null
   },
   {
+   "slug": "violetta-villas",
+   "title": "Violetta Villas",
+   "url": "https://nonstopkino.at/movies/violetta-villas/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/0a11776d-fcf2-4c87-8935-47b795a698c5.jpeg?fit=max&w=120",
+   "director": "Karolina Bielawska",
+   "cast": "Sandra Drzymalska, Jowita Budnik, Mateusz Banasiuk",
+   "year": 2026,
+   "runtime": 126,
+   "spoken": "Polnisch",
+   "synopsis": "Eine Stimme wie ein Feuerwerk, ein Auftritt wie ein Rausch und ein Leben zwischen grenzenlosem Applaus und tiefer Einsamkeit. Anfang der 1960er Jahre wagt Czesława Gospodarek, gespielt von einer schillernden Sandra Drzymalska, mit ihrem kleinen Sohn einen Neuanfang in Warschau. Ihr Traum: Sängerin werden. Unter dem Künstlernamen Violetta Villas wird sie schon bald zum internationalen Star. Mit ihrer überwältigenden Stimme, extravaganten Outfits und einer ordentlichen Portion Glamour begeistert sie das Publikum in Paris und Las Vegas. Sie singt sich in die Herzen eines Millionenpublikums und steht mit den ganz Großen des Showbusiness auf der Bühne. Doch hinter den glitzernden Kostümen und dem tosenden Applaus beginnt eine andere Geschichte. Aus der Perspektive ihres Sohnes erzählt Regisseurin Karolina Bielawska von einer Frau, die alles für ihre Karriere gibt und dabei zunehmend den Kontakt zu ihrem Privatleben verliert. Zwischen Mutterliebe, großen Träumen und dem unbarmherzigen Scheinwerferlicht wächst eine Kluft, die immer schwerer zu überwinden ist. Wie viel kostet es, ein Star zu sein? Und wer bleibt, wenn das Publikum längst nach Hause gegangen ist?",
+   "imdb": "tt21151342",
+   "rating": 5.6,
+   "votes": 120,
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "score": 0
+  },
+  {
    "slug": "war-of-the-worlds",
    "title": "War of the Worlds",
    "url": "https://nonstopkino.at/movies/war-of-the-worlds/",
@@ -6676,6 +6798,19 @@
    "score": 53
   },
   {
+   "slug": "who-cares-ohne-uns-steht-die-welt-still",
+   "title": "Who Cares – Ohne uns steht die Welt still",
+   "url": "https://nonstopkino.at/movies/who-cares-ohne-uns-steht-die-welt-still/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/98b53363-746a-4b62-9033-550aa161d374.jpg?fit=max&w=120",
+   "director": "Ina Ivanceanu",
+   "cast": "Silvia Federici, Heidi Dumreicher, Territorio Domestico",
+   "year": 2027,
+   "runtime": 90,
+   "spoken": "Deutsch",
+   "synopsis": "Ist es Liebe oder unbezahlte Arbeit? Zwischen einer Teenie-Tochter und einer Mutter mit Alzheimer, die gern Blumen aus dem Hotel Sacher befreit, findet sich die alleinerziehende Wiener Filmemacherin Ina Ivanceanu in einem Labyrinth an Care-Aufträgen wieder. Um den Nebel in ihrem Kopf zu lichten, wendet sie sich an Silvia Federici, eine der wichtigsten Denker*innen unserer Zeit. Care-Arbeit wird weltweit nach wie vor hauptsächlich von Frauen geleistet, und das auch noch großteils unbezahlt. Warum? Wie können wir das endlich ändern? Was, wenn wir ihren tatsächlichen Wert berechnen? Was im Wohnzimmer ihrer Kindheit beginnt, kreist bald als rasante Forschungsreise rund um eines der brennendsten Themen unserer Zeit. Gemeinsam mit Silvia Federici findet Ina erstaunliche Antworten auf globale Fragen und Lösungen für ihren eigenen familiären Fall – bis sie schließlich vor dem Wiener Parlament landet.",
+   "score": null
+  },
+  {
    "slug": "wild-horse-nine",
    "title": "Wild Horse Nine",
    "url": "https://nonstopkino.at/movies/wild-horse-nine/",
@@ -6881,898 +7016,6 @@
   }
  ],
  "screenings": [
-  {
-   "film": "the-third-man",
-   "start": "2026-12-27T12:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-27T12:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-27T12:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T12:20:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-27T12:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-27T12:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-27T12:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "fleabag-national-theatre-live",
-   "start": "2026-12-27T13:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-27T13:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-27T13:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-27T13:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-27T13:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-27T13:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-27T13:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-nightmare-before-christmas",
-   "start": "2026-12-27T13:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T13:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-27T14:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-frechste-troll-der-welt-krolle-bolle",
-   "start": "2026-12-27T14:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-27T14:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-27T14:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ebenezer-eine-weihnachtsgeschichte",
-   "start": "2026-12-27T14:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-27T14:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-27T14:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-27T14:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-unendliche-geschichte",
-   "start": "2026-12-27T14:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-12-27T15:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-27T15:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-27T15:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T15:10:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2026-12-27T15:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-12-27T15:20:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-27T15:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-27T15:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-27T15:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-27T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "amarga-navidad-bitteres-fest",
-   "start": "2026-12-27T15:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "pippi-in-taka-tuka-land-1970",
-   "start": "2026-12-27T16:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-27T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-27T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "father-mother-sister-brother",
-   "start": "2026-12-27T16:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-odyssey-70mm",
-   "start": "2026-12-27T16:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-eisbaerkoenig",
-   "start": "2026-12-27T16:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-27T16:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "folichonneries",
-   "start": "2026-12-27T16:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-27T16:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-27T16:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T16:40:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "rose",
-   "start": "2026-12-27T16:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lesbian-space-princess",
-   "start": "2026-12-27T17:00:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T17:10:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-27T17:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "the-holiday",
-   "start": "2026-12-27T17:20:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-27T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-27T17:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ein-tag-ohne-frauen",
-   "start": "2026-12-27T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-27T17:40:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-27T17:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-27T17:45:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-27T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-27T17:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-27T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-27T18:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "a-night-at-the-opera",
-   "start": "2026-12-27T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "das-wandelnde-schloss",
-   "start": "2026-12-27T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-perra",
-   "start": "2026-12-27T18:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "aufregung-um-weihnachten",
-   "start": "2026-12-27T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-27T18:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-27T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-27T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-27T18:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "tony",
-   "start": "2026-12-27T18:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-27T18:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-blaue-engel",
-   "start": "2026-12-27T18:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "ein-wiener-sport-club",
-   "start": "2026-12-27T18:45:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-27T18:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "trap-no-way-out",
-   "start": "2026-12-27T19:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-27T19:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-27T19:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-27T19:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "mandy",
-   "start": "2026-12-27T19:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-27T19:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-27T19:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-27T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-27T19:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-new-year-that-never-came-anul-nou-care-n-a-fost",
-   "start": "2026-12-27T19:45:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "digger",
-   "start": "2026-12-27T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-27T20:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-27T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-27T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-27T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-27T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-27T20:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "jaws",
-   "start": "2026-12-27T20:15:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-27T20:15:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-27T20:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-perra",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "club-kid",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-ice-storm",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-27T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "fargo",
-   "start": "2026-12-27T20:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-27T21:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-weight-im-goldrausch",
-   "start": "2026-12-27T21:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "rocky",
-   "start": "2026-12-27T22:00:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
   {
    "film": "checker-tobi-und-das-geheimnis-unseres-planeten",
    "start": "2026-12-28T13:15:00+01:00",
@@ -10634,6 +9877,14 @@
    "booking": ""
   },
   {
+   "film": "ein-tag-ohne-frauen",
+   "start": "2027-01-01T16:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "wildwood",
    "start": "2027-01-01T16:30:00+01:00",
    "cinema": "Haydn Kino",
@@ -10676,6 +9927,22 @@
    "booking": ""
   },
   {
+   "film": "wild-horse-nine",
+   "start": "2027-01-01T17:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-01T17:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "coward",
    "start": "2027-01-01T17:50:00+01:00",
    "cinema": "Filmcasino",
@@ -10710,6 +9977,22 @@
    "booking": ""
   },
   {
+   "film": "iron-winter",
+   "start": "2027-01-01T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "das-getraeumte-abenteuer",
+   "start": "2027-01-01T18:30:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "trap-no-way-out",
    "start": "2027-01-01T19:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -10726,12 +10009,36 @@
    "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
+   "film": "everytime",
+   "start": "2027-01-01T19:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "dune-part-three",
    "start": "2027-01-01T19:45:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
    "tags": [],
    "booking": "https://www.haydnkino.at/Cinema/Overview"
+  },
+  {
+   "film": "the-weight-im-goldrausch",
+   "start": "2027-01-01T19:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "chopin-eine-sonate-in-paris",
+   "start": "2027-01-01T19:45:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
   },
   {
    "film": "no-good-men",
@@ -10804,9 +10111,41 @@
    "booking": ""
   },
   {
+   "film": "gentle-monster",
+   "start": "2027-01-01T22:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-01T22:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "kino-fuer-die-kleinsten-sonne-mond-und-sterne",
+   "start": "2027-01-02T11:00:00+01:00",
+   "cinema": "Admiral Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "was-haben-wir-gelacht",
    "start": "2027-01-02T12:30:00+01:00",
    "cinema": "Admiral Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "der-regenbogenfisch",
+   "start": "2027-01-02T12:30:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
    "lang": "OV",
    "tags": [],
    "booking": ""
@@ -10824,6 +10163,14 @@
    "start": "2027-01-02T13:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "das-getraeumte-abenteuer",
+   "start": "2027-01-02T14:00:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "DF",
    "tags": [],
    "booking": ""
   },
@@ -10882,6 +10229,14 @@
    "booking": ""
   },
   {
+   "film": "ein-tag-ohne-frauen",
+   "start": "2027-01-02T16:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "no-good-men",
    "start": "2027-01-02T16:30:00+01:00",
    "cinema": "Admiral Kino",
@@ -10908,9 +10263,41 @@
    "booking": ""
   },
   {
+   "film": "schoene-seelen",
+   "start": "2027-01-02T17:30:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-incomer-der-festlaender",
+   "start": "2027-01-02T17:30:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "west-side-story",
    "start": "2027-01-02T17:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "gentle-monster",
+   "start": "2027-01-02T17:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-02T17:45:00+01:00",
+   "cinema": "Top Kino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -10930,6 +10317,22 @@
    "start": "2027-01-02T18:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "broken-english-marianne-faithfull",
+   "start": "2027-01-02T18:00:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "drei-haselnuesse-fuer-aschenbroedel",
+   "start": "2027-01-02T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "DF",
    "tags": [],
    "booking": ""
   },
@@ -10960,6 +10363,30 @@
    "booking": ""
   },
   {
+   "film": "vaterland",
+   "start": "2027-01-02T19:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-02T19:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-02T20:00:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "je-taime",
    "start": "2027-01-02T20:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -10967,6 +10394,22 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "ein-wiener-sport-club",
+   "start": "2027-01-02T20:00:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "minotaurus",
+   "start": "2027-01-02T20:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11012,6 +10455,30 @@
    "booking": ""
   },
   {
+   "film": "everytime",
+   "start": "2027-01-02T21:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "jim-queen",
+   "start": "2027-01-02T21:30:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-weight-im-goldrausch",
+   "start": "2027-01-02T22:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-room",
    "start": "2027-01-02T22:30:00+01:00",
    "cinema": "Filmcasino",
@@ -11030,10 +10497,26 @@
    "booking": ""
   },
   {
+   "film": "kino-fuer-die-kleinsten-farben-klingen-toene-springen",
+   "start": "2027-01-03T11:00:00+01:00",
+   "cinema": "Stadtkino Wien",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-loneliest-man-in-town",
    "start": "2027-01-03T12:15:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-03T12:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11049,6 +10532,22 @@
    "film": "everytime",
    "start": "2027-01-03T13:00:00+01:00",
    "cinema": "Stadtkino Wien",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "ein-tag-ohne-frauen",
+   "start": "2027-01-03T13:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "lieblingsmenschen",
+   "start": "2027-01-03T13:30:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
    "lang": "OV",
    "tags": [],
    "booking": ""
@@ -11096,6 +10595,14 @@
    "booking": ""
   },
   {
+   "film": "das-getraeumte-abenteuer",
+   "start": "2027-01-03T16:00:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "der-eisbaerkoenig",
    "start": "2027-01-03T16:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11132,6 +10639,22 @@
    "booking": ""
   },
   {
+   "film": "the-weight-im-goldrausch",
+   "start": "2027-01-03T17:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2027-01-03T17:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "everytime",
    "start": "2027-01-03T18:00:00+01:00",
    "cinema": "Admiral Kino",
@@ -11155,6 +10678,24 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "rocky",
+   "start": "2027-01-03T18:00:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "lalka",
+   "start": "2027-01-03T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11186,6 +10727,14 @@
    "booking": ""
   },
   {
+   "film": "gentle-monster",
+   "start": "2027-01-03T19:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "catherine-co-dt-fassung",
    "start": "2027-01-03T20:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11207,6 +10756,14 @@
    "film": "la-gradiva",
    "start": "2027-01-03T20:15:00+01:00",
    "cinema": "Admiral Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-03T20:15:00+01:00",
+   "cinema": "Top Kino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -11240,6 +10797,38 @@
    "booking": ""
   },
   {
+   "film": "the-pavilion",
+   "start": "2027-01-03T21:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "lesbian-space-princess",
+   "start": "2027-01-03T22:00:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-03T22:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-03T22:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "das-kleine-gespenst",
    "start": "2027-01-04T15:00:00+01:00",
    "cinema": "Votiv Kino",
@@ -11266,10 +10855,34 @@
    "booking": ""
   },
   {
+   "film": "lieblingsmenschen",
+   "start": "2027-01-04T16:30:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "hamnet",
    "start": "2027-01-04T17:15:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-04T17:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2027-01-04T17:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -11302,6 +10915,14 @@
    "booking": ""
   },
   {
+   "film": "jim-queen",
+   "start": "2027-01-04T18:00:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-perra",
    "start": "2027-01-04T18:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11330,9 +10951,33 @@
    "booking": ""
   },
   {
+   "film": "das-getraeumte-abenteuer",
+   "start": "2027-01-04T19:00:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "sound-shorts-ii",
    "start": "2027-01-04T19:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "leica-ein-jahrhundert-in-bildern",
+   "start": "2027-01-04T19:45:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-weight-im-goldrausch",
+   "start": "2027-01-04T19:45:00+01:00",
+   "cinema": "Top Kino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -11372,6 +11017,22 @@
    "booking": ""
   },
   {
+   "film": "vaterland",
+   "start": "2027-01-04T20:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-04T20:15:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "nachtschichten",
    "start": "2027-01-04T20:30:00+01:00",
    "cinema": "Filmmuseum",
@@ -11395,6 +11056,32 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "rocky",
+   "start": "2027-01-04T21:45:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-04T22:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "gentle-monster",
+   "start": "2027-01-04T22:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11448,6 +11135,14 @@
    "booking": ""
   },
   {
+   "film": "das-getraeumte-abenteuer",
+   "start": "2027-01-05T16:00:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-gradiva",
    "start": "2027-01-05T17:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11460,6 +11155,22 @@
    "start": "2027-01-05T17:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "gentle-monster",
+   "start": "2027-01-05T17:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-05T17:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11500,6 +11211,22 @@
    "booking": ""
   },
   {
+   "film": "lesbian-space-princess",
+   "start": "2027-01-05T18:00:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "iron-winter",
+   "start": "2027-01-05T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "blow-up",
    "start": "2027-01-05T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11507,6 +11234,22 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "schoene-seelen",
+   "start": "2027-01-05T19:30:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-05T19:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11520,6 +11263,22 @@
    "booking": ""
   },
   {
+   "film": "ein-wiener-sport-club",
+   "start": "2027-01-05T19:45:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-05T19:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-loneliest-man-in-town",
    "start": "2027-01-05T20:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11528,10 +11287,28 @@
    "booking": ""
   },
   {
+   "film": "minotaurus",
+   "start": "2027-01-05T20:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "der-revisor",
    "start": "2027-01-05T20:15:00+01:00",
    "cinema": "Metro Kinokulturhaus",
    "lang": "DF",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "the-game",
+   "start": "2027-01-05T20:30:00+01:00",
+   "cinema": "Admiral Kino",
+   "lang": "OmdU",
    "tags": [
     "Retrospektive"
    ],
@@ -11555,6 +11332,30 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "broken-english-marianne-faithfull",
+   "start": "2027-01-05T21:15:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2027-01-05T21:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-weight-im-goldrausch",
+   "start": "2027-01-05T22:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11628,6 +11429,14 @@
    "booking": ""
   },
   {
+   "film": "schoene-seelen",
+   "start": "2027-01-06T17:30:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "e-t-der-ausserirdische",
    "start": "2027-01-06T17:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11642,6 +11451,30 @@
    "start": "2027-01-06T17:30:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-weight-im-goldrausch",
+   "start": "2027-01-06T17:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "broken-english-marianne-faithfull",
+   "start": "2027-01-06T17:45:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-06T17:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11664,6 +11497,14 @@
    "booking": ""
   },
   {
+   "film": "drei-haselnuesse-fuer-aschenbroedel",
+   "start": "2027-01-06T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "rocco-e-i-suoi-fratelli-rocco-und-seine-brueder",
    "start": "2027-01-06T19:00:00+01:00",
    "cinema": "Filmmuseum",
@@ -11671,6 +11512,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2027-01-06T19:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmeU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11684,9 +11533,33 @@
    "booking": ""
   },
   {
+   "film": "jim-queen",
+   "start": "2027-01-06T19:45:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "gentle-monster",
+   "start": "2027-01-06T19:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "no-good-men",
    "start": "2027-01-06T20:00:00+01:00",
    "cinema": "Admiral Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "das-getraeumte-abenteuer",
+   "start": "2027-01-06T20:00:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -11696,6 +11569,14 @@
    "start": "2027-01-06T20:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-altar-boys-ministranci",
+   "start": "2027-01-06T20:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -11726,6 +11607,30 @@
    "booking": ""
   },
   {
+   "film": "leica-ein-jahrhundert-in-bildern",
+   "start": "2027-01-06T21:30:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-06T22:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-06T22:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-gradiva",
    "start": "2027-01-07T15:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11738,6 +11643,14 @@
    "start": "2027-01-07T15:30:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "das-getraeumte-abenteuer",
+   "start": "2027-01-07T16:40:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11759,6 +11672,30 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "leica-ein-jahrhundert-in-bildern",
+   "start": "2027-01-07T17:30:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "gentle-monster",
+   "start": "2027-01-07T17:30:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2027-01-07T17:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmeU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11784,6 +11721,14 @@
    "start": "2027-01-07T18:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "iron-winter",
+   "start": "2027-01-07T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -11816,6 +11761,32 @@
    "booking": ""
   },
   {
+   "film": "rocky",
+   "start": "2027-01-07T19:30:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-07T19:45:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "fjord",
+   "start": "2027-01-07T19:45:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "eyes-wide-shut",
    "start": "2027-01-07T20:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11826,10 +11797,26 @@
    "booking": ""
   },
   {
+   "film": "minotaurus",
+   "start": "2027-01-07T20:10:00+01:00",
+   "cinema": "Breitenseer Lichtspiele",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "everytime",
    "start": "2027-01-07T20:15:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "vaterland",
+   "start": "2027-01-07T20:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11878,6 +11865,30 @@
    "booking": ""
   },
   {
+   "film": "ein-wiener-sport-club",
+   "start": "2027-01-07T21:45:00+01:00",
+   "cinema": "Schikaneder",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-weight-im-goldrausch",
+   "start": "2027-01-07T22:00:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-07T22:15:00+01:00",
+   "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "was-haben-wir-gelacht",
    "start": "2027-01-08T16:15:00+01:00",
    "cinema": "Admiral Kino",
@@ -11919,6 +11930,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "kazim-unfinished",
+   "start": "2027-01-08T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11996,10 +12015,26 @@
    "booking": ""
   },
   {
+   "film": "fjord",
+   "start": "2027-01-08T20:30:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-gradiva",
    "start": "2027-01-09T13:30:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "iron-boy",
+   "start": "2027-01-09T14:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "DF",
    "tags": [],
    "booking": ""
   },
@@ -12124,6 +12159,14 @@
    "booking": ""
   },
   {
+   "film": "kazim-unfinished",
+   "start": "2027-01-09T20:15:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-signora-senza-camelie-die-dame-ohne-kamelien",
    "start": "2027-01-09T20:30:00+01:00",
    "cinema": "Filmmuseum",
@@ -12169,6 +12212,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "kino-fuer-die-kleinsten-oh-was-hast-du-denn-entdeckt",
+   "start": "2027-01-10T11:00:00+01:00",
+   "cinema": "Admiral Kino",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   },
   {
@@ -12272,6 +12323,14 @@
    "booking": ""
   },
   {
+   "film": "violetta-villas",
+   "start": "2027-01-10T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "angst-essen-seele-auf",
    "start": "2027-01-10T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12352,6 +12411,14 @@
    "booking": ""
   },
   {
+   "film": "fjord",
+   "start": "2027-01-10T20:30:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "nur-der-wald-ist-geblieben",
    "start": "2027-01-11T17:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12390,6 +12457,14 @@
    "booking": ""
   },
   {
+   "film": "eighty-plus-restitucija-ili-san-i-java-stare-garde",
+   "start": "2027-01-11T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "zu-neuen-ufern-1937",
    "start": "2027-01-11T19:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12412,6 +12487,14 @@
    "start": "2027-01-11T20:15:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "fjord",
+   "start": "2027-01-11T20:15:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -12449,6 +12532,14 @@
    "film": "fleabag-national-theatre-live",
    "start": "2027-01-12T18:00:00+01:00",
    "cinema": "Admiral Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "militantropos",
+   "start": "2027-01-12T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
    "lang": "OmeU",
    "tags": [],
    "booking": ""
@@ -12492,6 +12583,14 @@
    "booking": ""
   },
   {
+   "film": "kazim-unfinished",
+   "start": "2027-01-12T20:15:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "die-frau-im-nebel-decision-to-leave",
    "start": "2027-01-12T20:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12528,6 +12627,14 @@
    "booking": ""
   },
   {
+   "film": "vaterland",
+   "start": "2027-01-13T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "sunrise-a-song-of-two-humans",
    "start": "2027-01-13T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12553,6 +12660,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "fjord",
+   "start": "2027-01-13T19:45:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -12628,6 +12743,14 @@
    "booking": ""
   },
   {
+   "film": "fjord",
+   "start": "2027-01-14T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "filme-von-linda-christanell-1979-2002",
    "start": "2027-01-14T18:30:00+01:00",
    "cinema": "Filmmuseum",
@@ -12696,6 +12819,14 @@
    "booking": ""
   },
   {
+   "film": "kazim-unfinished",
+   "start": "2027-01-14T20:45:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-fin",
    "start": "2027-01-14T21:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12721,6 +12852,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "mila-marija",
+   "start": "2027-01-15T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "DF",
+   "tags": [],
    "booking": ""
   },
   {
@@ -12751,6 +12890,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "violetta-villas",
+   "start": "2027-01-15T20:15:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -12846,6 +12993,14 @@
    "booking": ""
   },
   {
+   "film": "pervaneler",
+   "start": "2027-01-16T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "theres-always-tomorrow",
    "start": "2027-01-16T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12866,6 +13021,14 @@
    "booking": ""
   },
   {
+   "film": "mila-marija",
+   "start": "2027-01-16T20:15:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "immensee",
    "start": "2027-01-16T20:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12883,6 +13046,22 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "iron-boy",
+   "start": "2027-01-17T11:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "kino-fuer-die-kleinsten-tierisch-was-los",
+   "start": "2027-01-17T11:00:00+01:00",
+   "cinema": "Stadtkino Wien",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   },
   {
@@ -12966,6 +13145,14 @@
    "booking": ""
   },
   {
+   "film": "violetta-villas",
+   "start": "2027-01-17T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "lebenslinien-1-augustine-das-herz-in-der-hand",
    "start": "2027-01-17T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -12991,6 +13178,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "mila-marija",
+   "start": "2027-01-17T20:30:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "DF",
+   "tags": [],
    "booking": ""
   },
   {
@@ -13044,6 +13239,14 @@
    "booking": ""
   },
   {
+   "film": "mila-marija",
+   "start": "2027-01-18T18:00:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-lost-boys",
    "start": "2027-01-18T18:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -13068,6 +13271,14 @@
    "start": "2027-01-18T20:15:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "fjord",
+   "start": "2027-01-18T20:15:00+01:00",
+   "cinema": "URANIA CEE🧡NEMA",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -15126,6 +15337,34 @@
   {
    "film": "bellissima",
    "start": "2027-02-25T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "who-cares-ohne-uns-steht-die-welt-still",
+   "start": "2027-02-26T18:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "lo-straniero",
+   "start": "2027-02-26T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "senso-sehnsucht",
+   "start": "2027-02-26T20:30:00+01:00",
    "cinema": "Filmmuseum",
    "lang": "OmdU",
    "tags": [
