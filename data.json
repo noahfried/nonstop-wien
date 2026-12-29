@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:01+01:00",
+ "updated": "2026-12-29T12:25+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -858,47 +858,6 @@
    "score": 1
   },
   {
-   "slug": "charlie-und-die-schokoladenfabrik-3",
-   "title": "Charlie und die Schokoladenfabrik",
-   "url": "https://nonstopkino.at/movies/charlie-und-die-schokoladenfabrik-3/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/8b3a1d66-8d9e-4259-a169-8135251d8d63.jpeg?fit=max&w=120",
-   "director": "Tim Burton",
-   "cast": "Johnny Depp, Freddie Highmore, David Kelly, Helena Bonham Carter:",
-   "year": 2005,
-   "runtime": 115,
-   "spoken": "Englisch",
-   "synopsis": "Charlie gewinnt eines der begehrten goldenen Tickets und darf zusammen mit vier anderen Kindern die geheimnisvolle Schokoladenfabrik des exzentrischen Willy Wonka besuchen. Während der Führung geraten die anderen Kinder durch ihr Verhalten in skurrile, aber lehrreiche Schwierigkeiten, sodass am Ende nur Charlie übrig bleibt. Schließlich wählt Wonka ihn zu seinem Nachfolger, und Charlie hilft ihm, wieder den Wert von Familie zu erkennen. Marcos Lieblingsfilm: Ich kann mich noch gut daran erinnern, als ich den Film das erste Mal gesehen habe Es hat sich ein bisschen angefühlt wie ein dystopisches Lazy Town. Die grundsätzliche Idee, dass Schokolade damals auf eine derarte Weise hergestellt wird, war für den 5-jährigen Marco gar nicht mal so abwegig, die Erwachsenenwelt war ja ohnehin komisch genug. Aber trotz all der unangenehmen Dinge, die im Laufe des Films passieren, habe ich die DVD verrückterweise dann immer wieder eingelegt, und mittlerweile kann ich den Film auch schon fast ohne in mir aufstoßende Übelkeit ansehen.",
-   "imdb": "tt0367594",
-   "rating": 6.7,
-   "votes": 584915,
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Family"
-   ],
-   "score": 45
-  },
-  {
-   "slug": "checker-tobi-und-das-geheimnis-unseres-planeten",
-   "title": "Checker Tobi und das Geheimnis unseres Planeten",
-   "url": "https://nonstopkino.at/movies/checker-tobi-und-das-geheimnis-unseres-planeten/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/0af0b7cd-786e-4ace-9c8a-3af03f850f65.png?fit=max&w=120",
-   "director": "Martin Tischer",
-   "cast": "Tobias Krell, Lars Rudolph, Ulla Lohmann",
-   "year": 2018,
-   "runtime": 84,
-   "spoken": "",
-   "synopsis": "Checker Tobi (Tobias Krell) beschäftigt sich gerade mit dem Thema Piraten, als er in den Wellen eine geheimnisvolle Flaschenpost findet. Darin ist ein Rätsel verborgen, dass Tobi natürlich sofort lösen möchte, doch dafür benötigt er das Geheimnis unserer Planeten. Also begibt er sich auf eine Reise, die ihn etwa an den Rand eines aktiven Vulkans, in die tasmanische Unterwasserwelt, ins ewige Eis und in die indische Metropole Mumbai führt. Schließlich bemerkt Tobi, dass er die Lösung des Rätsels die ganze Zeit direkt vor seiner Nase hatte...",
-   "imdb": "tt9090170",
-   "rating": 7.2,
-   "votes": 389,
-   "genres": [
-    "Adventure",
-    "Comedy"
-   ],
-   "score": 1
-  },
-  {
    "slug": "chopin-eine-sonate-in-paris",
    "title": "Chopin – Eine Sonate in Paris",
    "url": "https://nonstopkino.at/movies/chopin-eine-sonate-in-paris/",
@@ -1361,6 +1320,26 @@
    ],
    "favorite": true,
    "score": 100
+  },
+  {
+   "slug": "der-verfuehrer-laesst-schoen-gruessen-alfie",
+   "title": "Der Verführer läßt schön grüßen (Alfie)",
+   "url": "https://nonstopkino.at/movies/der-verfuehrer-laesst-schoen-gruessen-alfie/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/e4116bfe-de03-4465-a5e3-db6432dffc74.jpeg?fit=max&w=120",
+   "director": "Lewis Gilbert",
+   "cast": "Michael Caine, Millicent Martin, Julia Foster, Jane Asher",
+   "year": 1966,
+   "runtime": 114,
+   "spoken": "Englisch",
+   "synopsis": "Alfie Elkins, Chauffeur und Frauenheld, ist überzeugt davon, dass das Leben vor allem dazu da ist, genossen zu werden. Mit entwaffnendem Charme bewegt er sich durch das London der Swinging Sixties und wechselt mühelos von einer Affäre zur nächsten. Das Publikum lässt er direkt an seinen Gedanken teilhaben. Niemand kann Ausreden, Anmachsprüche und Selbstrechtfertigungen so elegant verkaufen wie Alfie. Doch je länger sein sorgloser Streifzug durch die Großstadt dauert, desto mehr gerät die glänzende Oberfläche ins Wanken. Hinter all dem Stilbewusstsein und der scheinbaren Freiheit lauern Entscheidungen, die sich nicht einfach weglächeln lassen. Michael Caine macht aus Alfie eine Figur, die zugleich unwiderstehlich und unerquicklich, beneidenswert und bemitleidenswert ist.",
+   "imdb": "tt0060086",
+   "rating": 7.0,
+   "votes": 17509,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "score": 35
   },
   {
    "slug": "der-zauberer-von-oz",
@@ -2755,25 +2734,25 @@
    "score": 8
   },
   {
-   "slug": "hundreds-of-beavers",
-   "title": "Hundreds of Beavers",
-   "url": "https://nonstopkino.at/movies/hundreds-of-beavers/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/d18cce3f-3b42-442b-9212-1264eeda03f7.jpg?fit=max&w=120",
-   "director": "Mike Cheslik",
-   "cast": "Ryland Brickson Cole Tews, Olivia Graves, Wes Tank",
-   "year": 2023,
-   "runtime": 108,
+   "slug": "i-love-boosters",
+   "title": "I Love Boosters",
+   "url": "https://nonstopkino.at/movies/i-love-boosters/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/532c2afc-7dd5-4d96-bbf4-a884725af618.jpeg?fit=max&w=120",
+   "director": "Boots Riley",
+   "cast": "Keke Palmer, Demi Moore, Naomi Ackie, Taylour Paige",
+   "year": 2024,
+   "runtime": 113,
    "spoken": "Englisch",
-   "synopsis": "Tackert euch die Augenlider an die Stirn, denn blinzeln verboten angesichts des visuellen Irrsinns, der 108 aberwitzige Minuten auf euch einprasselt. Als hätten sich Buster Keaton, Monty Python-Trickfilmgenie Terry Gilliam, die Chaostruppe der Looney Tunes und Wes Anderson, der Großmeister des verschrobenen Witzes, zusammengetan, um sich in einen wahren Rausch an brillant-absurden Gags hineinzusteigern. Der mit Preisen überschüttete Realfilm-Cartoon verblüfft, verzückt, irritiert, lässt in schallendes Gelächter ausbrechen und begeistert restlos. Sherlock Holmes und Dr. Watson mischen auch noch mit. Hätte er mal besser auf seine Apfelbrandanlage aufgepasst! Dann müsste er sich jetzt nicht völlig (lebens-)mittellos durch den Tiefschnee kämpfen. Aber Jean Kayak weiß sich zu helfen: Er wird Pelzjäger! Und legt sich mithilfe ausgetüftelter Fallen mit sarkastischen Waschbären, schwulen Hasen und Hunderten von Bibern an. Wären ihm die mannsgroßen Tiere nur nicht baumstammhoch überlegen… Stummfilm (mit englischen Tableaus).",
-   "imdb": "tt12818328",
-   "rating": 7.5,
-   "votes": 18769,
+   "synopsis": "Corvette (Keke Palmer) und ihre Freundinnen Sade und Mariah verdienen ihren Lebensunterhalt als professionelle Ladendiebinnen. Als sogenannte „Boosters“ stehlen sie teure Designerkleidung aus Boutiquen und verkaufen die Beute zu günstigen Preisen weiter. Ihr nächstes Ziel: die Modeimperium-Besitzerin Christie Smith (Demi Moore), die nicht nur für ihre skrupellose Geschäftspolitik bekannt ist, sondern auch Corvettes eigene Designs gestohlen hat. Die drei Freundinnen planen einen spektakulären Coup, bei dem sie gleich das gesamte Sortiment der Modemogulin ins Visier nehmen. Doch was als Racheaktion beginnt, entwickelt sich bald zu einer turbulenten Rebellion, die weit über die Modewelt hinausreicht und eine globale Bewegung gegen Ausbeutung und kapitalistische Gier entfacht.",
+   "imdb": "tt30827810",
+   "rating": 6.5,
+   "votes": 11153,
    "genres": [
-    "Action",
     "Adventure",
-    "Comedy"
+    "Comedy",
+    "Crime"
    ],
-   "score": 29
+   "score": 30
   },
   {
    "slug": "i-magliari-auf-st-pauli-ist-der-teufel-los",
@@ -2833,6 +2812,26 @@
     "Drama"
    ],
    "score": 16
+  },
+  {
+   "slug": "i-want-your-sex",
+   "title": "I Want Your Sex",
+   "url": "https://nonstopkino.at/movies/i-want-your-sex/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/a45c7a01-8baf-476f-a369-7a7410048909.jpeg?fit=max&w=120",
+   "director": "Gregg Araki",
+   "cast": "Olivia Wilde, Cooper Hoffman, Mason Gooding, Chase Sui Wonders, Johnny Knoxville, Margaret Cho, Roxane Mesquida, Charli XCX",
+   "year": 2026,
+   "runtime": 90,
+   "spoken": "Englisch",
+   "synopsis": "Elliot arbeitet als mager bezahlter Assistent für die provokante Künstlerin Erika Tracey. Weil das emotionale Spektrum seiner Freundin Minerva gerade von mildem Desinteresse bis zu unverhohlener Abscheu reicht, ist der junge Mann Feuer und Flamme, als seine Vorgesetzte eine sexuelle Beziehung vorschlägt. Dass ihn dieses Verhältnis in einen bizarren Kriminalfall verstricken wird, ahnt er zu diesem Zeitpunkt allerdings noch nicht …",
+   "imdb": "tt32332915",
+   "rating": 5.8,
+   "votes": 11350,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "score": 20
   },
   {
    "slug": "ich-werde-dich-auf-haenden-tragen",
@@ -3044,6 +3043,27 @@
     "Documentary"
    ],
    "score": 0
+  },
+  {
+   "slug": "jack-rechnet-ab-get-carter",
+   "title": "Jack rechnet ab (Get Carter)",
+   "url": "https://nonstopkino.at/movies/jack-rechnet-ab-get-carter/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/300319a3-c5b9-4153-8eb4-8ca554d08861.jpeg?fit=max&w=120",
+   "director": "Mike Hodges",
+   "cast": "Michael Caine, Ian Hendry, John Osborne, Britt Ekland",
+   "year": 1971,
+   "runtime": 112,
+   "spoken": "Englisch",
+   "synopsis": "Jack Carter kommt aus London nach Newcastle, um herauszufinden, wer hinter dem mysteriösen Tod seines Bruders Frank steckt. Höflichkeiten interessieren ihn dabei recht wenig. Schritt für Schritt arbeitet er sich mit stoischer Härte durch die Unterwelt der Stadt und nimmt dabei weder Rücksicht noch Gefangene.",
+   "imdb": "tt0067128",
+   "rating": 7.3,
+   "votes": 40180,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "score": 46
   },
   {
    "slug": "jane-b-par-agnes-v",
@@ -3865,28 +3885,6 @@
    "score": 14
   },
   {
-   "slug": "lincoln",
-   "title": "Lincoln",
-   "url": "https://nonstopkino.at/movies/lincoln/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/792c91da-9205-41b6-afbb-597dd2457782.jpeg?fit=max&w=120",
-   "director": "Steven Spielberg",
-   "cast": "Daniel Day-Lewis, Sally Field, Tommy Lee Jones, Joseph Gordon-Levitt, Hal Holbrook, James Spader",
-   "year": 2012,
-   "runtime": 150,
-   "spoken": "Englisch",
-   "synopsis": "Wenige US-Präsidenten haben im Kino so tiefe Spuren hinterlassen wie der 16. Ein Mann aus einfachen Verhältnissen, Anführer eines verlustreichen Krieges zwischen Nord- und Südstaaten und überzeugter Gegner der Sklaverei – als Republikaner, wohlgemerkt! LINCOLN ist aber kein Film der großen Gesten und Schlachten und sein Protagonist auch kein unfehlbarer Held oder abgebrühter Stratege. Sein Zentrum bildet das zähe Ringen um politische Verhandlungslösungen, oft in von Geschichte durchdrungenen, geschlossenen Räumen. Zufall, dass der Film rund um die Wiederwahl Obamas in die Kinos kommt? Phänomenal gespielt und in Szene gesetzt, erinnert er daran, dass gesellschaftlicher Fortschritt stets das Ergebnis mühsamer Kompromisse ist, für die es sich zu kämpfen lohnt. (Florian Widegger)",
-   "imdb": "tt0443272",
-   "rating": 7.3,
-   "votes": 288826,
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ],
-   "favorite": true,
-   "score": 84
-  },
-  {
    "slug": "linnocente-die-unschuld",
    "title": "L’innocente (Die Unschuld)",
    "url": "https://nonstopkino.at/movies/linnocente-die-unschuld/",
@@ -3957,25 +3955,6 @@
     "Romance"
    ],
    "score": 18
-  },
-  {
-   "slug": "london",
-   "title": "London",
-   "url": "https://nonstopkino.at/movies/london/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/881ae187-8d2a-48a4-a3fa-39e061d3a1ce.jpg?fit=max&w=120",
-   "director": "Sebastian Brameshuber",
-   "cast": "Bobby Sommer, Clifford Agu, Lana Prerad",
-   "year": 2026,
-   "runtime": 120,
-   "spoken": "Deutsch, Englisch, Rumänisch",
-   "synopsis": "Bobby ist fast immer im Auto, unterwegs auf der Autobahn zwischen Wien und Salzburg. Meist nimmt er andere Menschen mit und kommt mit ihnen ins Gespräch – über Alltägliches, über tief Persönliches. Ein zärtliches Porträt des heutigen Europas, in dem Anonymität und Warmherzigkeit kein Widerspruch sind.",
-   "imdb": "tt39206699",
-   "rating": 7.0,
-   "votes": 62,
-   "genres": [
-    "Drama"
-   ],
-   "score": 6
   },
   {
    "slug": "love-von-gaspar-noe",
@@ -4321,25 +4300,24 @@
    "score": null
   },
   {
-   "slug": "monkey-business",
-   "title": "Monkey Business (1931)",
-   "url": "https://nonstopkino.at/movies/monkey-business/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/fe2f3963-e9b8-4932-a8ec-92feb2974703.jpg?fit=max&w=120",
-   "director": "Norman Z. McLeod",
-   "cast": "Groucho Marx, Harpo Marx, Chico Marx, Zeppo Marx, Rockcliffe Fellowes, Thelma Todd",
-   "year": 1931,
-   "runtime": 77,
-   "spoken": "",
-   "synopsis": "Die Gebrüder Marx als blinde Passagiere auf einem Schiff – und als eminenter Störfaktor im Tagesablauf des Kapitäns sowie diverser rivalisierender Banden: Monkey Business ist eine der ersten direkt fürs Kino konzipierten Marx-Brothers-Komödien, die ultimative Vorstudie zur endgültigen surrealistischen Explosion Duck Soup. Zu den gigantischen Sequenzen dieses Wahnwitz-Meisterwerks gehört der eindrucksvoll unsinnige Versuch aller Brüder, sich als Maurice Chevalier auszugeben, um von Bord zu kommen. Raymond Durgnat: »Die Marx Brothers haben etwas Unbezähmbares, Instinkthaftes, Freies und Triumphierendes, das ihre Filme über die Satire hinaus zu einem Manifest der Lebensfreude macht.« (C. H.) Foto: Österreichisches Filmmuseum",
-   "imdb": "tt0022158",
-   "rating": 7.4,
-   "votes": 13975,
+   "slug": "mord-mit-kleinen-fehlern-sleuth",
+   "title": "Mord mit kleinen Fehlern (Sleuth)",
+   "url": "https://nonstopkino.at/movies/mord-mit-kleinen-fehlern-sleuth/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/c0d6bf83-a4b8-4502-833a-546524b192c4.jpeg?fit=max&w=120",
+   "director": "Joseph L. Mankiewicz",
+   "cast": "Laurence Olivier, Michael Caine",
+   "year": 1972,
+   "runtime": 138,
+   "spoken": "Englisch",
+   "synopsis": "In diesem raffiniertem Verwirrspiel treffen Michael Caine und Laurence Olivier als Rivalen aufeinander. Der erfolgreiche und exzentrische Krimiautor Andrew Wyke lädt den jungen Liebhaber seiner Frau in sein abgelegenes Landhaus ein. Aus einem scheinbar höflichen Gespräch entwickelt sich ein immer komplizierteres Spiel, das über Täuschung und Manipulation ein perfides Machtspiel offenbart. Eine virtuose Mischung aus Kriminalfilm, Komödie und psychologischem Wettkampf. Hinter jedem Dialog scheint eine weitere Falle verborgen zu sein, jede Wendung führt zu einer neuen.",
+   "imdb": "tt0069281",
+   "rating": 7.9,
+   "votes": 54028,
    "genres": [
-    "Comedy",
-    "Family",
-    "Musical"
+    "Mystery",
+    "Thriller"
    ],
-   "score": 6
+   "score": 61
   },
   {
    "slug": "murder-in-the-first",
@@ -4585,26 +4563,6 @@
     "Romance"
    ],
    "score": 12
-  },
-  {
-   "slug": "oh-wie-schoen-ist-panama",
-   "title": "Oh, wie schön ist Panama",
-   "url": "https://nonstopkino.at/movies/oh-wie-schoen-ist-panama/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/c270e5fc-fe55-432b-9040-99285376d294.jpg?fit=max&w=120",
-   "director": "Martin Otevrel",
-   "cast": "Til Schweiger, Dietmar Bär, Anke Engelke, Ralf Schmitz",
-   "year": 2006,
-   "runtime": 70,
-   "spoken": "Deutsch",
-   "synopsis": "Der kleine Bär und der kleine Tiger leben glücklich in ihrem Haus am Fluss bis eines Tages eine Kiste mit der Aufschrift „Panama“ vorbeischwimmt, die nach Bananen duftet. Gemeinsam brechen sie auf, um sich auf die Suche nach dem geheimnisvollen Land zu begeben. Mit dabei sind die Tigerente, die Angel und ein Topf. Sie treffen auf ihrer langen Reise viele Tiere und geraten in abenteuerliche und gefährliche Situationen. Im Sturm stranden sie auf einer einsamen Insel, wo es tatsächlich Bananen in Hülle und Fülle gibt. Bald jedoch langweilen sie sich im „Paradies“ und sehnen sich nach ihrem Zuhause …",
-   "imdb": "tt0806139",
-   "rating": 6.6,
-   "votes": 294,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "score": 0
   },
   {
    "slug": "old",
@@ -5332,61 +5290,6 @@
    "score": 22
   },
   {
-   "slug": "shaun-das-schaf-spuk-im-kuerbisfeld",
-   "title": "Shaun das Schaf – Spuk im Kürbisfeld",
-   "url": "https://nonstopkino.at/movies/shaun-das-schaf-spuk-im-kuerbisfeld/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/64a66f9f-c553-47e3-a03a-958ce3f7888c.jpg?fit=max&w=120",
-   "director": "Steve Cox, Matthew Walker",
-   "cast": "Justin Fletcher, John Sparkes, Kate Harbour",
-   "year": 2026,
-   "runtime": 91,
-   "spoken": "Englisch",
-   "synopsis": "Auf der Mossy Bottom Farm laufen die Vorbereitungen für Halloween auf Hochtouren. Die Vorfreude der Schafherde wird jedoch jäh getrübt, als der tollpatschige Farmer versehentlich das Kürbisbeet zerstört. Entschlossen, das Fest doch noch zu retten, sucht Shaun nach einer Lösung und greift dabei zu ungewöhnlichen Mitteln. Seine Experimente lösen jedoch eine Reihe unerwarteter Ereignisse aus, die das Leben auf der Farm gehörig durcheinanderbringen. Kurz darauf ist der Farmer spurlos verschwunden und in den Wäldern von Mossingham taucht ein rätselhaftes, haariges Wesen auf. Während sich immer mehr Fragen stellen, müssen Shaun und seine wolligen Freunde gemeinsam herausfinden, was hinter den seltsamen Vorkommnissen steckt. Zwischen chaotischen Erfindungen, geheimnisvollen Begegnungen und jeder Menge Chaos entwickelt sich ein turbulentes Halloween-Abenteuer für die ganze Familie.",
-   "imdb": "tt36841161",
-   "rating": 7.0,
-   "votes": 5040,
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "score": 6
-  },
-  {
-   "slug": "signs",
-   "title": "Signs",
-   "url": "https://nonstopkino.at/movies/signs/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/e2f52047-2625-4998-ad99-77500fee7ed6.jpg?fit=max&w=120",
-   "director": "M. Night Shyamalan",
-   "cast": "Mel Gibson, Joaquin Phoenix, Rory Culkin, Abigail Breslin, Cherry Jones",
-   "year": 2002,
-   "runtime": 106,
-   "spoken": "Englisch",
-   "synopsis": "Früher einmal, da war für Reverend Hess alles in Ordnung. Da hat seine Frau noch gelebt, und er hat noch an Gott geglaubt. Nun ist ihm beides abhandengekommen. Mit seinem asthmakranken Sohn, seiner kleinen Tochter und seinem Bruder, einem gescheiterten Baseballspieler, bewirtschaftet er zurückgezogen eine Farm in Pennsylvania. Die Ruhe ist vorbei, als er eines Morgens einen riesigen Kornkreis in seinen Feldern entdeckt … Alien-Invasion oder göttliche Intervention? SIGNS erzählt im Grunde lediglich davon, wie ein verlorenes Schaf (Hess) wieder zurück zu seiner Herde, d. h. Sinn in seinem Leben findet, während um ihn he- rum die Welt zusammenbricht. Und er tut das mit viel Gespür für Raum, Sounddesign und Spannungsaufbau – nie war Shyamalan Hitchcock näher als hier. (Florian Widegger)",
-   "imdb": "tt0286106",
-   "rating": 6.8,
-   "votes": 422143,
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "score": 65
-  },
-  {
-   "slug": "silent-shorts-i",
-   "title": "Silent Shorts I",
-   "url": "https://nonstopkino.at/movies/silent-shorts-i/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/8a894633-9a94-4fca-9448-3f47db0a111d.png?fit=max&w=120",
-   "director": "",
-   "cast": "",
-   "year": null,
-   "runtime": 83,
-   "spoken": "",
-   "synopsis": "Laurel und Hardy sind nicht sofort Stan und Ollie. Die vier Kurzfilme dieses Programms zeigen, wie sich ihre Leinwandfiguren allmählich herausbilden. In THE BATTLE OF THE CENTURY löst eine Bananenschale eine Kettenreaktion aus, die in einer gigantischen Tortenschlacht endet. PUTTING PANTS ON PHILIP macht Stans schottischen Kilt zum Ärgernis für seinen amerikanischen Onkel, der den Neffen partout in eine Hose stecken will. Im lange verloren geglaubten DUCK SOUP verschaffen sich zwei Landstreicher Zugang zu einem fremden Haus und schlüpfen in die Rolle eines Obersts und seines Dienstmädchens. Und in THE FINISHING TOUCH sollen Stan und Ollie ein Fertighaus errichten, wobei ihre Vorstellung von handwerklicher Präzision nicht ganz mit jener des Auftraggebers übereinstimmt. Der Weg vom Missgeschick in die Katastrophe ist eben manchmal ein sehr kurzer. (Florian Widegger) Programm: The Battle of the Century Regie: Clyde Bruckman Land: US Jahr: 1927 Buch: H. M. Walker, Hal Roach Kamera: George Stevens Mit: Stan Laurel, Oliver Hardy, Noah Young, Sam Lufkin Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 20 min Putting Pants on Philip Regie: Clyde Bruckman Land: US Jahr: 1927 Buch: H. M. Walker Kamera: George Stevens Mit: Stan Laurel, Oliver Hardy, Charles A. Bachman, Ed Brandenburg Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 20 min Duck Soup Regie: Fred Guiol Land: US Jahr: 1927 Buch: H. M. Walker, nach dem Theaterstück »Home from the Honeymoon« von Arthur J. Jefferson Kamera: Floyd Jackman Mit: Stan Laurel, Oliver Hardy, James A. Marcus, William Austin Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 23 min The Finishing Touch Regie: Clyde Bruckman/Leo McCarey Land: US Jahr: 1928 Buch: H. M. Walker Kamera: George Stevens Mit: Stan Laurel, Oliver Hardy, Dorothy Coburn, Sam Lufkin Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 20 min",
-   "score": null
-  },
-  {
    "slug": "silent-shorts-ii",
    "title": "Silent Shorts II",
    "url": "https://nonstopkino.at/movies/silent-shorts-ii/",
@@ -6083,27 +5986,6 @@
    "score": 103
   },
   {
-   "slug": "the-sugarland-express",
-   "title": "The Sugarland Express",
-   "url": "https://nonstopkino.at/movies/the-sugarland-express/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/491837c4-0591-4dbe-953b-205ec65cea06.jpg?fit=max&w=120",
-   "director": "Steven Spielberg",
-   "cast": "Goldie Hawn, Ben Johnson, William Atherton, Michael Sacks",
-   "year": 1974,
-   "runtime": 110,
-   "spoken": "",
-   "synopsis": "Vier Monate bleiben Clovis Poplin (William Atherton) noch, bis er aus dem texanischen Staatsgefängnis in die Freiheit spazieren darf. Vier Monate, die seine Frau Lou Jean (Goldie Hawn) nicht mehr warten kann, gilt es doch, das gemeinsame Kind so schnell wie möglich aus dem Gewahrsam der Pflegeeltern zu befreien. Dass die in Sugarland lebende Ersatzfamilie möglicherweise eine gute elterliche Alternative bildet, spielt für die Mutter natürlich keine Rolle und so beschlagnahmen die Flüchtenden ein Polizeiauto inklusive des sich darin befindenden Polizisten und machen sich auf den Weg gen Süden. Während der Gesetze überschreitenden Fahrt sammeln die beiden nicht nur jede Menge Rabattmarkerl als Starthilfe für die familiäre Zukunft, sondern auch die Sympathien der Öffentlichkeit, der Geisel und sogar die der verfolgenden Exekutive. Zumindest den meisten von ihnen. Dem Showdown nahe der mexikanischen Grenze in den schönsten Weitwinkelbildern entgegenfahrend, hofft das Outlaw-Duo auf eine glückliche Zusammenkunft mit dem Nachwuchs, auch wenn die Chance dafür mit jedem Kilometer geringer wird.",
-   "imdb": "tt0072226",
-   "rating": 6.8,
-   "votes": 22894,
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "favorite": true,
-   "score": 58
-  },
-  {
    "slug": "the-tarnished-angels",
    "title": "The Tarnished Angels",
    "url": "https://nonstopkino.at/movies/the-tarnished-angels/",
@@ -6442,26 +6324,6 @@
     "Crime"
    ],
    "score": 5
-  },
-  {
-   "slug": "verflucht-normal",
-   "title": "Verflucht normal (I swear)",
-   "url": "https://nonstopkino.at/movies/verflucht-normal/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/166aa51e-52fe-49fd-8de4-f8b3f4e96e73.jpg?fit=max&w=120",
-   "director": "Kirk Jones",
-   "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson",
-   "year": 2025,
-   "runtime": 121,
-   "spoken": "Englisch",
-   "synopsis": "John Davidson wächst in einer schottischen Kleinstadt Anfang der 1980er Jahre auf und entwickelt mit zwölf Jahren ausgeprägte Nerventicks. Was erst Jahre später als Tourette-Syndrom diagnostiziert wird, bestimmt fortan seinen Alltag. Weder im schulischen Umfeld noch im eigenen Zuhause gelten die unkontrollierten Bewegungen und spontanen Ausrufe als medizinische Symptome, stattdessen reagiert man mit Spott oder Strafen. Rund 15 Jahre später verändert eine zufällige Begegnung mit seinem früheren Klassenkameraden Murray sowie dessen Mutter Dottie seine Situation. Als Krankenschwester begegnet sie ihm mit Verständnis, nimmt ihn in ihre Familie auf und vermittelt ihm eine Anstellung als Assistent des Hausmeisters Tommy im örtlichen Gemeindezentrum. Zwischen den beiden entwickelt sich eine enge Freundschaft, durch die John beginnt, seinen eigenen Weg zu gehen. „Verflucht Normal“ unterhält mit erstklassigem Schauspiel, einer berührenden Geschichte und einer erstaunlichen Menge an Humor.",
-   "imdb": "tt31514146",
-   "rating": 8.3,
-   "votes": 80061,
-   "genres": [
-    "Biography",
-    "Drama"
-   ],
-   "score": 51
   },
   {
    "slug": "vie-privee-paris-murder-mystery",
@@ -7016,744 +6878,6 @@
   }
  ],
  "screenings": [
-  {
-   "film": "checker-tobi-und-das-geheimnis-unseres-planeten",
-   "start": "2026-12-28T13:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-28T13:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-28T13:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-28T14:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "atmosphere",
-   "start": "2026-12-28T14:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-28T14:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "oh-wie-schoen-ist-panama",
-   "start": "2026-12-28T14:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-28T14:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-12-28T14:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-28T14:55:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-28T15:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-28T15:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "your-name",
-   "start": "2026-12-28T15:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "charlie-und-die-schokoladenfabrik-3",
-   "start": "2026-12-28T15:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-28T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-28T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-28T15:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-regenbogenfisch",
-   "start": "2026-12-28T15:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-28T15:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-28T15:45:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-28T16:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-28T16:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-28T16:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-28T16:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-28T16:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-28T16:40:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-28T16:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-perra",
-   "start": "2026-12-28T16:45:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "sterben-fuer-anfaenger",
-   "start": "2026-12-28T16:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "shaun-das-schaf-spuk-im-kuerbisfeld",
-   "start": "2026-12-28T16:50:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-28T16:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-28T17:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lincoln",
-   "start": "2026-12-28T17:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-28T17:10:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-invite",
-   "start": "2026-12-28T17:15:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-28T17:25:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-28T17:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "silent-shorts-i",
-   "start": "2026-12-28T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-28T17:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-28T17:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-28T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-28T17:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-28T17:40:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-28T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-28T17:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "hundreds-of-beavers",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "folichonneries",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "monkey-business",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "marie-antoinette",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "chopin-eine-sonate-in-paris",
-   "start": "2026-12-28T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-28T18:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "meine-frau-unsere-schwiegertochter-und-ich",
-   "start": "2026-12-28T18:40:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-28T18:45:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-28T18:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-28T18:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-28T19:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-28T19:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-28T19:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lebewohl-meine-konkubine",
-   "start": "2026-12-28T19:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-shop-around-the-corner",
-   "start": "2026-12-28T19:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-28T19:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-28T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-weight-im-goldrausch",
-   "start": "2026-12-28T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "verflucht-normal",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-sugarland-express",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-28T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-28T20:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-28T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-28T20:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-28T20:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-28T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "before-sunrise",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "signs",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "london",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-28T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-28T20:55:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lesbian-space-princess",
-   "start": "2026-12-28T21:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-28T22:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-28T22:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
   {
    "film": "mein-nachbar-totoro",
    "start": "2026-12-29T13:00:00+01:00",
@@ -9360,14 +8484,6 @@
   },
   {
    "film": "wild-horse-nine",
-   "start": "2026-12-31T14:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wild-horse-nine",
    "start": "2026-12-31T14:15:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
@@ -9839,6 +8955,30 @@
    "booking": ""
   },
   {
+   "film": "wir-das-orchester",
+   "start": "2027-01-01T14:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-01T15:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "minotaurus",
+   "start": "2027-01-01T15:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "gremlins",
    "start": "2027-01-01T15:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -9874,6 +9014,24 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "before-sunrise",
+   "start": "2027-01-01T16:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "comedie-francaise",
+   "start": "2027-01-01T16:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -9919,6 +9077,14 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2027-01-01T17:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "everytime",
    "start": "2027-01-01T17:30:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -9931,6 +9097,14 @@
    "start": "2027-01-01T17:30:00+01:00",
    "cinema": "Top Kino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-01T17:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -9959,6 +9133,14 @@
    "booking": ""
   },
   {
+   "film": "wild-horse-nine",
+   "start": "2027-01-01T18:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "near-dark",
    "start": "2027-01-01T18:00:00+01:00",
    "cinema": "Filmmuseum",
@@ -9966,6 +9148,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-01T18:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   },
   {
@@ -10051,6 +9241,14 @@
   {
    "film": "werwulf",
    "start": "2027-01-01T20:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "werwulf",
+   "start": "2027-01-01T20:00:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
    "tags": [],
@@ -10075,9 +9273,25 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-01T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "club-kid",
    "start": "2027-01-01T20:30:00+01:00",
    "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "minotaurus",
+   "start": "2027-01-01T20:30:00+01:00",
+   "cinema": "Filmhaus",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -10151,6 +9365,14 @@
    "booking": ""
   },
   {
+   "film": "folichonneries",
+   "start": "2027-01-02T12:45:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "fleabag-national-theatre-live",
    "start": "2027-01-02T13:00:00+01:00",
    "cinema": "Filmcasino",
@@ -10183,10 +9405,34 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2027-01-02T14:30:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-02T15:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "your-name",
    "start": "2027-01-02T15:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "broken-english-marianne-faithfull",
+   "start": "2027-01-02T15:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -10208,6 +9454,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "the-third-man",
+   "start": "2027-01-02T15:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   },
   {
@@ -10263,9 +9517,25 @@
    "booking": ""
   },
   {
+   "film": "comedie-francaise",
+   "start": "2027-01-02T17:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "schoene-seelen",
    "start": "2027-01-02T17:30:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-02T17:30:00+01:00",
+   "cinema": "Burg Kino",
    "lang": "OV",
    "tags": [],
    "booking": ""
@@ -10295,6 +9565,14 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-02T17:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-loneliest-man-in-town",
    "start": "2027-01-02T17:45:00+01:00",
    "cinema": "Top Kino",
@@ -10310,6 +9588,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "i-want-your-sex",
+   "start": "2027-01-02T18:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   },
   {
@@ -10345,6 +9631,14 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2027-01-02T19:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-loneliest-man-in-town",
    "start": "2027-01-02T19:15:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -10371,6 +9665,14 @@
    "booking": ""
   },
   {
+   "film": "coward",
+   "start": "2027-01-02T19:45:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "wild-horse-nine",
    "start": "2027-01-02T19:45:00+01:00",
    "cinema": "Top Kino",
@@ -10383,6 +9685,14 @@
    "start": "2027-01-02T20:00:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "i-love-boosters",
+   "start": "2027-01-02T20:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -10417,6 +9727,14 @@
    "start": "2027-01-02T20:30:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-02T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -10513,6 +9831,22 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-03T12:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-third-man",
+   "start": "2027-01-03T12:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "vaterland",
    "start": "2027-01-03T12:30:00+01:00",
    "cinema": "Top Kino",
@@ -10525,6 +9859,14 @@
    "start": "2027-01-03T13:00:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "broken-english-marianne-faithfull",
+   "start": "2027-01-03T13:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -10561,6 +9903,32 @@
    "booking": ""
   },
   {
+   "film": "lebewohl-meine-konkubine",
+   "start": "2027-01-03T14:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-03T14:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-03T15:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "prinzessin-mononoke",
    "start": "2027-01-03T15:00:00+01:00",
    "cinema": "Filmcasino",
@@ -10573,6 +9941,14 @@
    "start": "2027-01-03T15:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-03T15:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -10631,6 +10007,14 @@
    "booking": ""
   },
   {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-03T17:30:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "everytime",
    "start": "2027-01-03T17:30:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -10647,6 +10031,22 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-03T17:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "coward",
+   "start": "2027-01-03T17:45:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "everytime",
    "start": "2027-01-03T17:45:00+01:00",
    "cinema": "Top Kino",
@@ -10658,6 +10058,14 @@
    "film": "everytime",
    "start": "2027-01-03T18:00:00+01:00",
    "cinema": "Admiral Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "tony",
+   "start": "2027-01-03T18:00:00+01:00",
+   "cinema": "Filmcasino",
    "lang": "OV",
    "tags": [],
    "booking": ""
@@ -10717,6 +10125,14 @@
    "booking": ""
   },
   {
+   "film": "la-bola-negra",
+   "start": "2027-01-03T19:30:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "catch-me-if-you-can",
    "start": "2027-01-03T19:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -10730,6 +10146,14 @@
    "film": "gentle-monster",
    "start": "2027-01-03T19:45:00+01:00",
    "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-03T20:00:00+01:00",
+   "cinema": "Filmcasino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -10769,6 +10193,14 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-03T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "rocky",
    "start": "2027-01-03T20:30:00+01:00",
    "cinema": "Filmhaus",
@@ -10793,6 +10225,14 @@
    "start": "2027-01-03T20:45:00+01:00",
    "cinema": "Metro Kinokulturhaus",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "minotaurus",
+   "start": "2027-01-03T21:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -10829,10 +10269,34 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-04T15:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "from-inside-out-die-architektur-von-peter-zumthor",
+   "start": "2027-01-04T15:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "das-kleine-gespenst",
    "start": "2027-01-04T15:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-third-man",
+   "start": "2027-01-04T15:20:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -10855,11 +10319,29 @@
    "booking": ""
   },
   {
+   "film": "folichonneries",
+   "start": "2027-01-04T16:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "lieblingsmenschen",
    "start": "2027-01-04T16:30:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
    "lang": "OV",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "jack-rechnet-ab-get-carter",
+   "start": "2027-01-04T17:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -10871,10 +10353,34 @@
    "booking": ""
   },
   {
+   "film": "la-bola-negra",
+   "start": "2027-01-04T17:20:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "coward",
+   "start": "2027-01-04T17:30:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "wild-horse-nine",
    "start": "2027-01-04T17:30:00+01:00",
    "cinema": "Top Kino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-04T17:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -10931,13 +10437,11 @@
    "booking": ""
   },
   {
-   "film": "jane-b-par-agnes-v",
+   "film": "comedie-francaise",
    "start": "2027-01-04T18:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmeU",
-   "tags": [
-    "Retrospektive"
-   ],
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -10962,6 +10466,14 @@
    "film": "sound-shorts-ii",
    "start": "2027-01-04T19:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-04T19:30:00+01:00",
+   "cinema": "Gartenbaukino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -11001,10 +10513,26 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2027-01-04T20:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "fjord",
    "start": "2027-01-04T20:15:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-04T20:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11029,6 +10557,14 @@
    "start": "2027-01-04T20:15:00+01:00",
    "cinema": "URANIA CEE🧡NEMA",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-04T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -11109,6 +10645,30 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-05T15:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "mein-nachbar-totoro",
+   "start": "2027-01-05T15:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-loneliest-man-in-town",
+   "start": "2027-01-05T15:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "die-muppets-weihnachtsgeschichte",
    "start": "2027-01-05T15:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11123,6 +10683,22 @@
    "start": "2027-01-05T15:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "DF",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-third-man",
+   "start": "2027-01-05T15:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "no-good-men",
+   "start": "2027-01-05T15:45:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11143,10 +10719,26 @@
    "booking": ""
   },
   {
+   "film": "la-bola-negra",
+   "start": "2027-01-05T17:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-gradiva",
    "start": "2027-01-05T17:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "minotaurus",
+   "start": "2027-01-05T17:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -11162,6 +10754,22 @@
    "film": "gentle-monster",
    "start": "2027-01-05T17:30:00+01:00",
    "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-05T17:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "broken-english-marianne-faithfull",
+   "start": "2027-01-05T17:45:00+01:00",
+   "cinema": "Filmcasino",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -11187,6 +10795,14 @@
    "start": "2027-01-05T18:00:00+01:00",
    "cinema": "De France",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "coward",
+   "start": "2027-01-05T18:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11279,6 +10895,32 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2027-01-05T20:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "club-kid",
+   "start": "2027-01-05T20:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "mord-mit-kleinen-fehlern-sleuth",
+   "start": "2027-01-05T20:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "the-loneliest-man-in-town",
    "start": "2027-01-05T20:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11315,6 +10957,14 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-05T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "was-ist-film-programm-30",
    "start": "2027-01-05T20:30:00+01:00",
    "cinema": "Filmmuseum",
@@ -11322,6 +10972,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-05T20:40:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11367,10 +11025,34 @@
    "booking": ""
   },
   {
+   "film": "wir-das-orchester",
+   "start": "2027-01-06T12:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-gradiva",
    "start": "2027-01-06T12:00:00+01:00",
    "cinema": "Stadtkino Wien",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-06T12:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "everytime",
+   "start": "2027-01-06T12:15:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OmeU",
    "tags": [],
    "booking": ""
   },
@@ -11386,6 +11068,38 @@
    "film": "everytime",
    "start": "2027-01-06T13:30:00+01:00",
    "cinema": "Admiral Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "folichonneries",
+   "start": "2027-01-06T14:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-06T14:00:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "la-bola-negra",
+   "start": "2027-01-06T14:35:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-06T15:00:00+01:00",
+   "cinema": "Burg Kino",
    "lang": "OV",
    "tags": [],
    "booking": ""
@@ -11429,6 +11143,14 @@
    "booking": ""
   },
   {
+   "film": "comedie-francaise",
+   "start": "2027-01-06T16:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "schoene-seelen",
    "start": "2027-01-06T17:30:00+01:00",
    "cinema": "Breitenseer Lichtspiele",
@@ -11437,10 +11159,36 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2027-01-06T17:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "coward",
+   "start": "2027-01-06T17:30:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "der-verfuehrer-laesst-schoen-gruessen-alfie",
+   "start": "2027-01-06T17:30:00+01:00",
+   "cinema": "Gartenbaukino",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "e-t-der-ausserirdische",
    "start": "2027-01-06T17:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
+   "lang": "DF",
    "tags": [
     "Retrospektive"
    ],
@@ -11459,6 +11207,14 @@
    "start": "2027-01-06T17:30:00+01:00",
    "cinema": "Top Kino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-06T17:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -11487,6 +11243,14 @@
    "booking": ""
   },
   {
+   "film": "broken-english-marianne-faithfull",
+   "start": "2027-01-06T18:00:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "the-devil-is-a-woman",
    "start": "2027-01-06T18:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11502,6 +11266,16 @@
    "cinema": "URANIA CEE🧡NEMA",
    "lang": "DF",
    "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "jane-b-par-agnes-v",
+   "start": "2027-01-06T18:30:00+01:00",
+   "cinema": "Metro Kinokulturhaus",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
    "booking": ""
   },
   {
@@ -11581,6 +11355,22 @@
    "booking": ""
   },
   {
+   "film": "you-can-see-everything",
+   "start": "2027-01-06T20:15:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "minotaurus",
+   "start": "2027-01-06T20:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "jurassic-park",
    "start": "2027-01-06T20:15:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -11591,10 +11381,26 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-06T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "was-haben-wir-gelacht",
    "start": "2027-01-06T20:30:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "club-kid",
+   "start": "2027-01-06T20:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -11631,6 +11437,14 @@
    "booking": ""
   },
   {
+   "film": "dune-part-three",
+   "start": "2027-01-07T15:00:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "la-gradiva",
    "start": "2027-01-07T15:00:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11643,6 +11457,22 @@
    "start": "2027-01-07T15:30:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "the-third-man",
+   "start": "2027-01-07T15:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "leica-ein-jahrhundert-in-bildern",
+   "start": "2027-01-07T15:45:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -11662,6 +11492,14 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "you-can-see-everything",
+   "start": "2027-01-07T17:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
    "booking": ""
   },
   {
@@ -11686,6 +11524,30 @@
    "film": "gentle-monster",
    "start": "2027-01-07T17:30:00+01:00",
    "cinema": "Top Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-07T17:45:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "from-inside-out-die-architektur-von-peter-zumthor",
+   "start": "2027-01-07T17:45:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "wild-horse-nine",
+   "start": "2027-01-07T17:45:00+01:00",
+   "cinema": "Filmhaus",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
@@ -11805,6 +11667,22 @@
    "booking": ""
   },
   {
+   "film": "fjord",
+   "start": "2027-01-07T20:15:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "coward",
+   "start": "2027-01-07T20:15:00+01:00",
+   "cinema": "Filmhaus",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "everytime",
    "start": "2027-01-07T20:15:00+01:00",
    "cinema": "Stadtkino Wien",
@@ -11825,6 +11703,14 @@
    "start": "2027-01-07T20:30:00+01:00",
    "cinema": "Admiral Kino",
    "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "dune-part-three",
+   "start": "2027-01-07T20:30:00+01:00",
+   "cinema": "Burg Kino",
+   "lang": "OV",
    "tags": [],
    "booking": ""
   },
@@ -11850,7 +11736,7 @@
    "film": "jaws",
    "start": "2027-01-07T20:30:00+01:00",
    "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
+   "lang": "OmdU",
    "tags": [
     "Retrospektive"
    ],
@@ -14838,7 +14724,7 @@
   },
   {
    "film": "ladri-di-biciclette",
-   "start": "2027-02-04T20:00:00+01:00",
+   "start": "2027-02-04T20:30:00+01:00",
    "cinema": "Filmmuseum",
    "lang": "OmdU",
    "tags": [
@@ -15365,6 +15251,26 @@
   {
    "film": "senso-sehnsucht",
    "start": "2027-02-26T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "le-notti-bianche-weisse-naechte",
+   "start": "2027-02-27T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "oci-ciornie",
+   "start": "2027-02-27T20:30:00+01:00",
    "cinema": "Filmmuseum",
    "lang": "OmdU",
    "tags": [
