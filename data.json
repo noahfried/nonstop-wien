@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:00+01:00",
+ "updated": "2026-12-31T12:22+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -43,26 +43,6 @@
    ],
    "favorite": true,
    "score": 55
-  },
-  {
-   "slug": "a-night-in-casablanca",
-   "title": "A Night in Casablanca",
-   "url": "https://nonstopkino.at/movies/a-night-in-casablanca/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/820d7bfd-b41a-473d-bb81-c5c9a4b242d7.jpeg?fit=max&w=120",
-   "director": "Archie Mayo",
-   "cast": "Groucho Marx, Harpo Marx, Chico Marx, Lois Collier, Lisette Verea",
-   "year": 1946,
-   "runtime": 85,
-   "spoken": "Englisch",
-   "synopsis": "Ein Schwanengesang. Der letzte Film, der die personale Trinität von Zerstörungslust-Witz-Poesie, genannt The Marx Brothers, vereint: eine ihrer vergnüglichsten und bösartigsten Genreparodien. Wie eine Heuschreckenplage fallen sie über den Ernst von Casablanca und anderer Anti-Nazi-Filme her. Während sie deren Dramaturgie im Besonderen und die Logik des Weltgeistes im Allgemeinen schänden, lassen sie es sich nicht nehmen, der Muse der Nutzlosigkeit zu huldigen: mit einer Kaskade aus Worten, einem Fingertanz über die Tastatur des Klaviers und einem schweigenden Harfensolo am unmöglichsten Ort zur unmöglichsten Zeit. (H.T.)",
-   "imdb": "tt0038777",
-   "rating": 6.9,
-   "votes": 8238,
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "score": 10
   },
   {
    "slug": "about-kim-sohee",
@@ -343,25 +323,6 @@
    "spoken": "",
    "synopsis": "Die Flucht ist ein häufiges Sujet in Stummfilmkomödien, weil damit zahlreiche Eskapaden in die Handlung eingeflochten werden konnten. Die hierfür ausgewählten Filme zeigen, wie unterschiedlich die Starkomiker vor 100 Jahren mit diesem Thema umgingen. Chaplin wird in THE ADVENTURER zum Retter zweier Frauen, die von seiner Flucht aus dem Gefängnis nichts wissen und ihn als Helden feiern. Als die Liebe ins Spiel kommt und die Gesetzeshüter immer näher rücken, muss sich Chaplin entscheiden: Flucht – oder wieder ins Gefängnis. Bei Keaton ist die Liebe der Auslöser für die Flucht, denn die NEIGHBORS sind einander spinnefeind, weshalb die Liebenden das Weite suchen und dabei eine unglaubliche Verfolgungsjagd entfesseln. Für Laurel und Hardy hingegen ist das Ausbrechen aus einem Gefängnis eine Kunst für sich, nicht gefasst zu werden jedoch eine ganz andere. (Raimund Fritz) Mit Live-Musikbegleitung von Gerhard Gruber Programm: The Adventurer Regie: Charlie Chaplin Land: US Jahr: 1917 Buch: Charlie Chaplin Kamera: Roland Totheroh Mit: Charlie Chaplin, Edna Purviance, Marta Golden, Eric Campbell, Henry Bergman Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 31 min Neighbors Regie: Buster Keaton/Edward F. Cline Land: US Jahr: 1920 Buch: Edward F. Cline, Buster Keaton Kamera: Elgin Lessley Mit: Buster Keaton, Virginia Fox, Joe Roberts, Joe Keaton Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 18 min The Second Hundred Years Regie: Fred L. Guiol Land: US Jahr: 1927 Buch: Leo McCarey, H. M. Walker Kamera: George Stevens Mit: Stan Laurel, Oliver Hardy, Charlie Hall, James Finlayson Format: 16 mm, s/w Fassung: Englische Zwischentitel Länge: 20 min",
    "score": null
-  },
-  {
-   "slug": "auf-trockenen-graesern",
-   "title": "Auf trockenen Gräsern",
-   "url": "https://nonstopkino.at/movies/auf-trockenen-graesern/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/46af4130-bf86-4c08-9200-8267e56afa41.jpg?fit=max&w=120",
-   "director": "Nuri Bilge Ceylan",
-   "cast": "Deniz Celiloğlu, Merve Dizdar, Musab Ekici, Ece Bağci",
-   "year": 2023,
-   "runtime": 197,
-   "spoken": "Türkisch",
-   "synopsis": "Samet, ein junger Kunstlehrer aus Istanbul, leistet seit vier Jahren seinen Pflichtdienst in einem abgelegenen Dorf in Anatolien. Er verrichtet seine Arbeit gewissenhaft, wartet aber, trotz einer Affäre mit seiner Kollegin, nur darauf, die Trostlosigkeit des Landlebens so schnell wie möglich verlassen zu können. Doch als er von zwei Schülerinnen beschuldigt wird, sich unangemessen verhalten zu haben, schwindet diese Hoffnung immer mehr – und Samet lernt Seiten an sich kennen, die einen völlig anderen Menschen offenbaren. Erneut liefert Nuri Bilge Ceylan mit AUF TROCKENEN GRÄSERN visuell beeindruckendes Kino, provokant und voller durchdringender Ideen, die seine Meisterschaft als Autorenfilmer einmal mehr zementieren. Der Film hatte seine Weltpremiere im Wettbewerb von Cannes 2023. Dort wurde Merve Dizdar zudem als beste Darstellerin ausgezeichnet.",
-   "imdb": "tt13231544",
-   "rating": 7.7,
-   "votes": 20663,
-   "genres": [
-    "Drama"
-   ],
-   "score": 32
   },
   {
    "slug": "back-to-the-future",
@@ -1160,27 +1121,6 @@
    "score": 0
   },
   {
-   "slug": "der-frechste-troll-der-welt-krolle-bolle",
-   "title": "Der frechste Troll der Welt (Krølle Bølle)",
-   "url": "https://nonstopkino.at/movies/der-frechste-troll-der-welt-krolle-bolle/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/1d212d15-33f2-4e57-9865-70729222387c.jpg?fit=max&w=120",
-   "director": "Jan Rahbeck",
-   "cast": "Rasmus Botoft, Ava Knox Martin, Joakim Lind Tranberg",
-   "year": 2026,
-   "runtime": 78,
-   "spoken": "Dänisch",
-   "synopsis": "Der Troll Billy lebt zusammen mit seiner Familie sicher unter der Erde und hat für Regeln nicht viel übrig. Daher ignoriert er ganz locker die oberste Trollregel: Gehe nie an die Oberfläche, denn die Menschen sind gefährlich. Zusammen mit seiner Schwester Bonny erkundet er die Menschenwelt und macht eine erschütternde Entdeckung: Die Menschen planen den Bau eines Freizeitparks, welcher das trollige Höhlenhaus zum Einsturz bringen würde. Doch so leicht lassen sich Trolle nicht besiegen, also beschützen sie ihr Zuhause mit allen Mitteln.",
-   "imdb": "tt33334564",
-   "rating": 6.2,
-   "votes": 94,
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "score": 0
-  },
-  {
    "slug": "der-regenbogenfisch",
    "title": "Der Regenbogenfisch",
    "url": "https://nonstopkino.at/movies/der-regenbogenfisch/",
@@ -1288,27 +1228,6 @@
     "Romance"
    ],
    "score": 17
-  },
-  {
-   "slug": "die-andere-seite",
-   "title": "Die andere Seite",
-   "url": "https://nonstopkino.at/movies/die-andere-seite/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/57521557-42c7-440f-a2f4-b15ed649da48.jpg?fit=max&w=120",
-   "director": "Mariko Minoguchi",
-   "cast": "Nina Hoss, Precious Mariam Sanusi, Barbara Petritsch",
-   "year": 2026,
-   "runtime": 106,
-   "spoken": "Deutsch",
-   "synopsis": "Nachdem die Ärztin Hanna (Nina Hoss) ihre Familie durch den Ausbruch einer tödlichen Krankheit verloren hat, lebt sie allein in der Wildnis. In einer Welt, die von Misstrauen und Angst geprägt ist, ist sie als Infizierte gezwungen, ihr Leben hinter sich zu lassen. Auf ihrer Reise erfährt sie nicht nur eine grenzenlose Freiheit, sondern erinnert sich auch an die Bedeutung menschlicher Nähe und das Gefühl von Zugehörigkeit. Als sie auf die junge Frau Lila (Precious Mariam Sanusi) trifft, entschließen sich die beiden Ausgegrenzten, gemeinsam über die Alpen nach Süden zu reisen, in der Hoffnung, dort weiterhin in Freiheit leben zu können.",
-   "imdb": "tt42373658",
-   "rating": 6.6,
-   "votes": 84,
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Thriller"
-   ],
-   "score": 4
   },
   {
    "slug": "die-bitteren-traenen-der-petra-von-kant",
@@ -1984,27 +1903,6 @@
    "score": 1
   },
   {
-   "slug": "exit-8",
-   "title": "Exit 8",
-   "url": "https://nonstopkino.at/movies/exit-8/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/740eabd2-51fe-46a7-9dd5-14ed997f1358.jpg?fit=max&w=120",
-   "director": "Genki Kawamura",
-   "cast": "Kazunari Ninomiya, Yamato Kochi, Naru Asanuma, Kotone Hanase",
-   "year": 2025,
-   "runtime": 95,
-   "spoken": "Japanisch",
-   "synopsis": "Nachdem er auf dem Weg zur Arbeit die U-Bahn verlässt, findet sich ein junger Mann in einem merkwürdig sterilen Gang wieder, der sich wie eine Endlosschleife permanent wiederholt. Um zu entkommen, muss er den Ausgang 8 finden. Die Regeln seiner Suche sind einfach: Wenn du eine Anomalie siehst, kehre sofort um. Wenn nicht, gehe weiter. Doch selbst die kleinste Unachtsamkeit wirft ihn zurück an den Anfang. Wird er jemals sein Ziel erreichen und diesem unendlichen Korridor entkommen?",
-   "imdb": "tt35222590",
-   "rating": 6.5,
-   "votes": 42095,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Horror"
-   ],
-   "score": 19
-  },
-  {
    "slug": "eyes-wide-shut",
    "title": "Eyes Wide Shut",
    "url": "https://nonstopkino.at/movies/eyes-wide-shut/",
@@ -2329,26 +2227,6 @@
    "spoken": "Deutsch",
    "synopsis": "Anni heiratet ihre Jugendliebe, bekommt ein Kind, arbeitet als Sekretärin, funktioniert. So weit, so gut, so schicklich. Doch Routine, Frust und Entfremdung stellen sich ein … Käthe Kratz: »Der Film ist zustande gekommen, weil einerseits ein paar Menschen zu mir gehalten haben (Männer), andererseits weil es eine Frauenbewegung gibt, die bereits so viel Öffentlichkeit hat, dass sogar der ORF nicht mehr darüber hin- wegsehen kann.« (Silvia Breuss)",
    "score": null
-  },
-  {
-   "slug": "go-1999",
-   "title": "Go (1999)",
-   "url": "https://nonstopkino.at/movies/go-1999/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/095f4f05-57e7-4314-a5d3-8b9af0e5acc0.jpeg?fit=max&w=120",
-   "director": "Doug Liman",
-   "cast": "William Fichtner, Katie Holmes, Jay Mohr, Sarah Polley",
-   "year": 1999,
-   "runtime": 102,
-   "spoken": "Englisch",
-   "synopsis": "Während andere Menschen Geschenke unterm Weihnachtsbaum erwarten dürfen, wartet dieses Jahr dort für Supermarktkassiererin Ronna Martin (Sarah Polley) nur eine drohende Zwangsräumung aus ihrer Wohnung, sofern nicht ein paar fehlende Mieten nachgezahlt werden. Als sich kurzfristig die Gelegenheit bietet, das Dealer-Nebeneinkommen vom Kollegen zu übernehmen und so etwas zusätzliches Geld zu verdienen, lässt sie sich auf ein riskantes Geschäft ein, das sie tief ins halbseidene nächtliche Los Angeles führt. Dort warten halbnackte Drogendealer, halb erfolgreiche Schauspieler, swingende Polizisten und eine ganze Reihe von Menschen, die den Begriff „besinnlich“ offenbar eher als unverbindlichen Vorschlag verstehen.",
-   "imdb": "tt0139239",
-   "rating": 7.2,
-   "votes": 82198,
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "score": 60
   },
   {
    "slug": "gremlins",
@@ -4706,19 +4584,6 @@
    "score": null
   },
   {
-   "slug": "phaidros",
-   "title": "Phaidros",
-   "url": "https://nonstopkino.at/movies/phaidros/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/40133eb0-3f9c-45d7-9ab9-d9946523ff26.jpg?fit=max&w=120",
-   "director": "Mara Mattuschka",
-   "cast": "Julian Sharp, May Teodosio, Tamara Mascara, Nicola Filippelli, Alexander E. Fennon",
-   "year": 2018,
-   "runtime": 98,
-   "spoken": "Deutsch",
-   "synopsis": "Filmemacherin, Malerin und Performerin Mara Mattuschka hat mit ihrem jüngsten Film einen Wirbelwind von einem Genre-Hybriden erschaffen, in dem nichts straight, sondern alles quer gedacht und gemacht ist. Der gleichnamige platonische Dialog über die Vorzüge und Nachteile der (homo)erotischen Liebe wird zum Backstage-Drama an der Sprechbühne, zur beklemmenden Faustiade und schließlich als Krimi-whodunnit neu imaginiert. Dazu glänzende Setpieces eines queeren, ins Traumhaft-Surreale verschobenen Wiens der Bars, Cafés und Nachtclubs, bevölkert von einem Ensemble artifizieller, tragikomischer Figuren. In Gently Down the Stream formt Experimentalfilmemacherin Su Friedrich aus Träumen, die sie in ihrem Tagebuch notiert hat, einen visuellen Bewusstseinsstrom aus Schrift und Bild. (M.L.)",
-   "score": null
-  },
-  {
    "slug": "pillion",
    "title": "Pillion",
    "url": "https://nonstopkino.at/movies/pillion/",
@@ -5236,19 +5101,6 @@
     "War"
    ],
    "score": 22
-  },
-  {
-   "slug": "silent-shorts-ii",
-   "title": "Silent Shorts II",
-   "url": "https://nonstopkino.at/movies/silent-shorts-ii/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/d71012b4-8a00-4ab9-bee9-a2527657b24b.png?fit=max&w=120",
-   "director": "",
-   "cast": "",
-   "year": null,
-   "runtime": 83,
-   "spoken": "",
-   "synopsis": "Stan und Ollie haben ein Talent dafür, aus einer überschaubaren Situation eine Angelegenheit von beträchtlichem Ausmaß zu machen. In TWO TARS sind sie als Matrosen auf Landurlaub unterwegs und legen sich im Verkehrsstau mit einer ganzen Autokolonne an. LIBERTY beginnt mit einem verhängnisvollen Hosentausch und endet für die beiden frisch entflohenen Sträflinge in schwindelerregender Höhe. In DOUBLE WHOOPEE zeigen sie sich als Kofferträger in einem Hotel von ihrer schlechtesten Seite – ein europäischer Prinz muss es ausbaden. Und in BIG BUSINESS mündet der Versuch, einen Weihnachtsbaum zu verkaufen, in einen Akt der Vorstadtidyllenverwüstung, bei dem beide Seiten immer noch einen draufsetzen. Rainer Dick: »Die erschütterndste und zugleich erhellendste Darstellung sinnloser Zerstörung in der Geschichte des Kinos.« (Florian Widegger) Programm: Two Tars Regie: James Parrott Land: US Jahr: 1928 Buch: Leo McCarey, H. M. Walker Kamera: George Stevens Mit: Stan Laurel, Oliver Hardy, Edgar Kennedy, Thelma Hill Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 21 min Liberty Regie: Leo McCarey Land: US Jahr: 1929 Buch: Leo McCarey, H. M. Walker Kamera: George Stevens Mit: Stan Laurel, Oliver Hardy, Sam Lufkin, James Finlayson, Jack Hill Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 20 min Double Whoopee Regie: Lewis R. Foster Land: US Jahr: 1929 Buch: Leo McCarey Kamera: Jack Roach Mit: Stan Laurel, Oliver Hardy, Jean Harlow, Hans Joby Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 21 min Big Business Regie: James W. Horne/Leo McCarey Land: US Jahr: 1929 Buch: H. M. Walker, Leo McCarey Kamera: George Stevens Mit: Stan Laurel, Oliver Hardy, James Finlayson Format: DCP, s/w Fassung: Englische Zwischentitel Länge: 21 min",
-   "score": null
   },
   {
    "slug": "sobibor-14-octobre-1943-16-heures",
@@ -5812,25 +5664,6 @@
    "score": 55
   },
   {
-   "slug": "the-queen-and-the-smokehouse",
-   "title": "The Queen and the Smokehouse (Bałtyk)",
-   "url": "https://nonstopkino.at/movies/the-queen-and-the-smokehouse/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/3378a594-46a9-485a-8f1f-631992847d58.jpg?fit=max&w=120",
-   "director": "Iga Lis",
-   "cast": "",
-   "year": 2025,
-   "runtime": 65,
-   "spoken": "Polnisch",
-   "synopsis": "Frau Miecia gilt als die „Königin von Łeba“ in Polen. Seit Jahrzehnten führt sie ihre legendäre Fischräucherei „U Mieci“ – ein Ort, der weit mehr ist als ein Geschäft: Treffpunkt, Lebensinhalt und Identität zugleich. Trotz ihres fortgeschrittenen Alters und der gesundheitsschädlichen Arbeitsbedingungen denkt sie nicht ans Aufhören. Zu tief ist ihre Verbindung zu diesem Ort, zu den Menschen, zu den Routinen, die ihr Leben geprägt haben.Der Dokumentarfilm begleitet Miecia in einer Phase des Umbruchs. Unter dem wachsenden Einfluss ihrer Familie und Mitarbeitenden wird sie erstmals gezwungen, innezuhalten und sich selbst in den Blick zu nehmen. Zwischen Fürsorge und Widerstand entfaltet sich ein vielschichtiges Porträt einer Frau, die ihr Leben der Arbeit gewidmet hat und nun mit den körperlichen und emotionalen Folgen konfrontiert wird. Das Dokumentarfilmdebüt von Iga Lis eröffnete 2025 das 65. Krakauer Filmfestival. Mit großer Wärme und feinem Gespür zeichnet die Regisseurin das Bild einer charismatischen, eigensinnigen Persönlichkeit. Eingebettet in die raue Schönheit der Ostseeküste und durchzogen von baltischer Folklore entsteht eine eindringliche Geschichte über Hingabe, Vergänglichkeit und die Frage, wann es Zeit ist, loszulassen.",
-   "imdb": "tt38016585",
-   "rating": 6.9,
-   "votes": 175,
-   "genres": [
-    "Documentary"
-   ],
-   "score": 0
-  },
-  {
    "slug": "the-rocky-horror-picture-show-3",
    "title": "The Rocky Horror Picture Show",
    "url": "https://nonstopkino.at/movies/the-rocky-horror-picture-show-3/",
@@ -5911,27 +5744,6 @@
     "Romance"
    ],
    "score": 46
-  },
-  {
-   "slug": "the-sixth-sense",
-   "title": "The Sixth Sense",
-   "url": "https://nonstopkino.at/movies/the-sixth-sense/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/b17d2265-e9fc-4058-adb1-2246eb306bb5.jpeg?fit=max&w=120",
-   "director": "M. Night Shyamalan",
-   "cast": "Bruce Willis, Haley Joel Osment, Toni Collette, Olivia Williams, Donnie Wahlberg, Trevor Morgan",
-   "year": 1999,
-   "runtime": 107,
-   "spoken": "Englisch",
-   "synopsis": "Cole, ein schüchterner Neunjähriger, lebt zusammen mit seiner alleinerziehenden Mutter in Philadelphia und wird hin und wieder Opfer gemeiner Streiche seiner Mitschüler. Der renommierte Kinderpsychologe Malcolm Crowe nimmt sich des Jungen an, ringt indes selbst mit der Trennung von seiner Frau. Nach einigen Treffen eröffnet ihm Cole, dass er mit einer furchtbaren Gabe geschlagen ist: »Ich sehe tote Menschen.« – Ein Satz, der sofort Eingang in den popkulturellen Zitatenschatz findet, und ein Film, der zum Instant-Hype wird. Die elegant inszenierte Mischung aus übernatürlichem Horror und familiärem Drama um Verlustängste und das Gefühl, nicht dazuzugehören, trifft Ende der 1990er-Jahre auf ein unvorbereitetes Publikum – ihr Schöpfer wird zum Phänomen, der Begriff Plottwist zu seinem Synonym. (Florian Widegger)",
-   "imdb": "tt0167404",
-   "rating": 8.2,
-   "votes": 1184842,
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "score": 103
   },
   {
    "slug": "the-tarnished-angels",
@@ -6827,788 +6639,12 @@
  ],
  "screenings": [
   {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-30T13:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ronja-raeubertochter",
-   "start": "2026-12-30T13:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-30T13:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-30T13:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-30T13:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "biermann",
-   "start": "2026-12-30T14:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-30T14:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-30T14:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "home-alone",
-   "start": "2026-12-30T14:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-30T14:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-30T14:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "der-frechste-troll-der-welt-krolle-bolle",
-   "start": "2026-12-30T15:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-andere-seite",
-   "start": "2026-12-30T15:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "der-zauberer-von-oz",
-   "start": "2026-12-30T15:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "histoires-paralleles-parallele-leben",
-   "start": "2026-12-30T15:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2026-12-30T15:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-30T15:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "atmosphere",
-   "start": "2026-12-30T15:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-30T15:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "fleabag-national-theatre-live",
-   "start": "2026-12-30T15:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "corpus-delicti",
-   "start": "2026-12-30T15:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-30T15:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-30T16:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-30T16:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-30T16:40:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-30T16:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-30T16:45:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-30T16:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "rose",
-   "start": "2026-12-30T16:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-30T16:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2026-12-30T17:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-30T17:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-30T17:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-30T17:10:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-30T17:15:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2026-12-30T17:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2026-12-30T17:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "e-t-der-ausserirdische",
-   "start": "2026-12-30T17:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2026-12-30T17:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-weight-im-goldrausch",
-   "start": "2026-12-30T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-30T17:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-30T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-30T17:45:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-30T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-30T18:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "bringing-up-baby-leoparden-kuesst-man-nicht",
-   "start": "2026-12-30T18:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-30T18:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "a-night-in-casablanca",
-   "start": "2026-12-30T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-queen-and-the-smokehouse",
-   "start": "2026-12-30T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-30T18:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-30T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-30T18:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "touch-of-evil",
-   "start": "2026-12-30T18:15:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "la-perra",
-   "start": "2026-12-30T18:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-30T18:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "silent-shorts-ii",
-   "start": "2026-12-30T18:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-30T18:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-30T19:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-30T19:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-30T19:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "meine-frau-unsere-schwiegertochter-und-ich",
-   "start": "2026-12-30T19:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "jim-queen",
-   "start": "2026-12-30T19:30:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "auf-trockenen-graesern",
-   "start": "2026-12-30T19:30:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-30T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "close-encounters-of-the-third-kind",
-   "start": "2026-12-30T19:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2026-12-30T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-invite",
-   "start": "2026-12-30T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-30T20:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-30T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-30T20:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-30T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "coward",
-   "start": "2026-12-30T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-30T20:15:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-30T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-30T20:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-30T20:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "eyes-wide-shut",
-   "start": "2026-12-30T20:15:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "classic-sneak",
-   "start": "2026-12-30T20:15:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-30T20:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-gradiva",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "phaidros",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "go-1999",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "broken-english-marianne-faithfull",
-   "start": "2026-12-30T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-sixth-sense",
-   "start": "2026-12-30T20:45:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-30T20:50:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "exit-8",
-   "start": "2026-12-30T21:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "rocky",
-   "start": "2026-12-30T21:15:00+01:00",
-   "cinema": "Schikaneder",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-30T22:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-30T22:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
    "film": "wir-das-orchester",
    "start": "2026-12-31T13:00:00+01:00",
    "cinema": "Filmhaus",
    "lang": "OmdU",
    "tags": [],
    "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-31T13:35:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
   },
   {
    "film": "la-bola-negra",
@@ -7721,14 +6757,6 @@
   {
    "film": "dune-part-three",
    "start": "2026-12-31T16:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-31T16:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
    "tags": [],
@@ -7986,14 +7014,6 @@
   },
   {
    "film": "dune-part-three",
-   "start": "2026-12-31T19:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "you-can-see-everything",
    "start": "2026-12-31T19:15:00+01:00",
    "cinema": "Haydn Kino",
    "lang": "OV",
@@ -9105,6 +8125,14 @@
    "booking": ""
   },
   {
+   "film": "histoires-paralleles-parallele-leben",
+   "start": "2027-01-02T15:30:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "OmdU",
+   "tags": [],
+   "booking": ""
+  },
+  {
    "film": "wild-horse-nine",
    "start": "2027-01-02T15:45:00+01:00",
    "cinema": "CineCenter",
@@ -9575,6 +8603,14 @@
    "start": "2027-01-02T20:00:00+01:00",
    "cinema": "URANIA CEE🧡NEMA",
    "lang": "OmeU",
+   "tags": [],
+   "booking": ""
+  },
+  {
+   "film": "coward",
+   "start": "2027-01-02T20:00:00+01:00",
+   "cinema": "Votiv Kino",
+   "lang": "OmdU",
    "tags": [],
    "booking": ""
   },
@@ -12944,14 +11980,6 @@
   },
   {
    "film": "teenage-sex-and-death-at-camp-misma",
-   "start": "2027-01-06T20:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "was-haben-wir-gelacht",
    "start": "2027-01-06T20:30:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
@@ -17167,6 +16195,16 @@
    "start": "2027-02-28T18:00:00+01:00",
    "cinema": "Filmmuseum",
    "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "ludwig",
+   "start": "2027-03-01T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmdU",
    "tags": [
     "Retrospektive"
    ],
