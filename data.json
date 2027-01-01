@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:22+01:00",
+ "updated": "2027-01-01T12:34+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -89,26 +89,6 @@
    "spoken": "Französisch",
    "synopsis": "Frankreich 1944: Bei den deutschen Besetzern herrscht nervöse Spannung: Die Division \"Das Reich\" soll in die Normandie rücken. Das Verhalten der Miliz wird immer bedrohlicher. Julien entschließt sich deshalb seine Frau und Tochter sicherheitshalber in einem Schloß unterzubringen, damit diese dort das zweifellos nahe Ende des Krieges sicher abwarten können. Als er nach einiger Zeit dorthin zurückkehrt, findet er die verstümmelten Leichen seiner Frau und Tochter vor. Besinnungslos vor Schmerz stürzt er ins Schloß und holt aus einem Versteck ein altes Jagdgewehr, um die Mörder seiner Familie zur Strecke zu bringen. Kriegsdrama mit Romy Schneider über den Mord an einer Frau und ihrer Tochter 1944 in der Normandie.",
    "score": null
-  },
-  {
-   "slug": "ach-diese-luecke-diese-entsetzliche-luecke",
-   "title": "Ach, diese Lücke, diese entsetzliche Lücke",
-   "url": "https://nonstopkino.at/movies/ach-diese-luecke-diese-entsetzliche-luecke/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/f1d98ea3-0e66-4c0e-bf98-8ebe153a05a2.jpg?fit=max&w=120",
-   "director": "Simon Verhoeven",
-   "cast": "Bruno Alexander, Senta Berger, Michael Wittenborn, Jella Haase",
-   "year": 2025,
-   "runtime": 135,
-   "spoken": "Deutsch",
-   "synopsis": "Mit 20 wird Joachim unerwartet an der renommierten Schauspielschule in München angenommen und zieht in die Villa zu seinen Großeltern: Inge ist eine ehemalige Schauspielerin mit Diva-Allüren und Hermann ein strenger Philosophieprofessor. Während Joachim sich an der Schauspielschule ungeahnten Schwierigkeiten stellen muss, ertränkt er seine Sorgen abends gemeinsam mit den Großeltern in Rotwein. Joachim lebt alles andere als ein gewöhnliches Studentenleben und versucht seinen Platz in der Welt zu finden – ohne (noch) zu wissen, welche Rolle er darin eigentlich spielt. Die Verfilmung des autobiografischen Bestseller-Romanes von Autor und Schauspieler Joachim Meyerhoff (Endlich wird es wieder so, wie es nie war) beleuchtet selbstkritisch und humorvoll die schwierigen Anfänge seiner Schauspielkarriere.",
-   "imdb": "tt33888334",
-   "rating": 7.5,
-   "votes": 1745,
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "score": 14
   },
   {
    "slug": "alamo",
@@ -270,27 +250,6 @@
     "Romance"
    ],
    "score": 31
-  },
-  {
-   "slug": "artificial",
-   "title": "Artificial",
-   "url": "https://nonstopkino.at/movies/artificial/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/a9e24dea-db0d-4aff-a7fa-c2c739162a8c.jpg?fit=max&w=120",
-   "director": "Luca Guadagnino",
-   "cast": "Andrew Garfield, Yuri Borisov, Monica Barbaro, Cooper Hoffmann",
-   "year": 2027,
-   "runtime": 140,
-   "spoken": "Englisch",
-   "synopsis": "Als Wissenschaftler einen KI-Durchbruch erzielen, wetteifern prominente Persönlichkeiten aus dem Silicon Valley darum, Teil ihrer Vision zu werden und gründen OpenAI. Mit zunehmender Leistungsfähigkeit der KI entbrennt ein Kampf darum, wer die Technologie kontrollieren soll, die das Schicksal der Menschheit verändern könnte.",
-   "imdb": "tt37171180",
-   "rating": 7.2,
-   "votes": 922,
-   "genres": [
-    "Biography",
-    "Comedy",
-    "Drama"
-   ],
-   "score": 41
   },
   {
    "slug": "atmosphere",
@@ -735,25 +694,6 @@
    "score": 1
   },
   {
-   "slug": "charleys-tante",
-   "title": "Charleys Tante",
-   "url": "https://nonstopkino.at/movies/charleys-tante/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/b313381f-e1fc-4b3f-83f7-7042aed90746.jpg?fit=max&w=120",
-   "director": "Géza von Cziffra",
-   "cast": "Peter Alexander, Maria Sebaldt, Peter Vogel,",
-   "year": 1963,
-   "runtime": 90,
-   "spoken": "Deutsch",
-   "synopsis": "Um seinem kleinen Bruder (Alfred Böhm) und dessen Freund Charley (Peter Vogel) aus der Patsche zu helfen, verkleidet sich ein junger Diplomat (Peter Alexander) als Frau. In der Rolle von Charleys reicher Erbtante aus Brasilien (Maria Sebaldt) soll er für ein Rendezvous die Anstandsdame zweier attraktiver Schwedinnen mimen. Als dann überraschend die echte Erbtante erscheint, gerät er in Schwierigkeiten... Der Film basiert, wie etliche Filme vor ihm, auf der Farce Charleys Tante von Brandon Thomas, die hier in die damalige Gegenwart verlegt wurde.",
-   "imdb": "tt0056924",
-   "rating": 5.2,
-   "votes": 366,
-   "genres": [
-    "Comedy"
-   ],
-   "score": 1
-  },
-  {
    "slug": "chopin-eine-sonate-in-paris",
    "title": "Chopin – Eine Sonate in Paris",
    "url": "https://nonstopkino.at/movies/chopin-eine-sonate-in-paris/",
@@ -772,7 +712,7 @@
     "Drama",
     "Music"
    ],
-   "score": 0
+   "score": 1
   },
   {
    "slug": "classic-sneak",
@@ -975,27 +915,6 @@
     "Fantasy"
    ],
    "score": 0
-  },
-  {
-   "slug": "das-letzte-einhorn-the-last-unicorn",
-   "title": "Das letzte Einhorn (The Last Unicorn)",
-   "url": "https://nonstopkino.at/movies/das-letzte-einhorn-the-last-unicorn/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/784a9db2-1d00-422b-ad2f-e518b1fc8b49.jpeg?fit=max&w=120",
-   "director": "Jules Bass, Arthur Rankin Jr.",
-   "cast": "",
-   "year": 1982,
-   "runtime": 92,
-   "spoken": "Englisch",
-   "synopsis": "Der böse König Haggard will das Schönste aller Einhörner für sich haben. Deshalb hat er dem Roten Stier befohlen, alle Einhörner der Welt zusammenzutreiben. Nur ein Einhorn ist nun noch übriggeblieben und erfährt von einem Schmetterling die schreckliche Wahrheit. Schnell macht es sich auf den Weg, um seine Artgenossen zu retten. Auf dieser gefährlichen Reise lernt es den unbegabten Zauberer Schmendrick und die Räuberbraut Molly Grue kennen, die sich dem Einhorn sogleich anschließen. Als das Einhorn jedoch auch von dem roten Stier angegriffen wird, verwandeln seine neugewonnenen Freunde es sogleich in die hübsche Lady Amalthea, da der Rote Stier keine Menschen jagt. Sie ziehen weiter und als sie Prinz Lir, dem Sohn des bösen Königs, begegnen, verliebt er sich sogleich in die schöne junge Frau. Wird es dem letzten Einhorn gelingen seine eigentliche Gestalt wiederzuerlangen und seine Artgenossen zu retten?",
-   "imdb": "tt0084237",
-   "rating": 7.3,
-   "votes": 34168,
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Drama"
-   ],
-   "score": 29
   },
   {
    "slug": "das-maedchen-vom-moorhof",
@@ -1842,7 +1761,7 @@
     "Drama",
     "Fantasy"
    ],
-   "score": 34
+   "score": 38
   },
   {
    "slug": "eurotrash",
@@ -1923,26 +1842,6 @@
    ],
    "favorite": true,
    "score": 97
-  },
-  {
-   "slug": "father-mother-sister-brother",
-   "title": "Father Mother Sister Brother",
-   "url": "https://nonstopkino.at/movies/father-mother-sister-brother/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/cc69b8fd-8f61-4f24-9932-fe31342aa0cc.jpg?fit=max&w=120",
-   "director": "Jim Jarmusch",
-   "cast": "Tom Waits, Adam Driver, Mayim Bialik, Charlotte Rampling, Cate Blanchett, Vicky Krieps u.a.",
-   "year": 2025,
-   "runtime": 110,
-   "spoken": "Englisch, Französisch",
-   "synopsis": "FATHER MOTHER SISTER BROTHER ist ein Spielfilm, der jedoch sorgfältig in Form eines Triptychons aufgebaut ist. Alle drei Geschichten befassen sich mit den Beziehungen zwischen erwachsenen Kindern, ihren teils distanzierten Eltern (oder einem Elternteil) und miteinander. Jedes der drei Kapitel spielt in der Gegenwart – und jeweils in einem anderen Land. „Father“ spielt im Nordosten der USA, „Mother“ in Dublin, Irland, und „Sister Brother“ in Paris, Frankreich. Der Film ist eine Reihe von Charakterstudien: leise, beobachtend und urteilsfrei – eine Komödie, durchzogen von Fäden der Melancholie. Director’s Statement: FATHER MOTHER SISTER BROTHER is a kind of anti-action film, its subtle and quiet style carefully constructed to allow small details to accumulate — almost like flowers being carefully placed in three delicate arrangements.",
-   "imdb": "tt31189315",
-   "rating": 6.5,
-   "votes": 16892,
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "score": 30
   },
   {
    "slug": "faustrecht-der-freiheit",
@@ -2195,27 +2094,6 @@
    "score": 10
   },
   {
-   "slug": "glennkill-ein-schafskrimi",
-   "title": "Glennkill: Ein Schafskrimi",
-   "url": "https://nonstopkino.at/movies/glennkill-ein-schafskrimi/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/d7b5d30a-1707-4500-8077-7f1aaa7cd69e.jpg?fit=max&w=120",
-   "director": "Kyle Balda",
-   "cast": "Hugh Jackman, Nicholas Braun, Emma Thompson, Tosin Cole",
-   "year": 2026,
-   "runtime": 110,
-   "spoken": "Englisch",
-   "synopsis": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären. Ein neuer, geistreicher Krimi der etwas anderen Art!",
-   "imdb": "tt32565993",
-   "rating": 7.3,
-   "votes": 134395,
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "score": 38
-  },
-  {
    "slug": "glueckliche-zeiten",
    "title": "Glückliche Zeiten",
    "url": "https://nonstopkino.at/movies/glueckliche-zeiten/",
@@ -2287,7 +2165,7 @@
     "Drama",
     "History"
    ],
-   "score": 65
+   "score": 66
   },
   {
    "slug": "hanna-amon",
@@ -2937,7 +2815,7 @@
    "genres": [
     "Drama"
    ],
-   "score": 14
+   "score": 11
   },
   {
    "slug": "joint-security-area",
@@ -3625,7 +3503,7 @@
     "Comedy",
     "Fantasy"
    ],
-   "score": 6
+   "score": 9
   },
   {
    "slug": "lieblingsmenschen",
@@ -3938,26 +3816,6 @@
    "score": null
   },
   {
-   "slug": "meine-frau-unsere-schwiegertochter-und-ich",
-   "title": "Meine Frau, unsere Schwiegertochter und Ich",
-   "url": "https://nonstopkino.at/movies/meine-frau-unsere-schwiegertochter-und-ich/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/6be4ab04-0450-44af-ba99-ce43a489c83e.jpeg?fit=max&w=120",
-   "director": "John Hamburg",
-   "cast": "Robert De Niro, Ben Stiller, Ariana Grande, Owen Wilson, Blythe Danner, Teri Polo u.a.",
-   "year": 2026,
-   "runtime": 105,
-   "spoken": "Englisch",
-   "synopsis": "20 Jahre nach dem ersten Zusammentreffen geht die beliebte Komödienreihe in die vierte Runde. Das Familienleben könnte eigentlich so harmonisch und entspannt sein. Greg Focker hat die Differenzen mit seinem Schwiegervater mittlerweile größtenteils überwunden, ist verheiratet und hat mittlerweile erwachsene Kinder. Als sein Sohn jedoch seine Freundin Olivia mit nach Hause bringt und zu allem väterlichen Misstrauen auch noch ankündigt, sie heiraten zu wollen, ertappt sich Greg in der Helikopter-Vater-Manier, gegen die er selbst Jahre zuvor ankämpfen musste. Comedy-Ikone und Emmy-Preisträger Ben Stiller lässt dabei kein noch so peinliches Missverständnis aus und spielt erneut an der Seite des zweifachen Oscar-Preisträgers Robert De Niro. Ergänzt wird der Cast zusätzlich durch die Oscar-nominierte Grammy-Gewinnerin Ariana Grande. Ein humorvoller Balanceakt zwischen familiärer Erwartung und ungeschickten Annäherungsversuchen.",
-   "imdb": "tt34966140",
-   "rating": 6.3,
-   "votes": 12234,
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "score": 31
-  },
-  {
    "slug": "metello",
    "title": "Metello",
    "url": "https://nonstopkino.at/movies/metello/",
@@ -4104,6 +3962,28 @@
    "score": 61
   },
   {
+   "slug": "mulholland-drive",
+   "title": "Mulholland Drive",
+   "url": "https://nonstopkino.at/movies/mulholland-drive/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/4646e78a-ec8f-4a40-89f1-684796dd73d7.png?fit=max&w=120",
+   "director": "David Lynch",
+   "cast": "Naomi Watts, Laura Harring, Justin Theroux",
+   "year": 2001,
+   "runtime": 147,
+   "spoken": "Englisch",
+   "synopsis": "\"It'll be just like in the movies. We'll pretend to be someone else.\"",
+   "imdb": "tt0166924",
+   "rating": 7.9,
+   "votes": 439433,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "favorite": true,
+   "score": 98
+  },
+  {
    "slug": "murder-in-the-first",
    "title": "Murder in the First",
    "url": "https://nonstopkino.at/movies/murder-in-the-first/",
@@ -4234,7 +4114,7 @@
     "Crime",
     "Drama"
    ],
-   "score": 62
+   "score": 58
   },
   {
    "slug": "noestlinger-sowieso-und-ueberhaupt",
@@ -4469,27 +4349,6 @@
    "score": 6
   },
   {
-   "slug": "paper-tiger",
-   "title": "Paper Tiger",
-   "url": "https://nonstopkino.at/movies/paper-tiger/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/694511c7-749b-4056-8798-7676801095bd.jpg?fit=max&w=120",
-   "director": "James Gray",
-   "cast": "Adam Driver, Scarlett Johansson, Miles Teller",
-   "year": 2026,
-   "runtime": 115,
-   "spoken": "Englisch",
-   "synopsis": "In James Grays tiefgründigem und packendem Drama verstricken sich zwei Brüder in ein Komplott, das sich als zu schön zum Wahrsein herausstellt. Während sie versuchen, sich in der gefährlichen Welt der russischen Mafia zurechtzufinden, beginnen die familiären Bindungen zu bröckeln – mit lebensverändernden Folgen.",
-   "imdb": "tt34385689",
-   "rating": 6.7,
-   "votes": 12178,
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "score": 44
-  },
-  {
    "slug": "paprika",
    "title": "Paprika",
    "url": "https://nonstopkino.at/movies/paprika/",
@@ -4571,19 +4430,6 @@
    "score": 8
   },
   {
-   "slug": "peter-alexander-alles-nur-aus-liebe",
-   "title": "Peter Alexander: Alles nur aus Liebe",
-   "url": "https://nonstopkino.at/movies/peter-alexander-alles-nur-aus-liebe/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/07bafba4-b956-4710-b623-fbc49d2eaa5f.jpg?fit=max&w=120",
-   "director": "Manfred Hoschek",
-   "cast": "Peter Alexander, Gunther Philipp, Vivi Bach, Waltraut Haas",
-   "year": 2026,
-   "runtime": 76,
-   "spoken": "Deutsch",
-   "synopsis": "Eine musikalische Zeitreise in die 50er und 60er Jahre – präsentiert von MAX MÜLLER „Peter Alexander: Alles nur aus Liebe“ ist ein Film mit Nostalgie, Charme und vielen unvergesslichen Melodien. Das musikalische Erbe aus den Filmen mit Peter Alexander wird hier auf besondere Weise neu erlebbar gemacht: 23 seiner bekanntesten Lieder aus den beliebtesten Kinofilmen der 1950er- und 1960er-Jahre werden sorgfältig kuratiert, in ihren originalen Filmausschnitten gezeigt und zu einem neuen und stimmungsvollen Gesamterlebnis verbunden. „Alles nur aus Liebe“ ist ein gemeinschaftliches Erlebnis, es ist als Singalong Film konzipiert, die Liedtexte sind eingeblendet: Das Publikum ist eingeladen, mitzusingen, mitzuschwelgen und sich von der Atmosphäre einer vielleicht unbeschwerteren Zeit mitreißen zu lassen. Klassiker wie „Im weißen Rössl“, „Verliebt, verlobt, verheiratet\", \"Das tu ich alles aus Liebe\" wecken Erinnerungen und schaffen zugleich neue, gemeinsame Momente im Kinosaal.",
-   "score": null
-  },
-  {
    "slug": "pillion",
    "title": "Pillion",
    "url": "https://nonstopkino.at/movies/pillion/",
@@ -4602,7 +4448,7 @@
     "Drama",
     "Romance"
    ],
-   "score": 23
+   "score": 28
   },
   {
    "slug": "pippi-in-taka-tuka-land-1970",
@@ -4618,27 +4464,6 @@
    "imdb": "tt0066227",
    "rating": 6.9,
    "votes": 6169,
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "score": 10
-  },
-  {
-   "slug": "pippi-langstrumpf",
-   "title": "Pippi Langstrumpf (1968)",
-   "url": "https://nonstopkino.at/movies/pippi-langstrumpf/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/80f13b5e-1feb-4211-b909-8eb47d2285eb.jpg?fit=max&w=120",
-   "director": "Olle Hellbom",
-   "cast": "Inger Nilsson, Pär Sundberg, Maria Persson, Hans Clarin",
-   "year": 1968,
-   "runtime": 100,
-   "spoken": "Nordsamisch",
-   "synopsis": "Jeder kennt die rothaarige Pippi Langstrumpf aus der Villa Kunterbunt, und jeder weiss, dass sie auf Eltern, Erziehung und Ordnung im Leben wunderbar verzichten kann. Und ganz besonders auf die lästige Schule. Als sie aber hört, dass ihre Lieblingsfreunde Tommy und Annika Weihnachtsferien bekommen und sie nicht, ist sie geradezu empört über diese himmelschreiende Ungerechtigkeit. Und prompt erscheint sie am nächsten Tag zum Unterricht. Aber schon zwei Stunden reichen, und Pippi kann getrost auf Ferien verzichten. Da hat sie nun doch wirklich Besseres zu tun, frei nach ihrem Motto: \"Ich mach' mir die Welt, wiedewiedewie sie mir gefällt.\" Einigen erwachsenen Besserwissern gefällt das allerdings gar nicht...",
-   "imdb": "tt0366905",
-   "rating": 7.0,
-   "votes": 6112,
    "genres": [
     "Adventure",
     "Comedy",
@@ -5328,7 +5153,7 @@
     "Comedy",
     "Drama"
    ],
-   "score": 2
+   "score": 3
   },
   {
    "slug": "the-color-purple",
@@ -5434,26 +5259,6 @@
    ],
    "favorite": true,
    "score": 107
-  },
-  {
-   "slug": "the-great-gatsby",
-   "title": "The Great Gatsby",
-   "url": "https://nonstopkino.at/movies/the-great-gatsby/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/50f0147a-c79e-4bdc-a9e1-0d8166d8964c.jpg?fit=max&w=120",
-   "director": "Baz Luhrmann",
-   "cast": "Leonardo Di Caprio, Carey Mulligan, Joel Edgerton, Isla Fisher, Tobey Maguire",
-   "year": 2013,
-   "runtime": 143,
-   "spoken": "Englisch",
-   "synopsis": "New York City, Frühjahr 1922. Nick Carraway, der sich als Schriftsteller versuchen möchte, kommt aus dem Mittelwesten der USA in die Stadt des Jazz, des Alkoholschmuggels und der lockeren Moral. Um sich bis zum großen Durchbruch seinen Lebensunterhalt zu finanzieren, arbeitet er als Aktienhändler an der Wall Street. Nick zieht in ein kleines Haus auf Long Island, wo er zum Nachbarn des geheimnisumwitterten, superreichen Jay Gatsby wird, der für seine rauschenden Partys berühmt ist. In Nicks inzwischen mit dem Ex-Sportstar Tom Buchanan verheiratete Cousine Daisy, die auf der gegenüberliegenden Seite der Bucht lebt, ist Gatsby noch immer verliebt. So lernt Nick nicht nur die Welt der oberen Zehntausend, sondern auch den Menschen Jay kennen.",
-   "imdb": "tt1343092",
-   "rating": 7.2,
-   "votes": 654887,
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "score": 66
   },
   {
    "slug": "the-host",
@@ -5600,26 +5405,6 @@
     "Horror"
    ],
    "score": 52
-  },
-  {
-   "slug": "the-party-1968",
-   "title": "The Party (1968)",
-   "url": "https://nonstopkino.at/movies/the-party-1968/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/05416d1e-76ed-4a14-84e8-d3bb222c5ace.jpeg?fit=max&w=120",
-   "director": "Blake Edwards",
-   "cast": "Peter Sellers, Claudine Longet, Steve Franken",
-   "year": 1968,
-   "runtime": 99,
-   "spoken": "Englisch",
-   "synopsis": "Wir zeigen den grandiosen Filmllassiker „The Party (Der Partyschreck)“ mit dem unvergleichlichen Peter Sellers, wie er als liebenswert-chaotischer Hrundi V. Bakshi die feine Abendgesellschaft in den herrlichsten Wahnsinn treibt. Slapstick vom Feinsten, auch wenn man manche Gags heute so nicht mehr machen würde und sie als Kind seiner Zeit sehen muss.",
-   "imdb": "tt0063415",
-   "rating": 7.4,
-   "votes": 47950,
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "score": 49
   },
   {
    "slug": "the-pavilion",
@@ -6086,27 +5871,6 @@
    "score": 5
   },
   {
-   "slug": "vie-privee-paris-murder-mystery",
-   "title": "Vie privée (Paris Murder Mystery)",
-   "url": "https://nonstopkino.at/movies/vie-privee-paris-murder-mystery/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/c1875cfd-69d2-4108-a583-c3af68fe6577.jpg?fit=max&w=120",
-   "director": "Rebecca Zlotowski",
-   "cast": "Jodie Foster, Daniel Auteuil, Virginie Efira, Vincent Lacostev,",
-   "year": 2025,
-   "runtime": 105,
-   "spoken": "Französisch",
-   "synopsis": "Als die renommierte Psychiaterin Lilian Steiner vom Tod einer ihrer Patientinnen erfährt, ist sie zutiefst beunruhigt. Überzeugt davon, dass es sich um Mord handelt, beschließt sie, Nachforschungen anzustellen…",
-   "imdb": "tt33852162",
-   "rating": 5.8,
-   "votes": 8757,
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "score": 10
-  },
-  {
    "slug": "vielleicht-habe-ich-glueck-gehabt",
    "title": "Vielleicht habe ich Glück gehabt",
    "url": "https://nonstopkino.at/movies/vielleicht-habe-ich-glueck-gehabt/",
@@ -6379,6 +6143,32 @@
    "score": null
   },
   {
+   "slug": "was-ist-film-programm-43",
+   "title": "Was ist Film – Programm 43",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-43/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/3ffcecbf-036c-4cbe-81e4-accd7171ff21.jpeg?fit=max&w=120",
+   "director": "Kurt Kren",
+   "cast": "",
+   "year": 1996,
+   "runtime": 53,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Österreichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 43 Kurt Kren 2/60 48 Köpfe aus dem Szondi-Test 1960, 16mm, 4 min 3/60 Bäume im Herbst 1960, 16mm, 5 min 5/62 Fenstergucker, Abfall etc. 1962, 16mm, 5 min 15/67 TV 1967, 16mm, 4 min 20/68 Schatzi 1968, 16mm, 2 min 26/71 Zeichenfilm oder Balzac und das Auge Gottes 1971, 35mm, 39 sek 31/75 Asyl 1975, 16mm, 8 min 32/76 An W+B 1976, 16mm, 8 min 33/77 Keine Donau 1977, 16mm, 9 min 37/78 Tree again 1978, 16mm, 4 min 49/95 tausendjahrekino 1995, 35mm, 3 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
+   "slug": "was-ist-film-programm-44",
+   "title": "Was ist Film – Programm 44",
+   "url": "https://nonstopkino.at/movies/was-ist-film-programm-44/",
+   "poster": "https://culturekit-assets.imgix.net/4/assets/e69d03f4-77b1-4c94-8769-62ffe5118769.jpeg?fit=max&w=120",
+   "director": "Dietmar Brehm",
+   "cast": "",
+   "year": 1996,
+   "runtime": 79,
+   "spoken": "",
+   "synopsis": "Peter Kubelka gestaltete 1996 aus Anlass der Hundertjahrfeier des Kinos das Zyklische Programm Was ist Film. Das Programm definiert, so Kubelka, „durch Beispiele den Film als eigenständige Kunstgattung, als Werkzeug, welches neue Denkweisen vermittelt. Es wird damit jungen Filmemachern und allen, die sich ernsthaft mit dem Medium Film auseinandersetzen, in 63 Programmen ein grundlegender Überblick geboten.“ Das Buch zum Zyklus – Was ist Film: Peter Kubelkas Zyklisches Programm im Österreichischen Filmmuseum – ist an der Kassa des Filmmuseums zum Sonderpreis von 9 Euro erhältlich. Programm 44 Dietmar Brehm Interview ohne Ton 1976/96, 16mm, 2 min Film Path-2 (Casting) 1977/94, 16mm, 7 min U.S.W. (Donauland) 1978/96, 16mm, 4 min Color de Luxe 1986/93, 16mm, 6 min The Murder Mystery (2nd Version) 1992, 16mm, 16 min Ostafrika 1993, 16mm, 5 min Mix-1 (32 Filme 1989–94) 1994, 16mm, 22 min Party 1995, 16mm, 17 min Foto: Österreichisches Filmmuseum",
+   "score": null
+  },
+  {
    "slug": "werwulf",
    "title": "Werwulf",
    "url": "https://nonstopkino.at/movies/werwulf/",
@@ -6638,502 +6428,6 @@
   }
  ],
  "screenings": [
-  {
-   "film": "wir-das-orchester",
-   "start": "2026-12-31T13:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2026-12-31T13:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-31T13:50:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-31T14:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-31T14:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-31T14:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2026-12-31T14:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "charleys-tante",
-   "start": "2026-12-31T15:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2026-12-31T15:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-31T15:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-31T15:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "pippi-langstrumpf",
-   "start": "2026-12-31T15:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "das-letzte-einhorn-the-last-unicorn",
-   "start": "2026-12-31T16:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "peter-alexander-alles-nur-aus-liebe",
-   "start": "2026-12-31T16:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-31T16:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2026-12-31T16:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "coward",
-   "start": "2026-12-31T16:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2026-12-31T16:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ach-diese-luecke-diese-entsetzliche-luecke",
-   "start": "2026-12-31T16:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-31T16:30:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-31T16:40:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-31T16:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-31T16:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2026-12-31T16:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "eurotrash",
-   "start": "2026-12-31T16:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "was-haben-wir-gelacht",
-   "start": "2026-12-31T17:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-31T17:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-31T17:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-31T17:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2026-12-31T17:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-31T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2026-12-31T17:45:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2026-12-31T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2026-12-31T17:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "meine-frau-unsere-schwiegertochter-und-ich",
-   "start": "2026-12-31T18:00:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "folichonneries",
-   "start": "2026-12-31T18:00:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "ach-diese-luecke-diese-entsetzliche-luecke",
-   "start": "2026-12-31T18:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "glennkill-ein-schafskrimi",
-   "start": "2026-12-31T18:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-great-gatsby",
-   "start": "2026-12-31T18:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-31T18:50:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-rocky-horror-picture-show-3",
-   "start": "2026-12-31T19:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "father-mother-sister-brother",
-   "start": "2026-12-31T19:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "jimpa",
-   "start": "2026-12-31T19:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "all-of-a-sudden",
-   "start": "2026-12-31T19:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "paper-tiger",
-   "start": "2026-12-31T19:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vie-privee-paris-murder-mystery",
-   "start": "2026-12-31T19:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-31T19:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2026-12-31T19:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2026-12-31T19:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-perra",
-   "start": "2026-12-31T19:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "coward",
-   "start": "2026-12-31T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "fleabag-national-theatre-live",
-   "start": "2026-12-31T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2026-12-31T20:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2026-12-31T20:15:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "club-kid",
-   "start": "2026-12-31T20:15:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-party-1968",
-   "start": "2026-12-31T20:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "artificial",
-   "start": "2026-12-31T21:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "teenage-sex-and-death-at-camp-misma",
-   "start": "2026-12-31T21:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2026-12-31T21:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "jim-queen",
-   "start": "2026-12-31T22:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "verdaechtig-nette-nachbarn",
-   "start": "2026-12-31T22:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
   {
    "film": "lieblingsmenschen",
    "start": "2027-01-01T13:00:00+01:00",
@@ -13745,6 +13039,16 @@
    "booking": ""
   },
   {
+   "film": "mulholland-drive",
+   "start": "2027-01-16T17:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
    "film": "die-menschen-vom-siebenerhaus",
    "start": "2027-01-16T17:00:00+01:00",
    "cinema": "Metro Kinokulturhaus",
@@ -16205,6 +15509,26 @@
    "start": "2027-03-01T18:00:00+01:00",
    "cinema": "Filmmuseum",
    "lang": "OmdU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-43",
+   "start": "2027-03-02T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "was-ist-film-programm-44",
+   "start": "2027-03-02T20:30:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OV",
    "tags": [
     "Retrospektive"
    ],
