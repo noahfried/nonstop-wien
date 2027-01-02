@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:34+01:00",
+ "updated": "2027-01-02T11:39+01:00",
  "source": "https://nonstopkino.at/programm/",
  "films": [
   {
@@ -303,27 +303,6 @@
     "Sci-Fi"
    ],
    "score": 110
-  },
-  {
-   "slug": "before-sunrise",
-   "title": "Before Sunrise",
-   "url": "https://nonstopkino.at/movies/before-sunrise/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/b3d2a8c6-411d-447b-aa17-86f2d5511c09.jpeg?fit=max&w=120",
-   "director": "Richard Linklater",
-   "cast": "Ethan Hawke, Julie Delpy, Andrea Eckert, Hanno Pöschl, u.a.",
-   "year": 1995,
-   "runtime": 105,
-   "spoken": "Englisch",
-   "synopsis": "Auf der Zugfahrt von Budapest nach Wien lernt die Französin Céline den Amerikaner Jesse kennen. Sie ist auf dem Weg in die Heimat, Jesse muss in Wien aussteigen, um in die USA zurück zu fliegen. Beide verstehen sich auf Anhieb gut. Ohne Zögern folgt Céline Jesses Vorschlag, gemeinsam mit ihm seine letzten Stunden in Wien zu verbringen. Es bleibt ihnen nur die Zeit bis Sonnenaufgang! In einer einzigartigen Nacht gehen sie ihren Träumen und Wünschen nach, verlieben sich. Und wenn sich ihre Wege am nächsten Morgen trennen, wird nichts mehr so sein wie früher. Werden sie sich jemals wieder sehen? \"Eines langen Tages Reise ins Morgengrauen: Ein Amerikaner und eine Französin lernen sich im Zug von Budapest nach Wien kennen und haben 24 Stunden füreinander Zeit. Was sie erleben, ist eine Affäre mit festgeschriebenem Verfallsdatum. Linklater ist mit SLACKER und DAZED AND CONFUSED zum Porträtisten der Generation X geworden, jener Leute, für die die Welt weniger Wille als Vorstellung ist. In BEFORE SUNRISE interessiert er sich eher für Dinge, die diese Generation mit früheren verbinden, als für das, was sie unterscheidet. Der Film ist nicht zufällig seinen Großeltern gewidmet. Julie Delpy und Ethan Hawke geben dieser Geschichte einen Körper, Leben jedoch verleiht ihr erst die Stadt Wien. Dabei ist Linklater weniger am unverwechselbaren Gesicht dieser Stadt interessiert als an der austauschbaren Topographie der Großstadt. Es gelingt ihm, und da ist er ganz Amerikaner, das Bekannte festzuhalten und doch einen eigenen Blick darauf zu werfen. So wird aus Wien ein verwunschener Ort, ein Spiegelkabinett, ein Irrgarten, ein Wunderland.\" (Michael Althen, film.at)",
-   "imdb": "tt0112471",
-   "rating": 8.1,
-   "votes": 388929,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "score": 78
   },
   {
    "slug": "behemoth",
@@ -694,27 +673,6 @@
    "score": 1
   },
   {
-   "slug": "chopin-eine-sonate-in-paris",
-   "title": "Chopin – Eine Sonate in Paris",
-   "url": "https://nonstopkino.at/movies/chopin-eine-sonate-in-paris/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/4c3dd0d7-6f0a-403b-bb83-558037ef8e86.jpeg?fit=max&w=120",
-   "director": "Michal Kwiecinski",
-   "cast": "Eryk Kulm, Joséphine de La Baume, Victor Meutelet, Lambert Wilson",
-   "year": 2025,
-   "runtime": 114,
-   "spoken": "Polnisch, Französisch, Spanisch",
-   "synopsis": "Paris, 1835. Frédéric Chopin ist 25 Jahre alt und bereits ein gefeierter Star der Pariser Gesellschaft. Während seine Musik mit ihrer poetischen und virtuosen Kraft begeistert, kämpft der junge Komponist mit seiner angeschlagenen Gesundheit und der Sehnsucht nach seiner polnischen Heimat. Die Begegnung mit der unkonventionellen Schriftstellerin George Sand eröffnet ihm eine leidenschaftliche, aber auch von Krisen geprägte Beziehung. Zwischen Liebe, Krankheit und künstlerischem Schaffensdrang findet Chopin immer stärker zu einer eigenen musikalischen Sprache. Michał Kwiecińskis atmosphärisches Biopic zeichnet das Porträt eines außergewöhnlichen Künstlers und eines zutiefst verletzlichen Menschen, dessen Musik bis heute nachhallt.",
-   "imdb": "tt33305572",
-   "rating": 6.4,
-   "votes": 1152,
-   "genres": [
-    "Biography",
-    "Drama",
-    "Music"
-   ],
-   "score": 1
-  },
-  {
    "slug": "classic-sneak",
    "title": "CLASSIC SNEAK",
    "url": "https://nonstopkino.at/movies/classic-sneak/",
@@ -956,48 +914,6 @@
    "score": 0
   },
   {
-   "slug": "das-wandelnde-schloss",
-   "title": "Das wandelnde Schloss",
-   "url": "https://nonstopkino.at/movies/das-wandelnde-schloss/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/f74ebdc4-bbb8-4800-95a7-8458466f6f2f.jpg?fit=max&w=120",
-   "director": "Hayao Miyazaki",
-   "cast": "",
-   "year": 2004,
-   "runtime": 119,
-   "spoken": "",
-   "synopsis": "Sophie, Hutmacherin im Geschäft ihres verstorbenen Vaters, lernt durch Zufall den Zauberer Hauro kennen, verliebt sich in ihn und wird daraufhin von einer eifersüchtigen Hexe mit einem Fluch belegt, der sie eine alte Frau verwandelt. Heimlich wird sie Putzfrau in dem geheimnisvollen wandelnden Schloss des Zauberers, um Hauro näher zu sein. Die märchenhafte und erneut von wundersamen Fantasie-Kreaturen belebte Story basiert auf dem 1997 in Japan erschienenen Roman „Sophie im Schloss des Zauberers“ (OT: „Howl’s Moving Castle“) der britischen Schriftstellerin Diana Wynne Jones. Die Geschichte wurde von Miyazakis Ghibli-Studio einmal mehr mit atemberaubenden Einfällen auf die Leinwand gebannt.",
-   "imdb": "tt0347149",
-   "rating": 8.2,
-   "votes": 528460,
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Family"
-   ],
-   "score": 68
-  },
-  {
-   "slug": "der-blaue-engel",
-   "title": "Der blaue Engel",
-   "url": "https://nonstopkino.at/movies/der-blaue-engel/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/2513b79d-f8dc-4c57-bf55-44b98bbc1484.jpg?fit=max&w=120",
-   "director": "Josef von Sternbergn",
-   "cast": "Emil Jannings, Marlene Dietrich, Kurt Gerron, Rosa Valetti, Hans Albers, Eduard von Winterstein",
-   "year": 1930,
-   "runtime": 103,
-   "spoken": "Deutsch",
-   "synopsis": "Lola Lolas Faszination entspringt einer Gleichgültigkeit, die ihr die Männerwelt zu Füßen liegen lässt, oder – wenn man will – zu ihren Beinen. Als Varietésängerin unterhält sie im Blauen Engel ihr Publikum, während sie für den verklemmten Professor Unrat zur Projektionsfläche seiner unterdrückten Triebe erwächst. Aufgeladene Erotik, transformiert zur Bühne gesellschaftskritischer Tragik: Im ruinösen Knistern zwischen Emil Jannings und Marlene Dietrich findet Sternbergs Visualisierung einen tieferen Kern. Die Bilder fangen die gesellschaftlichen Zwänge jener Zeit ein und legen das Fundament des ewigen Mythos jener Ikone, die bereits der unverkennbare Textschimmel prophezeit: »Männer umschwirr’n mich wie Motten um das Licht, und wenn sie verbrennen, ja, dafür kann ich nicht.« (Lien May Lucas)",
-   "imdb": "tt0020697",
-   "rating": 7.6,
-   "votes": 18043,
-   "genres": [
-    "Drama",
-    "Music",
-    "Romance"
-   ],
-   "score": 22
-  },
-  {
    "slug": "der-bockerer",
    "title": "Der Bockerer",
    "url": "https://nonstopkino.at/movies/der-bockerer/",
@@ -1071,28 +987,6 @@
    "spoken": "Russisch",
    "synopsis": "Der kleine Beamte Chlestakow bleibt wegen Spielschulden in einer Kleinstadt hängen, deren Bürgermeister zeitgleich vor einem Beamten gewarnt wird, der inkognito eine Prüfung der Stadtverhältnisse durchführen soll. Als Chlestakow irrtümlich für diesen Beamten gehalten wird, beginnt eine Kette von Missverständnissen. Nach der Vorlage von Nikolai Gogol entstand eine humorvolle Satire über Korruption, Bürokratie und menschliche Torheit. (Raimund Fritz)",
    "score": null
-  },
-  {
-   "slug": "der-unsichtbare-dritte-north-by-northwest",
-   "title": "Der unsichtbare Dritte (North by Northwest)",
-   "url": "https://nonstopkino.at/movies/der-unsichtbare-dritte-north-by-northwest/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/6faf2c56-f27b-4586-863d-91d4b6c8ed9f.jpg?fit=max&w=120",
-   "director": "Alfred Hitchcock",
-   "cast": "Cary Grant, Eva Marie Saint, James Mason, Jessie Royce",
-   "year": 1959,
-   "runtime": 136,
-   "spoken": "Englisch",
-   "synopsis": "Der rasante Verwechslungsthriller erzählt die Geschichte des New Yorker Werbefachmanns Roger Thornhill, der irrtümlich für einen Spion gehalten wird und sich plötzlich auf einer atemlosen Flucht quer durch die USA wiederfindet. Zwischen skrupellosen Agenten, falschen Identitäten und einer mysteriösen Fremden entspinnt sich ein Katz‑und‑Maus-Spiel, das Roger Thornhill bis an die ikonischen Präsidentenköpfe des Mount Rushmore führt. Hitchcock verbindet hier elegante Spannung, Humor und romantische Verwicklungen zu einem seiner stilprägendsten Filme. Die paranoide Atmosphäre des Kalten Krieges, geprägt von Geheimdiensten, Überwachung und politischer Unsicherheit, wirkt bis heute nach – in einer Zeit, in der Desinformation, Identitätsfragen und geopolitische Spannungen erneut das gesellschaftliche Klima prägen.",
-   "imdb": "tt0053125",
-   "rating": 8.2,
-   "votes": 374397,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "favorite": true,
-   "score": 100
   },
   {
    "slug": "der-verfuehrer-laesst-schoen-gruessen-alfie",
@@ -2107,27 +2001,6 @@
    "score": null
   },
   {
-   "slug": "gremlins",
-   "title": "Gremlins",
-   "url": "https://nonstopkino.at/movies/gremlins/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/7d54d783-dfd2-42cf-b1e9-9d8d1afd594a.jpg?fit=max&w=120",
-   "director": "Joe Dante",
-   "cast": "",
-   "year": 1984,
-   "runtime": 106,
-   "spoken": "Englisch",
-   "synopsis": "Der Teenager Billy Peltzer wohnt in der idyllischen Kleinstadt Kingston Fall, die in Weihachtsbeleuchtung und Schnee glänzt. Billy hat ein ungewöhnliches Geschenk von seinem Vater bekommen: ein kleines pelziges Wesen namens Gizmo. Drei einfachen Regeln muss Billy folgen: er muss Gizmo von Wasser und von hellem Licht fern halten und – am wichtigsten – darf ihn niemals nach Mitternacht füttern. Wolles Lieblingsfilm: Fluffy und chaotisch: Ein Gremlin als Haustier klang für mich interessanter als jeder Hamster. Ich habe nie einen gefunden, aber die Hoffnung noch nicht ganz aufgegeben.",
-   "imdb": "tt0087363",
-   "rating": 7.3,
-   "votes": 283316,
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Horror"
-   ],
-   "score": 61
-  },
-  {
    "slug": "haendler-der-vier-jahreszeiten",
    "title": "Händler der vier Jahreszeiten",
    "url": "https://nonstopkino.at/movies/haendler-der-vier-jahreszeiten/",
@@ -2319,26 +2192,6 @@
     "Drama"
    ],
    "score": 25
-  },
-  {
-   "slug": "home-alone",
-   "title": "Home Alone (Kevin – Allein zu Haus)",
-   "url": "https://nonstopkino.at/movies/home-alone/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/e7b18d07-41b1-425e-bdc1-7115eb308ee1.jpeg?fit=max&w=120",
-   "director": "Chris Columbus",
-   "cast": "Macaulay Culkin, Joe Pesci, Daniel Stern",
-   "year": 1990,
-   "runtime": 103,
-   "spoken": "Englisch",
-   "synopsis": "Ein achtjähriger Lausbub muss sein Haus vor zwei Einbrechern schützen, nachdem seine Familie ihn während der Weihnachtsferien versehentlich allein zu Hause zurückgelassen hat.",
-   "imdb": "tt0099785",
-   "rating": 7.8,
-   "votes": 775646,
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "score": 74
   },
   {
    "slug": "hotel",
@@ -3009,19 +2862,6 @@
    "runtime": 60,
    "spoken": "Deutsch",
    "synopsis": "Lasst uns gemeinsam entdecken, wie viel Buntes und Zauberhaftes sich im Grau der Großstadt versteckt! Wir streifen durch die Straßen, geheimnisvollen Stadtbewohner*innen auf der Spur: dem riesigen Luchs, der zwischen Hochhäusern zum Internet-Star wird, den bunten Müllmonsterchen, die im Verborgenen Mauerritzen bewohnen, und Kanarienvogel Kiki, die ihre ersten Flugversuche wagt. „Hier ist Platz für alle“, ist der kleine Taschenmann überzeugt – und eine besondere Freundschaft beginnt. (Lisa Mai)",
-   "score": null
-  },
-  {
-   "slug": "kino-fuer-die-kleinsten-sonne-mond-und-sterne",
-   "title": "Kino für die Kleinsten: Sonne, Mond und Sterne",
-   "url": "https://nonstopkino.at/movies/kino-fuer-die-kleinsten-sonne-mond-und-sterne/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/f6568e6a-3fb1-4e03-8336-5064f6c804f1.jpg?fit=max&w=120",
-   "director": "Diverse",
-   "cast": "",
-   "year": 2025,
-   "runtime": 60,
-   "spoken": "Deutsch",
-   "synopsis": "Ein leuchtendes Filmprogramm für kleine und große Träumer*innen! Was passiert, wenn die Sonne aufgeht, der Mond sich rundet und die Sterne flimmern? In diesem Kurzfilmprogramm tanzt das Sonnenlicht durch den Himmel, der Mond dient als Konzert-Kulisse, Viktoria Schmid zeigt, wie aus Schatten Kino wird, und bei Johann Lurf funkeln alle Sterne der Filmgeschichte. Mal verspielt, mal geheimnisvoll, immer voller Wunder. (Stefanie Weberhofer)",
    "score": null
   },
   {
@@ -4056,25 +3896,6 @@
    "score": 24
   },
   {
-   "slug": "near-dark",
-   "title": "Near Dark",
-   "url": "https://nonstopkino.at/movies/near-dark/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/f02dbfe6-67e6-47ad-a87e-eec04dbf2ccc.jpg?fit=max&w=120",
-   "director": "Kathryn Bigelow",
-   "cast": "Adrian Pasdar, Jenny Wright, Lance Henriksen",
-   "year": 1987,
-   "runtime": 94,
-   "spoken": "Englisch",
-   "synopsis": "Eines Nachts lernt der junge Rancher Caleb an einer Tankstelle die mysteriöse Landstreicherin Mae kennen. Die beiden verbringen einige Zeit in romantischer Zweisamkeit, bis sie ihm in den frühen Morgenstunden ihre spitzen Eckzähne in den Hals rammt. Seine neu entwickelte Sonnenallergie zwingt den jungen Cowboy dazu Hof und Familie zurückzulassen und sich widerwillig Mae und ihren untoten Begleitern anzuschließen. Zumal diese von Anfang an daran zweifeln, dass er das Zeug zum schonungslosen Blutsauger hat.",
-   "imdb": "tt0093605",
-   "rating": 6.8,
-   "votes": 50898,
-   "genres": [
-    "Horror"
-   ],
-   "score": 46
-  },
-  {
    "slug": "no-good-men",
    "title": "No Good Men",
    "url": "https://nonstopkino.at/movies/no-good-men/",
@@ -5021,26 +4842,6 @@
    "score": 0
   },
   {
-   "slug": "stop-making-sense",
-   "title": "Stop Making Sense",
-   "url": "https://nonstopkino.at/movies/stop-making-sense/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/7ed679d9-d8ef-4caf-9272-ac5df1557789.png?fit=max&w=120",
-   "director": "Jonathan Demme",
-   "cast": "",
-   "year": 1984,
-   "runtime": 88,
-   "spoken": "",
-   "synopsis": "1984 waren die Talking Heads die vielleicht hipste Band des Planeten. Jonathan Demmes fulminanter Konzertfilm fängt das eindrucksvoll ein. Zum 40. Geburtstag kommt STOP MAKING SENSE nun frisch 4K-restauriert auf die große Leinwand zurück. Burning down the house (again)! Zu sehen und zu hören sind die Hauptmitglieder der Band David Byrne, Tina Weymouth, Chris Frantz und Jerry Harrison zusammen mit Bernie Worrell, Alex Weir, Steve Scales, Lynn Mabry und Edna Holt. Der Live-Auftritt wurde im Laufe von drei Abenden im Pantages Theater in Hollywood im Dezember 1983 aufgenommen und enthält die denkwürdigsten Songs der Talking Heads. Für viele Kritiker:innen ist dies der beste Konzertfilm aller Zeiten.",
-   "imdb": "tt0088178",
-   "rating": 8.7,
-   "votes": 24933,
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "score": 60
-  },
-  {
    "slug": "sunrise-a-song-of-two-humans",
    "title": "Sunrise – A Song of Two Humans",
    "url": "https://nonstopkino.at/movies/sunrise-a-song-of-two-humans/",
@@ -5154,26 +4955,6 @@
     "Drama"
    ],
    "score": 3
-  },
-  {
-   "slug": "the-color-purple",
-   "title": "The Color Purple",
-   "url": "https://nonstopkino.at/movies/the-color-purple/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/e23d9f7f-e168-4f00-b70c-86b73f53fbf2.jpeg?fit=max&w=120",
-   "director": "Steven Spielberg",
-   "cast": "Whoopi Goldberg, Danny Glover, Margaret Avery, Oprah Winfrey, Akosua Busia",
-   "year": 1985,
-   "runtime": 154,
-   "spoken": "Englisch",
-   "synopsis": "Die 14-jährige Celie wächst Anfang des 20. Jahrhunderts im Süden der USA unter Rassismus und patriarchaler Gewalt auf. Nach dem Tod ihrer Mutter wird sie von ihrer geliebten Schwester getrennt und einem Mann überlassen, der sie misshandelt und zur Arbeit zwingt. Erst als sie anderen Frauen, darunter der selbstbewussten Sängerin Shug, begegnet, beginnt Celie, sich aus den Verhältnissen zu lösen, die ihr lange unveränderlich erschienen sind … THE COLOR PURPLE ist ein unbequemer wie eindrucksvoller Film über die verschiedenen Formen der Unterdrückung, denen sich Schwarze Frauen ausgesetzt sahen. Gleichzeitig erzählt er davon, was es bedeutet, seine eigene Stimme zu finden und Räume zu entdecken, in denen Musik, Gesang und Sisterhood ein anderes Leben möglich machen. (Florian Widegger)",
-   "imdb": "tt0088939",
-   "rating": 7.7,
-   "votes": 106154,
-   "genres": [
-    "Drama"
-   ],
-   "favorite": true,
-   "score": 86
   },
   {
    "slug": "the-devil-is-a-woman",
@@ -5426,27 +5207,6 @@
     "Drama"
    ],
    "score": 4
-  },
-  {
-   "slug": "the-piano",
-   "title": "The Piano",
-   "url": "https://nonstopkino.at/movies/the-piano/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/137cfb8c-ed9c-4335-a2d1-34c4180c0d0f.jpg?fit=max&w=120",
-   "director": "Jane Campion",
-   "cast": "Holly Hunter, Harvey Keitel, Sam Neill, Anna Paquin, Cliff Curtis, u.a.",
-   "year": 1993,
-   "runtime": 121,
-   "spoken": "Englisch",
-   "synopsis": "Nach einer langen Reise von Schottland aus werden die Pianistin Ada McGrath und ihre kleine Tochter Flora mit ihrem gesamten Hab und Gut, einschließlich eines Klaviers, an einem neuseeländischen Strand zurückgelassen. Ada, die seit ihrer Kindheit stumm ist, wurde in die Ehe mit einem einheimischen Mann namens Alisdair Stewart verkauft. Ada macht kaum Anstalten, sich mit Alisdair anzufreunden, wird aber bald von seinem Maori-Bekannten George Baines fasziniert, was zu spannungsgeladenen, lebensverändernden Konflikten führt.",
-   "imdb": "tt0107822",
-   "rating": 7.5,
-   "votes": 103280,
-   "genres": [
-    "Drama",
-    "Music",
-    "Romance"
-   ],
-   "score": 55
   },
   {
    "slug": "the-rocky-horror-picture-show-3",
@@ -5736,27 +5496,6 @@
     "Drama"
    ],
    "score": 5
-  },
-  {
-   "slug": "trap-no-way-out",
-   "title": "Trap – No Way Out",
-   "url": "https://nonstopkino.at/movies/trap-no-way-out/",
-   "poster": "https://culturekit-assets.imgix.net/4/assets/580144f2-83bf-4b9c-a31a-3ee434333bab.jpeg?fit=max&w=120",
-   "director": "M. Night Shyamalan",
-   "cast": "Josh Hartnett, Saleka Shyamalan, Hayley Mills, Ariel Joy Donoghue, Alison Pill, Scott Mescudi (Kid Cudi)",
-   "year": 2024,
-   "runtime": 105,
-   "spoken": "Englisch",
-   "synopsis": "Wie es sich für einen Vorzeige-Vater gehört, begleitet auch Cooper seine Tochter zum Konzert ihrer Lieblingssängerin. Doch die Halle gleicht einem Hochsicherheitstrakt. Denn das FBI hat mitbekommen, dass ein gesuchter Serienmörder im Publikum sitzt … Unter der Oberfläche dieses gerissenen Katz-und-Maus-Spiels verbirgt sich eine Auseinandersetzung mit der Frage, warum wir es vermeiden, den unbe- quemen Wahrheiten vor uns ins Auge zu blicken. (Florian Widegger)",
-   "imdb": "tt26753003",
-   "rating": 5.8,
-   "votes": 176784,
-   "genres": [
-    "Crime",
-    "Music",
-    "Mystery"
-   ],
-   "score": 41
   },
   {
    "slug": "two-lane-blacktop",
@@ -6429,760 +6168,6 @@
  ],
  "screenings": [
   {
-   "film": "lieblingsmenschen",
-   "start": "2027-01-01T13:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "leica-ein-jahrhundert-in-bildern",
-   "start": "2027-01-01T13:30:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2027-01-01T13:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2027-01-01T13:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "was-haben-wir-gelacht",
-   "start": "2027-01-01T13:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2027-01-01T14:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2027-01-01T14:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2027-01-01T14:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "mary-poppins",
-   "start": "2027-01-01T14:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "DF",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2027-01-01T14:30:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2027-01-01T14:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "bruno-der-junge-kreisky",
-   "start": "2027-01-01T15:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2027-01-01T15:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2027-01-01T15:00:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gremlins",
-   "start": "2027-01-01T15:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2027-01-01T15:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "heimsuchung-eine-jahrhundergeschichte",
-   "start": "2027-01-01T15:25:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2027-01-01T15:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "biermann",
-   "start": "2027-01-01T15:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "stop-making-sense",
-   "start": "2027-01-01T15:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2027-01-01T15:45:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2027-01-01T15:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wir-das-orchester",
-   "start": "2027-01-01T16:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "home-alone",
-   "start": "2027-01-01T16:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "before-sunrise",
-   "start": "2027-01-01T16:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "eurotrash",
-   "start": "2027-01-01T16:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2027-01-01T16:15:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wildwood",
-   "start": "2027-01-01T16:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "ein-tag-ohne-frauen",
-   "start": "2027-01-01T16:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "no-good-men",
-   "start": "2027-01-01T16:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2027-01-01T16:35:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2027-01-01T16:40:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-hunger-games-sunrise-on-the-reaping",
-   "start": "2027-01-01T16:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "der-unsichtbare-dritte-north-by-northwest",
-   "start": "2027-01-01T17:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "coward",
-   "start": "2027-01-01T17:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2027-01-01T17:25:00+01:00",
-   "cinema": "De France",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "from-inside-out-die-architektur-von-peter-zumthor",
-   "start": "2027-01-01T17:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2027-01-01T17:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "everytime",
-   "start": "2027-01-01T17:30:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2027-01-01T17:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2027-01-01T17:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2027-01-01T17:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2027-01-01T17:45:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "vaterland",
-   "start": "2027-01-01T17:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2027-01-01T17:45:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "coward",
-   "start": "2027-01-01T17:50:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "behemoth",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "was-haben-wir-gelacht",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "coward",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "near-dark",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "das-wandelnde-schloss",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "iron-winter",
-   "start": "2027-01-01T18:00:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "nur-getraeumt-juste-une-illusion",
-   "start": "2027-01-01T18:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2027-01-01T18:15:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "das-getraeumte-abenteuer",
-   "start": "2027-01-01T18:30:00+01:00",
-   "cinema": "Breitenseer Lichtspiele",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "comedie-francaise",
-   "start": "2027-01-01T18:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "trap-no-way-out",
-   "start": "2027-01-01T19:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2027-01-01T19:15:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "everytime",
-   "start": "2027-01-01T19:30:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmeU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2027-01-01T19:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2027-01-01T19:35:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "you-can-see-everything",
-   "start": "2027-01-01T19:45:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2027-01-01T19:45:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-weight-im-goldrausch",
-   "start": "2027-01-01T19:45:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "chopin-eine-sonate-in-paris",
-   "start": "2027-01-01T19:45:00+01:00",
-   "cinema": "URANIA CEE🧡NEMA",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "i-play-rocky",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "no-good-men",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Bellaria Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "la-bola-negra",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "werwulf",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Gartenbaukino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "werwulf",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Haydn Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": "https://www.haydnkino.at/Cinema/Overview"
-  },
-  {
-   "film": "the-color-purple",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "la-perra",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Stadtkino Wien",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "lieblingsmenschen",
-   "start": "2027-01-01T20:00:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kochschule-schwarz",
-   "start": "2027-01-01T20:15:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "coward",
-   "start": "2027-01-01T20:15:00+01:00",
-   "cinema": "De France",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "coward",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "Actors Studio",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": "https://cineplexx.at/cinemas/Actors-Studio"
-  },
-  {
-   "film": "dune-part-three",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "die-blutgraefin",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "DF",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "wild-horse-nine",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "CineCenter",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "club-kid",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "Filmcasino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "minotaurus",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "Filmhaus",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-piano",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "Filmmuseum",
-   "lang": "OmdU",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "der-blaue-engel",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "Metro Kinokulturhaus",
-   "lang": "OV",
-   "tags": [
-    "Retrospektive"
-   ],
-   "booking": ""
-  },
-  {
-   "film": "werwulf",
-   "start": "2027-01-01T20:30:00+01:00",
-   "cinema": "Votiv Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "werwulf",
-   "start": "2027-01-01T20:45:00+01:00",
-   "cinema": "Burg Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "gentle-monster",
-   "start": "2027-01-01T22:00:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "the-loneliest-man-in-town",
-   "start": "2027-01-01T22:15:00+01:00",
-   "cinema": "Top Kino",
-   "lang": "OmdU",
-   "tags": [],
-   "booking": ""
-  },
-  {
-   "film": "kino-fuer-die-kleinsten-sonne-mond-und-sterne",
-   "start": "2027-01-02T11:00:00+01:00",
-   "cinema": "Admiral Kino",
-   "lang": "OV",
-   "tags": [],
-   "booking": ""
-  },
-  {
    "film": "was-haben-wir-gelacht",
    "start": "2027-01-02T12:30:00+01:00",
    "cinema": "Admiral Kino",
@@ -7611,7 +6596,9 @@
    "start": "2027-01-02T17:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -7643,7 +6630,9 @@
    "start": "2027-01-02T18:00:00+01:00",
    "cinema": "Actors Studio",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
@@ -7651,7 +6640,9 @@
    "start": "2027-01-02T18:00:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -7823,7 +6814,9 @@
    "start": "2027-01-02T19:45:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -7905,7 +6898,9 @@
    "start": "2027-01-02T20:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -8109,7 +7104,9 @@
    "start": "2027-01-03T12:15:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -8181,7 +7178,9 @@
    "start": "2027-01-03T13:15:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -8479,7 +7478,9 @@
    "start": "2027-01-03T17:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -8495,7 +7496,9 @@
    "start": "2027-01-03T17:30:00+01:00",
    "cinema": "Actors Studio",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
@@ -8567,7 +7570,9 @@
    "start": "2027-01-03T17:45:00+01:00",
    "cinema": "Filmhaus",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -8599,7 +7604,9 @@
    "start": "2027-01-03T18:00:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -8791,7 +7798,9 @@
    "start": "2027-01-03T20:00:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -9249,7 +8258,9 @@
    "start": "2027-01-04T17:30:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -9329,7 +8340,9 @@
    "start": "2027-01-04T18:00:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -9463,7 +8476,9 @@
    "start": "2027-01-04T19:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -9561,7 +8576,9 @@
    "start": "2027-01-04T20:15:00+01:00",
    "cinema": "Actors Studio",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
@@ -10119,7 +9136,9 @@
    "start": "2027-01-05T18:00:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -10135,7 +9154,9 @@
    "start": "2027-01-05T18:00:00+01:00",
    "cinema": "Filmhaus",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -10261,7 +9282,9 @@
    "start": "2027-01-05T19:45:00+01:00",
    "cinema": "Actors Studio",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
@@ -10369,7 +9392,9 @@
    "start": "2027-01-05T20:00:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmeU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -10871,7 +9896,9 @@
    "start": "2027-01-06T17:30:00+01:00",
    "cinema": "Filmcasino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -10915,7 +9942,9 @@
    "start": "2027-01-06T17:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -10979,7 +10008,9 @@
    "start": "2027-01-06T18:00:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -11113,7 +10144,9 @@
    "start": "2027-01-06T19:45:00+01:00",
    "cinema": "Actors Studio",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
@@ -11195,7 +10228,9 @@
    "start": "2027-01-06T20:00:00+01:00",
    "cinema": "De France",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -11365,7 +10400,9 @@
    "start": "2027-01-07T15:00:00+01:00",
    "cinema": "CineCenter",
    "lang": "DF",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -11477,7 +10514,9 @@
    "start": "2027-01-07T17:00:00+01:00",
    "cinema": "Actors Studio",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": "https://cineplexx.at/cinemas/Actors-Studio"
   },
   {
@@ -11569,7 +10608,9 @@
    "start": "2027-01-07T17:30:00+01:00",
    "cinema": "Votiv Kino",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -11861,7 +10902,9 @@
    "start": "2027-01-07T20:15:00+01:00",
    "cinema": "Filmhaus",
    "lang": "OmdU",
-   "tags": [],
+   "tags": [
+    "Film der Woche"
+   ],
    "booking": ""
   },
   {
@@ -15532,6 +14575,24 @@
    "tags": [
     "Retrospektive"
    ],
+   "booking": ""
+  },
+  {
+   "film": "il-mio-viaggio-in-italia-my-voyage-to-italy",
+   "start": "2027-03-03T18:00:00+01:00",
+   "cinema": "Filmmuseum",
+   "lang": "OmeU",
+   "tags": [
+    "Retrospektive"
+   ],
+   "booking": ""
+  },
+  {
+   "film": "who-cares-ohne-uns-steht-die-welt-still",
+   "start": "2027-03-03T20:00:00+01:00",
+   "cinema": "Filmcasino",
+   "lang": "DF",
+   "tags": [],
    "booking": ""
   }
  ]
